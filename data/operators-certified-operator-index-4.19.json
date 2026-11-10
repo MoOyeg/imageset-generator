@@ -1044,7 +1044,7 @@
     {
       "package": "appdynamics-operator",
       "name": "appdynamics-operator",
-      "version": "26.7.0-1390",
+      "version": "26.10.0-1522",
       "keywords": [
         "AppDynamics",
         "Operator",
@@ -1549,6 +1549,22 @@
       "channel": "alpha"
     },
     {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "2.1.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
       "package": "cass-operator",
       "name": "cass-operator",
       "version": "1.23.2",
@@ -2027,6 +2043,19 @@
       "package": "cisco-intersight",
       "name": "cisco-intersight",
       "version": "1.0.3",
+      "keywords": [
+        "Cisco",
+        "Intersight",
+        "ConsolePlugin",
+        "UCS"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
+      "package": "cisco-intersight",
+      "name": "cisco-intersight",
+      "version": "1.0.4",
       "keywords": [
         "Cisco",
         "Intersight",
@@ -6365,6 +6394,26 @@
       "channel": "innovation"
     },
     {
+      "package": "edb-plugin-for-cnpg",
+      "name": "edb-plugin-for-cnpg",
+      "version": "0.0.9",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "cloudnativepg",
+        "cloudnative-pg",
+        "cnp",
+        "edb",
+        "enterprisedb",
+        "edb-plugin",
+        "tde"
+      ],
+      "description": "The EDB Postgres\u00ae AI Plugin for CloudNativePG\u2122 is a CloudNativePG Interface (CNPG-I) implementation that extends the functionality of the CloudNativePG operator to enable EDB premium features for Postgres on Kubernetes..",
+      "channel": "preview"
+    },
+    {
       "package": "eginnovations-operator",
       "name": "eginnovations-operator",
       "version": "0.0.11",
@@ -6785,6 +6834,20 @@
       "package": "f5-ai-security-operator",
       "name": "f5-ai-security-operator",
       "version": "0.17.0",
+      "keywords": [
+        "ai",
+        "security",
+        "guardrails",
+        "red-team",
+        "remediate"
+      ],
+      "description": "Seamless upgrades of AI security guardrails, content moderation, vulnerability scanning, and adversarial testing for applications",
+      "channel": "stable"
+    },
+    {
+      "package": "f5-ai-security-operator",
+      "name": "f5-ai-security-operator",
+      "version": "0.17.1",
       "keywords": [
         "ai",
         "security",
@@ -8189,6 +8252,17 @@
       "channel": "v5.1"
     },
     {
+      "package": "ibm-app-mod-accelerator",
+      "name": "ibm-app-mod-accelerator",
+      "version": "5.1.1",
+      "keywords": [
+        "transformation",
+        "modernization"
+      ],
+      "description": "IBM Application Modernization Accelerator helps you plan, prioritize, and package your on-premise workloads for modernization on the cloud.",
+      "channel": "v5.1"
+    },
+    {
       "package": "ibm-application-gateway-operator",
       "name": "ibm-application-gateway-operator",
       "version": "26.6.0",
@@ -8293,7 +8367,7 @@
     {
       "package": "ibm-data-reporter-operator",
       "name": "ibm-data-reporter-operator",
-      "version": "2.24.10",
+      "version": "2.24.11",
       "keywords": [
         "red hat marketplace",
         "operators"
@@ -17135,6 +17209,19 @@
     {
       "package": "scaleops-operator",
       "name": "scaleops-operator",
+      "version": "1.35.13",
+      "keywords": [
+        "vertical scaling",
+        "horizontal scaling",
+        "node optimization",
+        "application runtime"
+      ],
+      "description": "ScaleOps is the industry-first Kubernetes Optimization Platform that automatically adjusts Compute Resources to changes in real-time, streamlining a new Kubernetes experience for engineering teams.\\n\\nScaleOps eliminates 80% of Kubernetes cloud spending, frees engineers from repeated ongoing configurations, and proactively ensures SLAs are always achieved.\\n\\nInstallation takes only 2 minutes, and value is provided immediately. Starting from read-only recommendations to continuous and automatic pod optimization during runtime with zero disruption.\\n\\nBattle-tested on some of the most critical production clusters in full automation mode. Trusted by industry leaders, such as Wiz, Outbrain, SentinelOne, Outreach, Cato Networks, and many others!\\n\\nContact [us](mailto:team@scaleops.com) to start your free trial today",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
       "version": "1.35.2",
       "keywords": [
         "vertical scaling",
@@ -20538,6 +20625,19 @@
       "channel": "stable-v7.4"
     },
     {
+      "package": "zabbix-operator-certified",
+      "name": "zabbix-operator-certified",
+      "version": "8.0.0",
+      "keywords": [
+        "monitoring",
+        "zabbix",
+        "agent",
+        "metrics"
+      ],
+      "description": "Zabbix operator with multiple deployment variants and different components",
+      "channel": "stable-v8.0"
+    },
+    {
       "package": "zk-operator",
       "name": "zk-operator",
       "version": "0.0.1",
@@ -20564,7 +20664,7 @@
       "channel": "stable"
     }
   ],
-  "count": 1824,
+  "count": 1831,
   "source": "opm",
-  "timestamp": "2026-11-07T08:17:34.732610"
+  "timestamp": "2026-11-10T08:20:10.089406"
 }

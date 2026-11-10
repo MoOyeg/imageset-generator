@@ -1059,6 +1059,22 @@
       "channel": "alpha"
     },
     {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "2.1.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
       "package": "cfm-operator",
       "name": "cfm-operator",
       "version": "2.11.0-b57",
@@ -5361,6 +5377,18 @@
       "channel": "alpha"
     },
     {
+      "package": "operator-certification-operator",
+      "name": "operator-certification-operator",
+      "version": "1.6.2",
+      "keywords": [
+        "certification",
+        "pipeline",
+        "openshift"
+      ],
+      "description": "",
+      "channel": "alpha"
+    },
+    {
       "package": "pubsubplus-eventbroker-operator",
       "name": "pubsubplus-eventbroker-operator",
       "version": "1.4.2",
@@ -6512,7 +6540,7 @@
       "channel": "stable"
     }
   ],
-  "count": 792,
+  "count": 794,
   "source": "opm",
-  "timestamp": "2026-11-07T08:22:26.652749"
+  "timestamp": "2026-11-10T08:25:03.270607"
 }

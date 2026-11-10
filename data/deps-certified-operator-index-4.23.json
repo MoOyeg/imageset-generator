@@ -51,6 +51,15 @@
         }
       ]
     },
+    "operator-certification-operator": {
+      "requires_packages": [
+        {
+          "packageName": "openshift-pipelines-operator-rh",
+          "versionRange": ">=1.5.2"
+        }
+      ],
+      "requires_gvks": []
+    },
     "tenant-operator": {
       "requires_packages": [
         {
@@ -1072,6 +1081,9 @@
     "cache.microsafe.com.mx/v1/AimsMobile": [
       "operator-aims-mobile"
     ],
+    "certification.redhat.com/v1alpha1/OperatorPipeline": [
+      "operator-certification-operator"
+    ],
     "charts.helm.k8s.io/v1/Prometurbo": [
       "prometurbo-certified"
     ],
@@ -1457,5 +1469,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-07T08:22:26.933008"
+  "timestamp": "2026-11-10T08:25:03.527648"
 }

@@ -47803,6 +47803,20 @@
       "channel": "stable"
     },
     {
+      "package": "policy-controller-operator",
+      "name": "policy-controller-operator",
+      "version": "1.1.2",
+      "keywords": [
+        "security",
+        "rhtas",
+        "trust",
+        "admissions controller",
+        "policy controller"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
       "package": "power-monitoring-operator",
       "name": "power-monitoring-operator",
       "version": "0.1.0",
@@ -59056,6 +59070,18 @@
     {
       "package": "rhbk-operator",
       "name": "rhbk-operator",
+      "version": "26.4.18-opr.1",
+      "keywords": [
+        "Keycloak",
+        "Identity",
+        "Access"
+      ],
+      "description": "An Operator for installing and managing Keycloak",
+      "channel": "stable-v26"
+    },
+    {
+      "package": "rhbk-operator",
+      "name": "rhbk-operator",
       "version": "26.4.2-opr.1",
       "keywords": [
         "Keycloak",
@@ -59225,6 +59251,18 @@
       "package": "rhbk-operator",
       "name": "rhbk-operator",
       "version": "26.6.8-opr.1",
+      "keywords": [
+        "Keycloak",
+        "Identity",
+        "Access"
+      ],
+      "description": "An Operator for installing and managing Keycloak",
+      "channel": "stable-v26"
+    },
+    {
+      "package": "rhbk-operator",
+      "name": "rhbk-operator",
+      "version": "26.6.9-opr.1",
       "keywords": [
         "Keycloak",
         "Identity",
@@ -60161,6 +60199,17 @@
       ],
       "description": "Red Hat Developer Hub is a Red Hat supported version of Backstage. It comes with pre-built plug-ins and configuration settings, supports use of an external database, and can help streamline the process of setting up a self-managed internal developer portal for adopters who are just starting out.",
       "channel": "fast"
+    },
+    {
+      "package": "rhdh",
+      "name": "rhdh",
+      "version": "2.1.0",
+      "keywords": [
+        "Backstage",
+        "RHDH"
+      ],
+      "description": "Red Hat Developer Hub is a Red Hat supported version of Backstage. It comes with pre-built plug-ins and configuration settings, supports use of an external database, and can help streamline the process of setting up a self-managed internal developer portal for adopters who are just starting out.",
+      "channel": "fast-2.1"
     },
     {
       "package": "rhods-operator",
@@ -65670,6 +65719,19 @@
       "package": "runtimes-inventory-operator",
       "name": "runtimes-inventory-operator",
       "version": "1.0.5",
+      "keywords": [
+        "insights",
+        "java",
+        "runtimes",
+        "red hat"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
+      "package": "runtimes-inventory-operator",
+      "name": "runtimes-inventory-operator",
+      "version": "1.0.6",
       "keywords": [
         "insights",
         "java",
@@ -73820,7 +73882,7 @@
       "channel": "stable"
     }
   ],
-  "count": 5333,
+  "count": 5338,
   "source": "opm",
-  "timestamp": "2026-11-07T08:17:12.529939"
+  "timestamp": "2026-11-10T08:19:47.746583"
 }

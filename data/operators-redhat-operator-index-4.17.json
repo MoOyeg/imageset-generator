@@ -46979,6 +46979,20 @@
       "channel": "stable"
     },
     {
+      "package": "policy-controller-operator",
+      "name": "policy-controller-operator",
+      "version": "1.1.2",
+      "keywords": [
+        "security",
+        "rhtas",
+        "trust",
+        "admissions controller",
+        "policy controller"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
       "package": "power-monitoring-operator",
       "name": "power-monitoring-operator",
       "version": "0.1.0",
@@ -58693,6 +58707,18 @@
     {
       "package": "rhbk-operator",
       "name": "rhbk-operator",
+      "version": "26.4.18-opr.1",
+      "keywords": [
+        "Keycloak",
+        "Identity",
+        "Access"
+      ],
+      "description": "An Operator for installing and managing Keycloak",
+      "channel": "stable-v26"
+    },
+    {
+      "package": "rhbk-operator",
+      "name": "rhbk-operator",
       "version": "26.4.2-opr.1",
       "keywords": [
         "Keycloak",
@@ -58862,6 +58888,18 @@
       "package": "rhbk-operator",
       "name": "rhbk-operator",
       "version": "26.6.8-opr.1",
+      "keywords": [
+        "Keycloak",
+        "Identity",
+        "Access"
+      ],
+      "description": "An Operator for installing and managing Keycloak",
+      "channel": "stable-v26"
+    },
+    {
+      "package": "rhbk-operator",
+      "name": "rhbk-operator",
+      "version": "26.6.9-opr.1",
       "keywords": [
         "Keycloak",
         "Identity",
@@ -64119,6 +64157,19 @@
       "package": "runtimes-inventory-operator",
       "name": "runtimes-inventory-operator",
       "version": "1.0.5",
+      "keywords": [
+        "insights",
+        "java",
+        "runtimes",
+        "red hat"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
+      "package": "runtimes-inventory-operator",
+      "name": "runtimes-inventory-operator",
+      "version": "1.0.6",
       "keywords": [
         "insights",
         "java",
@@ -71295,7 +71346,7 @@
       "channel": "stable"
     }
   ],
-  "count": 5170,
+  "count": 5174,
   "source": "opm",
-  "timestamp": "2026-11-07T08:13:50.436497"
+  "timestamp": "2026-11-10T08:16:39.403305"
 }

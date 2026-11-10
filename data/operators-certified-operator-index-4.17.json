@@ -881,7 +881,7 @@
     {
       "package": "appdynamics-operator",
       "name": "appdynamics-operator",
-      "version": "26.7.0-1390",
+      "version": "26.10.0-1522",
       "keywords": [
         "AppDynamics",
         "Operator",
@@ -1323,6 +1323,22 @@
       "package": "axera-operator",
       "name": "axera-operator",
       "version": "2.0.2",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "2.1.0",
       "keywords": [
         "microsegmentation",
         "ndr",
@@ -8954,7 +8970,7 @@
     {
       "package": "ibm-data-reporter-operator",
       "name": "ibm-data-reporter-operator",
-      "version": "2.24.10",
+      "version": "2.24.11",
       "keywords": [
         "red hat marketplace",
         "operators"
@@ -13485,6 +13501,20 @@
     {
       "package": "mongodb-atlas-kubernetes",
       "name": "mongodb-atlas-kubernetes",
+      "version": "2.18.1",
+      "keywords": [
+        "MongoDB",
+        "Atlas",
+        "Database",
+        "Replica Set",
+        "Cluster"
+      ],
+      "description": "The MongoDB Atlas Kubernetes Operator enables easy management of Clusters in MongoDB Atlas",
+      "channel": "stable"
+    },
+    {
+      "package": "mongodb-atlas-kubernetes",
+      "name": "mongodb-atlas-kubernetes",
       "version": "2.2.0",
       "channel": "stable"
     },
@@ -16833,6 +16863,20 @@
     {
       "package": "redis-enterprise-operator-cert",
       "name": "redis-enterprise-operator-cert",
+      "version": "7.8.6-23.0",
+      "keywords": [
+        "redislabs",
+        "redis",
+        "database",
+        "nosql",
+        "cache"
+      ],
+      "description": "",
+      "channel": "7.8.6"
+    },
+    {
+      "package": "redis-enterprise-operator-cert",
+      "name": "redis-enterprise-operator-cert",
       "version": "7.8.6-3.2",
       "channel": "7.22.0"
     },
@@ -18407,6 +18451,19 @@
       "package": "scaleops-operator",
       "name": "scaleops-operator",
       "version": "1.35.1",
+      "keywords": [
+        "vertical scaling",
+        "horizontal scaling",
+        "node optimization",
+        "application runtime"
+      ],
+      "description": "ScaleOps is the industry-first Kubernetes Optimization Platform that automatically adjusts Compute Resources to changes in real-time, streamlining a new Kubernetes experience for engineering teams.\\n\\nScaleOps eliminates 80% of Kubernetes cloud spending, frees engineers from repeated ongoing configurations, and proactively ensures SLAs are always achieved.\\n\\nInstallation takes only 2 minutes, and value is provided immediately. Starting from read-only recommendations to continuous and automatic pod optimization during runtime with zero disruption.\\n\\nBattle-tested on some of the most critical production clusters in full automation mode. Trusted by industry leaders, such as Wiz, Outbrain, SentinelOne, Outreach, Cato Networks, and many others!\\n\\nContact [us](mailto:team@scaleops.com) to start your free trial today",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
+      "version": "1.35.13",
       "keywords": [
         "vertical scaling",
         "horizontal scaling",
@@ -21498,7 +21555,7 @@
       "channel": "stable"
     }
   ],
-  "count": 1982,
+  "count": 1986,
   "source": "opm",
-  "timestamp": "2026-11-07T08:14:26.291344"
+  "timestamp": "2026-11-10T08:17:03.653090"
 }

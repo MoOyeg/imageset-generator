@@ -43,6 +43,15 @@
         }
       ]
     },
+    "edb-plugin-for-cnpg": {
+      "requires_packages": [
+        {
+          "packageName": "cloudnative-pg",
+          "versionRange": ">=1.30.0"
+        }
+      ],
+      "requires_gvks": []
+    },
     "ibm-data-reporter-operator": {
       "requires_packages": [],
       "requires_gvks": [
@@ -971,6 +980,9 @@
     ],
     "edbpgai.edb.com/v1alpha1/HMFederationToken": [
       "edb-hcp-operator"
+    ],
+    "cnpg.enterprisedb.io/v1/TransparentDataEncryption": [
+      "edb-plugin-for-cnpg"
     ],
     "eginnovations.com/v1beta1/EgUniversalAgent": [
       "eginnovations-operator"
@@ -3004,6 +3016,12 @@
     "operator.zabbix.com/v1beta1/ZabbixServer": [
       "zabbix-operator-certified"
     ],
+    "operator.zabbix.com/v1beta1/ZabbixBridgeAdapter": [
+      "zabbix-operator-certified"
+    ],
+    "operator.zabbix.com/v1beta1/ZabbixMCPServer": [
+      "zabbix-operator-certified"
+    ],
     "zookeeper.transwarp.io/v1alpha1/ZKCluster": [
       "zk-operator"
     ],
@@ -3014,5 +3032,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-07T08:17:35.812206"
+  "timestamp": "2026-11-10T08:20:11.167625"
 }

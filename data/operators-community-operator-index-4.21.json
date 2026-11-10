@@ -14574,6 +14574,12 @@
       "package": "ack-s3-controller",
       "name": "ack-s3-controller",
       "version": "1.13.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-s3-controller",
+      "name": "ack-s3-controller",
+      "version": "1.15.0",
       "keywords": [
         "s3",
         "aws",
@@ -18684,6 +18690,12 @@
       "package": "attune",
       "name": "attune",
       "version": "0.1.36",
+      "channel": "stable"
+    },
+    {
+      "package": "attune",
+      "name": "attune",
+      "version": "0.1.37",
       "keywords": [
         "kubernetes",
         "autoscaling",
@@ -21740,6 +21752,20 @@
       "package": "dotvirt-operator",
       "name": "dotvirt-operator",
       "version": "0.1.0",
+      "keywords": [
+        "kubevirt",
+        "gitops",
+        "argocd",
+        "virtualization",
+        "openshift"
+      ],
+      "description": "Installs dotvirt, a GitOps web console for KubeVirt with a point-and-click workflow familiar to virtualization admins, plus its platform/tenant tier.",
+      "channel": "stable-v0"
+    },
+    {
+      "package": "dotvirt-operator",
+      "name": "dotvirt-operator",
+      "version": "0.2.0",
       "keywords": [
         "kubevirt",
         "gitops",
@@ -27923,6 +27949,19 @@
       "channel": "alpha"
     },
     {
+      "package": "kepler-operator",
+      "name": "kepler-operator",
+      "version": "0.25.0",
+      "keywords": [
+        "Kepler",
+        "power",
+        "energy",
+        "monitoring"
+      ],
+      "description": "Deploys and Manages Kepler on Kubernetes",
+      "channel": "alpha"
+    },
+    {
       "package": "keycloak-operator",
       "name": "keycloak-operator",
       "version": "14.0.0",
@@ -30349,6 +30388,36 @@
       "channel": "candidate-v0.2"
     },
     {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.3-rc.7",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.3-rc.8",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
       "package": "konveyor-operator",
       "name": "konveyor-operator",
       "version": "0.1.0",
@@ -31192,6 +31261,12 @@
       "package": "kruize-operator",
       "name": "kruize-operator",
       "version": "0.0.7",
+      "channel": "alpha"
+    },
+    {
+      "package": "kruize-operator",
+      "name": "kruize-operator",
+      "version": "0.0.8",
       "keywords": [
         "monitoring",
         "resource optimization",
@@ -33136,6 +33211,12 @@
       "package": "mongodb-atlas-kubernetes",
       "name": "mongodb-atlas-kubernetes",
       "version": "2.18.0",
+      "channel": "stable"
+    },
+    {
+      "package": "mongodb-atlas-kubernetes",
+      "name": "mongodb-atlas-kubernetes",
+      "version": "2.18.1",
       "keywords": [
         "MongoDB",
         "Atlas",
@@ -40540,6 +40621,12 @@
       "package": "redis-operator",
       "name": "redis-operator",
       "version": "0.26.0",
+      "channel": "stable"
+    },
+    {
+      "package": "redis-operator",
+      "name": "redis-operator",
+      "version": "0.27.0",
       "keywords": [
         "DevOps",
         "Kubernetes",
@@ -44955,7 +45042,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 5860,
+  "count": 5869,
   "source": "opm",
-  "timestamp": "2026-11-07T08:20:35.681797"
+  "timestamp": "2026-11-10T08:23:19.131612"
 }
