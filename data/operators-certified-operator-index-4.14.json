@@ -4003,6 +4003,18 @@
       "channel": "stable"
     },
     {
+      "package": "gitlab-operator-kubernetes",
+      "name": "gitlab-operator-kubernetes",
+      "version": "3.5.4",
+      "channel": "stable"
+    },
+    {
+      "package": "gitlab-operator-kubernetes",
+      "name": "gitlab-operator-kubernetes",
+      "version": "3.5.5",
+      "channel": "stable"
+    },
+    {
       "package": "gitlab-runner-operator",
       "name": "gitlab-runner-operator",
       "version": "1.53.0",
@@ -6573,8 +6585,8 @@
     {
       "package": "kubeturbo-certified",
       "name": "kubeturbo-certified",
-      "version": "8.21.40",
-      "channel": "stable"
+      "version": "8.21.50",
+      "channel": "beta"
     },
     {
       "package": "kubeturbo-certified",
@@ -6705,8 +6717,8 @@
     {
       "package": "mediation-openstack-operator",
       "name": "mediation-openstack-operator",
-      "version": "8.21.40",
-      "channel": "stable"
+      "version": "8.21.50",
+      "channel": "beta"
     },
     {
       "package": "mediation-openstack-operator",
@@ -8619,8 +8631,8 @@
     {
       "package": "prometurbo-certified",
       "name": "prometurbo-certified",
-      "version": "8.21.40",
-      "channel": "stable"
+      "version": "8.21.50",
+      "channel": "beta"
     },
     {
       "package": "prometurbo-certified",
@@ -9597,6 +9609,12 @@
     {
       "package": "scaleops-operator",
       "name": "scaleops-operator",
+      "version": "1.35.15",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
       "version": "1.35.2",
       "channel": "stable-v1"
     },
@@ -10257,6 +10275,12 @@
     {
       "package": "stackgres-certified",
       "name": "stackgres-certified",
+      "version": "1.19.4",
+      "channel": "candidate"
+    },
+    {
+      "package": "stackgres-certified",
+      "name": "stackgres-certified",
       "version": "1.7.0",
       "channel": "candidate"
     },
@@ -10311,8 +10335,8 @@
     {
       "package": "t8c-certified",
       "name": "t8c-certified",
-      "version": "42.118.0",
-      "channel": "stable"
+      "version": "42.119.0",
+      "channel": "beta"
     },
     {
       "package": "t8c-certified",
@@ -11653,6 +11677,12 @@
       "channel": "stable"
     },
     {
+      "package": "vfunction-server-operator",
+      "name": "vfunction-server-operator",
+      "version": "5.1.2223",
+      "channel": "stable"
+    },
+    {
       "package": "victoriametrics-operator",
       "name": "victoriametrics-operator",
       "version": "0.68.2",
@@ -11899,7 +11929,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 1983,
+  "count": 1988,
   "source": "opm",
-  "timestamp": "2026-11-10T08:05:34.782089"
+  "timestamp": "2026-11-13T08:05:15.376674"
 }

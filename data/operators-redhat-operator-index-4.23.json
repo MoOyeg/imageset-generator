@@ -4711,6 +4711,40 @@
       "channel": "stable-2.7-cluster-scoped"
     },
     {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1794269668",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.7-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1794269743",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.7"
+    },
+    {
       "package": "ansible-cloud-addons-operator",
       "name": "ansible-cloud-addons-operator",
       "version": "2.5.0+0.1727240231",
@@ -19450,6 +19484,18 @@
     {
       "package": "rhsso-operator",
       "name": "rhsso-operator",
+      "version": "7.6.14-opr-001",
+      "keywords": [
+        "Keycloak",
+        "Identity",
+        "Access"
+      ],
+      "description": "An Operator for installing and managing Red Hat Single Sign-On",
+      "channel": "stable"
+    },
+    {
+      "package": "rhsso-operator",
+      "name": "rhsso-operator",
       "version": "7.6.2-opr-001",
       "keywords": [
         "Keycloak",
@@ -19998,6 +20044,20 @@
       "package": "security-profiles-operator",
       "name": "security-profiles-operator",
       "version": "0.9.0",
+      "keywords": [
+        "security",
+        "selinux",
+        "seccomp",
+        "apparmor",
+        "ebpf"
+      ],
+      "description": "",
+      "channel": "release-alpha-rhel-8"
+    },
+    {
+      "package": "security-profiles-operator",
+      "name": "security-profiles-operator",
+      "version": "1.0.1",
       "keywords": [
         "security",
         "selinux",
@@ -24051,7 +24111,7 @@
       "channel": "fast"
     }
   ],
-  "count": 1650,
+  "count": 1654,
   "source": "opm",
-  "timestamp": "2026-11-10T08:24:49.553908"
+  "timestamp": "2026-11-13T08:25:49.132872"
 }

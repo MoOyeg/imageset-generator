@@ -806,6 +806,30 @@
     "charts.quay.io/v1alpha1/Directpv": [
       "minio-directpv"
     ],
+    "minkms.min.io/v1alpha1/MinKMS": [
+      "minio-minkms-operator"
+    ],
+    "minkms.min.io/v1alpha1/MinKMSEnclave": [
+      "minio-minkms-operator"
+    ],
+    "minkms.min.io/v1alpha1/MinKMSIdentity": [
+      "minio-minkms-operator"
+    ],
+    "minkms.min.io/v1alpha1/MinKMSKey": [
+      "minio-minkms-operator"
+    ],
+    "aistor.min.io/v1alpha1/AdminJob": [
+      "minio-object-store-operator"
+    ],
+    "aistor.min.io/v1/ObjectStore": [
+      "minio-object-store-operator"
+    ],
+    "sts.min.io/v1alpha1/PolicyBinding": [
+      "minio-object-store-operator"
+    ],
+    "sts.min.io/v1beta1/PolicyBinding": [
+      "minio-object-store-operator"
+    ],
     "atlas.mongodb.com/v1/AtlasBackupPolicy": [
       "mongodb-atlas-kubernetes"
     ],
@@ -1404,5 +1428,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-10T08:26:43.028612"
+  "timestamp": "2026-11-13T08:27:44.346052"
 }

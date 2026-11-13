@@ -1969,6 +1969,9 @@
     "rhdh.redhat.com/v1alpha5/Backstage": [
       "rhdh"
     ],
+    "rhdh.redhat.com/v1alpha5/DevHubPluginCatalog": [
+      "rhdh"
+    ],
     "kfdef.apps.kubeflow.org/v1/KfDef": [
       "rhods-operator"
     ],
@@ -2198,6 +2201,30 @@
       "security-profiles-operator"
     ],
     "security-profiles-operator.x-k8s.io/v1alpha2/SelinuxProfile": [
+      "security-profiles-operator"
+    ],
+    "security-profiles-operator.x-k8s.io/v1/AppArmorProfile": [
+      "security-profiles-operator"
+    ],
+    "security-profiles-operator.x-k8s.io/v1/ProfileBinding": [
+      "security-profiles-operator"
+    ],
+    "security-profiles-operator.x-k8s.io/v1/ProfileRecording": [
+      "security-profiles-operator"
+    ],
+    "security-profiles-operator.x-k8s.io/v1/RawSelinuxProfile": [
+      "security-profiles-operator"
+    ],
+    "security-profiles-operator.x-k8s.io/v1/SeccompProfile": [
+      "security-profiles-operator"
+    ],
+    "security-profiles-operator.x-k8s.io/v1/SecurityProfileNodeStatus": [
+      "security-profiles-operator"
+    ],
+    "security-profiles-operator.x-k8s.io/v1/SecurityProfilesOperatorDaemon": [
+      "security-profiles-operator"
+    ],
+    "security-profiles-operator.x-k8s.io/v1/SelinuxProfile": [
       "security-profiles-operator"
     ],
     "self-node-remediation.medik8s.io/v1alpha1/SelfNodeRemediation": [
@@ -2501,5 +2528,5 @@
       "watcher-operator"
     ]
   },
-  "timestamp": "2026-11-10T08:18:22.790770"
+  "timestamp": "2026-11-13T08:18:45.345540"
 }
