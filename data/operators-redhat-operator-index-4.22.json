@@ -222,6 +222,20 @@
     {
       "package": "advanced-cluster-management",
       "name": "advanced-cluster-management",
+      "version": "2.16.7",
+      "keywords": [
+        "acm",
+        "advanced-cluster-management",
+        "install",
+        "multiclusterhub",
+        "rhacm"
+      ],
+      "description": "Advanced provisioning and management of OpenShift and Kubernetes clusters",
+      "channel": "release-2.16"
+    },
+    {
+      "package": "advanced-cluster-management",
+      "name": "advanced-cluster-management",
       "version": "2.17.0",
       "keywords": [
         "acm",
@@ -24439,6 +24453,18 @@
       "package": "multicluster-engine",
       "name": "multicluster-engine",
       "version": "2.11.7",
+      "keywords": [
+        "mce",
+        "multicluster-engine",
+        "multiclusterengine"
+      ],
+      "description": "Foundational components for central management of multiple OpenShift Container Platform and Kubernetes clusters",
+      "channel": "stable-2.11"
+    },
+    {
+      "package": "multicluster-engine",
+      "name": "multicluster-engine",
+      "version": "2.11.8",
       "keywords": [
         "mce",
         "multicluster-engine",
@@ -53060,7 +53086,7 @@
       "channel": "stable"
     }
   ],
-  "count": 3760,
+  "count": 3762,
   "source": "opm",
-  "timestamp": "2026-11-13T08:24:14.585815"
+  "timestamp": "2026-11-16T08:22:44.989193"
 }

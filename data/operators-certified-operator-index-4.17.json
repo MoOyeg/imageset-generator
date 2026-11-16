@@ -216,6 +216,32 @@
     {
       "package": "airlock-microgateway",
       "name": "airlock-microgateway",
+      "version": "5.0.12",
+      "keywords": [
+        "Gateway API",
+        "WAF",
+        "Web Application Firewall",
+        "WAAP",
+        "Web Application and API protection",
+        "OWASP",
+        "Airlock",
+        "Microgateway",
+        "Security",
+        "Filtering",
+        "DevSecOps",
+        "shift left",
+        "control plane",
+        "Operator",
+        "Token exchange",
+        "OIDC",
+        "JWT"
+      ],
+      "description": "Airlock Microgateway is a Kubernetes native WAAP (Web Application and API Protection) solution to protect microservices.",
+      "channel": "5.0"
+    },
+    {
+      "package": "airlock-microgateway",
+      "name": "airlock-microgateway",
       "version": "5.0.2",
       "keywords": [
         "Gateway API",
@@ -3424,7 +3450,7 @@
     {
       "package": "cloudcasa-operator",
       "name": "cloudcasa-operator",
-      "version": "4.1.5",
+      "version": "4.1.6",
       "keywords": [
         "storage"
       ],
@@ -13171,19 +13197,6 @@
       "channel": "alpha"
     },
     {
-      "package": "minio-directpv",
-      "name": "minio-directpv",
-      "version": "2026.4.9130438",
-      "keywords": [
-        "directpv",
-        "storage",
-        "csi",
-        "minio"
-      ],
-      "description": "",
-      "channel": "stable"
-    },
-    {
       "package": "minio-minkms-operator",
       "name": "minio-minkms-operator",
       "version": "2025.12.20100920",
@@ -19544,6 +19557,34 @@
       "channel": "candidate"
     },
     {
+      "package": "stackgres-certified",
+      "name": "stackgres-certified",
+      "version": "1.19.5",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "rdbms",
+        "open source",
+        "ongres"
+      ],
+      "description": "The most advanced Postgres Enterprise Platform.\\nFully Open Source.\\n",
+      "channel": "candidate"
+    },
+    {
+      "package": "strategy-operator",
+      "name": "strategy-operator",
+      "version": "26.11.1",
+      "keywords": [
+        "AI",
+        "BI",
+        "Strategy"
+      ],
+      "description": "Operator for Strategy Customer Managed Cloud (CMC)",
+      "channel": "stable-v1"
+    },
+    {
       "package": "strategy-operator",
       "name": "strategy-operator",
       "version": "26.5.6",
@@ -21062,6 +21103,18 @@
       "channel": "stable"
     },
     {
+      "package": "vault-secrets-operator",
+      "name": "vault-secrets-operator",
+      "version": "2.0.0",
+      "keywords": [
+        "vault",
+        "security",
+        "secrets"
+      ],
+      "description": "The Vault Secrets Operator (VSO) allows Pods to consume Vault secrets natively from Kubernetes Secrets.",
+      "channel": "stable"
+    },
+    {
       "package": "vcp-operator",
       "name": "vcp-operator",
       "version": "1.0.0",
@@ -21727,7 +21780,7 @@
       "channel": "stable"
     }
   ],
-  "count": 1998,
+  "count": 2001,
   "source": "opm",
-  "timestamp": "2026-11-13T08:16:15.724100"
+  "timestamp": "2026-11-16T08:15:05.500698"
 }

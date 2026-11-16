@@ -141,6 +141,32 @@
     {
       "package": "airlock-microgateway",
       "name": "airlock-microgateway",
+      "version": "5.0.12",
+      "keywords": [
+        "Gateway API",
+        "WAF",
+        "Web Application Firewall",
+        "WAAP",
+        "Web Application and API protection",
+        "OWASP",
+        "Airlock",
+        "Microgateway",
+        "Security",
+        "Filtering",
+        "DevSecOps",
+        "shift left",
+        "control plane",
+        "Operator",
+        "Token exchange",
+        "OIDC",
+        "JWT"
+      ],
+      "description": "Airlock Microgateway is a Kubernetes native WAAP (Web Application and API Protection) solution to protect microservices.",
+      "channel": "5.0"
+    },
+    {
+      "package": "airlock-microgateway",
+      "name": "airlock-microgateway",
       "version": "5.0.2",
       "keywords": [
         "Gateway API",
@@ -3267,7 +3293,7 @@
     {
       "package": "cloudcasa-operator",
       "name": "cloudcasa-operator",
-      "version": "4.1.5",
+      "version": "4.1.6",
       "keywords": [
         "storage"
       ],
@@ -7443,12 +7469,6 @@
     {
       "package": "infinibox-operator-certified",
       "name": "infinibox-operator-certified",
-      "version": "2.29.0",
-      "channel": "alpha"
-    },
-    {
-      "package": "infinibox-operator-certified",
-      "name": "infinibox-operator-certified",
       "version": "2.30.0",
       "keywords": [
         "csi",
@@ -7464,13 +7484,7 @@
     {
       "package": "infinibox-operator-certified",
       "name": "infinibox-operator-certified",
-      "version": "2.30.1",
-      "channel": "alpha"
-    },
-    {
-      "package": "infinibox-operator-certified",
-      "name": "infinibox-operator-certified",
-      "version": "2.30.2",
+      "version": "2.31.0",
       "keywords": [
         "csi",
         "nas",
@@ -10679,6 +10693,21 @@
     {
       "package": "mariadb-enterprise-operator",
       "name": "mariadb-enterprise-operator",
+      "version": "25.10.7",
+      "keywords": [
+        "mariadb",
+        "mysql",
+        "database",
+        "operator",
+        "mariadb-enterprise-operator",
+        "database"
+      ],
+      "description": "",
+      "channel": "stable-v25.10"
+    },
+    {
+      "package": "mariadb-enterprise-operator",
+      "name": "mariadb-enterprise-operator",
       "version": "25.8.0",
       "keywords": [
         "mariadb",
@@ -10710,6 +10739,21 @@
       "package": "mariadb-enterprise-operator",
       "name": "mariadb-enterprise-operator",
       "version": "26.10.0",
+      "keywords": [
+        "mariadb",
+        "mysql",
+        "database",
+        "operator",
+        "mariadb-enterprise-operator",
+        "database"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
+      "package": "mariadb-enterprise-operator",
+      "name": "mariadb-enterprise-operator",
+      "version": "26.10.1",
       "keywords": [
         "mariadb",
         "mysql",
@@ -13787,6 +13831,24 @@
       "channel": "alpha"
     },
     {
+      "package": "simplyblock-operator",
+      "name": "simplyblock-operator",
+      "version": "26.4.0-beta6",
+      "keywords": [
+        "simplyblock",
+        "storage",
+        "nvme",
+        "nvme-tcp",
+        "nvme-rdma",
+        "software-defined storage",
+        "openshift",
+        "hyper-converged",
+        "disaggregated"
+      ],
+      "description": "The Simplyblock Operator helps with installation, operation, and management",
+      "channel": "alpha"
+    },
+    {
       "package": "splunk-operator",
       "name": "splunk-operator",
       "version": "3.2.0",
@@ -14399,6 +14461,22 @@
       "package": "stackgres-certified",
       "name": "stackgres-certified",
       "version": "1.19.4",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "rdbms",
+        "open source",
+        "ongres"
+      ],
+      "description": "The most advanced Postgres Enterprise Platform.\\nFully Open Source.\\n",
+      "channel": "candidate"
+    },
+    {
+      "package": "stackgres-certified",
+      "name": "stackgres-certified",
+      "version": "1.19.5",
       "keywords": [
         "postgresql",
         "postgres",
@@ -15142,6 +15220,18 @@
       "channel": "stable"
     },
     {
+      "package": "vault-secrets-operator",
+      "name": "vault-secrets-operator",
+      "version": "2.0.0",
+      "keywords": [
+        "vault",
+        "security",
+        "secrets"
+      ],
+      "description": "The Vault Secrets Operator (VSO) allows Pods to consume Vault secrets natively from Kubernetes Secrets.",
+      "channel": "stable"
+    },
+    {
       "package": "vcp-operator",
       "name": "vcp-operator",
       "version": "1.0.0",
@@ -15742,7 +15832,7 @@
       "channel": "stable"
     }
   ],
-  "count": 1414,
+  "count": 1418,
   "source": "opm",
-  "timestamp": "2026-11-13T08:24:32.496037"
+  "timestamp": "2026-11-16T08:23:09.329991"
 }

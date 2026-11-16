@@ -1941,6 +1941,12 @@
     "storage.simplyblock.io/v1alpha2/VolumeGroupSnapshotOps": [
       "simplyblock-operator"
     ],
+    "storage.simplyblock.io/v1alpha2/ObjectStore": [
+      "simplyblock-operator"
+    ],
+    "storage.simplyblock.io/v1alpha2/S3Bucket": [
+      "simplyblock-operator"
+    ],
     "enterprise.splunk.com/v4/ClusterManager": [
       "splunk-operator"
     ],
@@ -2382,6 +2388,12 @@
     "secrets.hashicorp.com/v1beta1/CSISecrets": [
       "vault-secrets-operator"
     ],
+    "secrets.hashicorp.com/v1beta1/VaultClusterIssuer": [
+      "vault-secrets-operator"
+    ],
+    "secrets.hashicorp.com/v1beta1/VaultIssuer": [
+      "vault-secrets-operator"
+    ],
     "installer.venafi.com/v1alpha1/VenafiInstall": [
       "vcp-operator"
     ],
@@ -2575,5 +2587,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-13T08:24:33.380202"
+  "timestamp": "2026-11-16T08:23:10.211603"
 }

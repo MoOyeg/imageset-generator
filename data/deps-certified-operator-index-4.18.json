@@ -2968,6 +2968,12 @@
     "secrets.hashicorp.com/v1beta1/CSISecrets": [
       "vault-secrets-operator"
     ],
+    "secrets.hashicorp.com/v1beta1/VaultClusterIssuer": [
+      "vault-secrets-operator"
+    ],
+    "secrets.hashicorp.com/v1beta1/VaultIssuer": [
+      "vault-secrets-operator"
+    ],
     "installer.venafi.com/v1alpha1/VenafiInstall": [
       "vcp-operator"
     ],
@@ -3173,5 +3179,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-13T08:19:04.996848"
+  "timestamp": "2026-11-16T08:16:57.912844"
 }

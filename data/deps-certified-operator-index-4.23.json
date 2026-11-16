@@ -676,6 +676,18 @@
     "odf.ibm.com/v1alpha1/FlashSystemCluster": [
       "ibm-storage-odf-operator"
     ],
+    "csidriver.infinidat.com/v1/Iboxcg": [
+      "infinibox-operator-certified"
+    ],
+    "csidriver.infinidat.com/v1/Iboxpromote": [
+      "infinibox-operator-certified"
+    ],
+    "csidriver.infinidat.com/v1/Iboxreplica": [
+      "infinibox-operator-certified"
+    ],
+    "csidriver.infinidat.com/v1alpha1/InfiniboxCsiDriver": [
+      "infinibox-operator-certified"
+    ],
     "infoscale.veritas.com/v1/DNS": [
       "infoscale-dr-manager"
     ],
@@ -1294,6 +1306,12 @@
     "storage.simplyblock.io/v1alpha2/VolumeGroupSnapshotOps": [
       "simplyblock-operator"
     ],
+    "storage.simplyblock.io/v1alpha2/ObjectStore": [
+      "simplyblock-operator"
+    ],
+    "storage.simplyblock.io/v1alpha2/S3Bucket": [
+      "simplyblock-operator"
+    ],
     "sriovfec.intel.com/v1/SriovFecClusterConfig": [
       "sriov-fec"
     ],
@@ -1435,6 +1453,12 @@
     "secrets.hashicorp.com/v1beta1/CSISecrets": [
       "vault-secrets-operator"
     ],
+    "secrets.hashicorp.com/v1beta1/VaultClusterIssuer": [
+      "vault-secrets-operator"
+    ],
+    "secrets.hashicorp.com/v1beta1/VaultIssuer": [
+      "vault-secrets-operator"
+    ],
     "installer.venafi.com/v1alpha1/VenafiInstall": [
       "vcp-operator"
     ],
@@ -1511,5 +1535,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-13T08:26:03.914481"
+  "timestamp": "2026-11-16T08:24:03.658416"
 }

@@ -1637,9 +1637,6 @@
     "cache.omarg.net/v1alpha1/Memcached": [
       "memcached-operator-ogaye"
     ],
-    "charts.quay.io/v1alpha1/Directpv": [
-      "minio-directpv"
-    ],
     "minkms.min.io/v1alpha1/MinKMS": [
       "minio-minkms-operator"
     ],
@@ -2713,6 +2710,12 @@
     "secrets.hashicorp.com/v1beta1/CSISecrets": [
       "vault-secrets-operator"
     ],
+    "secrets.hashicorp.com/v1beta1/VaultClusterIssuer": [
+      "vault-secrets-operator"
+    ],
+    "secrets.hashicorp.com/v1beta1/VaultIssuer": [
+      "vault-secrets-operator"
+    ],
     "installer.venafi.com/v1alpha1/VenafiInstall": [
       "vcp-operator"
     ],
@@ -2879,5 +2882,5 @@
       "zk-operator"
     ]
   },
-  "timestamp": "2026-11-13T08:13:50.551575"
+  "timestamp": "2026-11-16T08:12:18.073731"
 }

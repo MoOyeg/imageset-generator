@@ -1547,9 +1547,6 @@
     "merak.example.com/v1alpha1/MerakAIAgent": [
       "merak-ai-agent"
     ],
-    "charts.quay.io/v1alpha1/Directpv": [
-      "minio-directpv"
-    ],
     "minkms.min.io/v1alpha1/MinKMS": [
       "minio-minkms-operator"
     ],
@@ -2530,6 +2527,12 @@
     "secrets.hashicorp.com/v1beta1/CSISecrets": [
       "vault-secrets-operator"
     ],
+    "secrets.hashicorp.com/v1beta1/VaultClusterIssuer": [
+      "vault-secrets-operator"
+    ],
+    "secrets.hashicorp.com/v1beta1/VaultIssuer": [
+      "vault-secrets-operator"
+    ],
     "installer.venafi.com/v1alpha1/VenafiInstall": [
       "vcp-operator"
     ],
@@ -2696,5 +2699,5 @@
       "zk-operator"
     ]
   },
-  "timestamp": "2026-11-13T08:01:02.808615"
+  "timestamp": "2026-11-16T07:58:25.108560"
 }
