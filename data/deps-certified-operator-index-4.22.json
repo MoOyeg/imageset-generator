@@ -843,6 +843,12 @@
     "ai.security.f5.com/v1alpha1/SecurityOperator": [
       "f5-ai-security-operator"
     ],
+    "cis.f5.com/v1/F5BigIpCtlr": [
+      "f5-bigip-ctlr-operator"
+    ],
+    "fic.f5.com/v1/F5IpamCtlr": [
+      "f5-ipam-controller-operator"
+    ],
     "falcon.crowdstrike.com/v1alpha1/FalconAdmission": [
       "falcon-operator"
     ],
@@ -1356,6 +1362,9 @@
     "merak.example.com/v1alpha1/MerakAIAgent": [
       "merak-ai-agent"
     ],
+    "defender.microsoft.com/v1alpha1/DefenderEndpoint": [
+      "microsoft-defender-for-containers-operator"
+    ],
     "charts.quay.io/v1alpha1/Directpv": [
       "minio-directpv"
     ],
@@ -1516,6 +1525,9 @@
       "netscaler-operator"
     ],
     "netscaler.com/v1/NetscalerK8sGatewayController": [
+      "netscaler-operator"
+    ],
+    "netscaler.com/v1/NetscalerNodeController": [
       "netscaler-operator"
     ],
     "apm.neuvector.com/v1alpha1/Neuvector": [
@@ -2331,6 +2343,9 @@
     "trident.netapp.io/v1/TridentOrchestrator": [
       "trident-operator"
     ],
+    "protect.trident.netapp.io/v1/TridentProtect": [
+      "trident-protect-operator"
+    ],
     "csi.truenas.io/v1alpha1/TrueNASCSI": [
       "truenas-csi"
     ],
@@ -2587,5 +2602,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-16T08:23:10.211603"
+  "timestamp": "2026-11-25T08:17:53.572095"
 }

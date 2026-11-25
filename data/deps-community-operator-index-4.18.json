@@ -107,6 +107,21 @@
       ],
       "requires_gvks": []
     },
+    "k8s-overcommit": {
+      "requires_packages": [],
+      "requires_gvks": [
+        {
+          "group": "cert-manager.io",
+          "kind": "Certificate",
+          "version": "v1"
+        },
+        {
+          "group": "cert-manager.io",
+          "kind": "Issuer",
+          "version": "v1"
+        }
+      ]
+    },
     "kuadrant-operator": {
       "requires_packages": [
         {
@@ -816,6 +831,12 @@
     "fsx.services.k8s.aws/v1alpha1/FileSystem": [
       "ack-fsx-controller"
     ],
+    "fsx.services.k8s.aws/v1alpha1/Backup": [
+      "ack-fsx-controller"
+    ],
+    "fsx.services.k8s.aws/v1alpha1/DataRepositoryAssociation": [
+      "ack-fsx-controller"
+    ],
     "glue.services.k8s.aws/v1alpha1/Job": [
       "ack-glue-controller"
     ],
@@ -949,6 +970,9 @@
       "ack-opensearchserverless-controller"
     ],
     "opensearchserverless.services.k8s.aws/v1alpha1/LifecyclePolicy": [
+      "ack-opensearchserverless-controller"
+    ],
+    "opensearchserverless.services.k8s.aws/v1alpha1/CollectionGroup": [
       "ack-opensearchserverless-controller"
     ],
     "opensearchservice.services.k8s.aws/v1alpha1/Domain": [
@@ -2979,6 +3003,12 @@
     "k8gb.absa.oss/v1beta1/Gslb": [
       "k8gb"
     ],
+    "overcommit.inditex.dev/v1alphav1/Overcommit": [
+      "k8s-overcommit"
+    ],
+    "overcommit.inditex.dev/v1alphav1/OvercommitClass": [
+      "k8s-overcommit"
+    ],
     "kairos.maximilianopizarro.github.io/v1alpha1/KairosAgent": [
       "kairos-operator"
     ],
@@ -4344,6 +4374,9 @@
     "servicebinding.io/v1beta1/ServiceBinding": [
       "service-binding-operator"
     ],
+    "shiftwise.ai/v1alpha1/ShiftWise": [
+      "shiftwise-operator"
+    ],
     "operator.shipwright.io/v1alpha1/ShipwrightBuild": [
       "shipwright-operator"
     ],
@@ -5191,5 +5224,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-11-16T08:17:19.617256"
+  "timestamp": "2026-11-25T08:12:05.891693"
 }

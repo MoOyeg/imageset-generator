@@ -1231,6 +1231,12 @@
       "channel": "7.14.x"
     },
     {
+      "package": "amq-broker-rhel9",
+      "name": "amq-broker-rhel9",
+      "version": "7.14.1-opr-1+0.1794427551.p",
+      "channel": "7.14.x"
+    },
+    {
       "package": "amq-streams",
       "name": "amq-streams",
       "version": "3.0.0-9",
@@ -1741,6 +1747,12 @@
       "channel": "amq-streams-3.2.x"
     },
     {
+      "package": "amq-streams",
+      "name": "amq-streams",
+      "version": "3.2.2-9",
+      "channel": "amq-streams-3.2.x"
+    },
+    {
       "package": "amq-streams-console",
       "name": "amq-streams-console",
       "version": "2.8.0-13",
@@ -2059,6 +2071,12 @@
       "channel": "amq-streams-3.2.x"
     },
     {
+      "package": "amq-streams-console",
+      "name": "amq-streams-console",
+      "version": "3.2.2-6",
+      "channel": "amq-streams-3.2.x"
+    },
+    {
       "package": "amq-streams-proxy",
       "name": "amq-streams-proxy",
       "version": "3.0.0-5",
@@ -2194,6 +2212,12 @@
       "package": "amq-streams-proxy",
       "name": "amq-streams-proxy",
       "version": "3.2.2-6",
+      "channel": "amq-streams-3.2.x"
+    },
+    {
+      "package": "amq-streams-proxy",
+      "name": "amq-streams-proxy",
+      "version": "3.2.2-7",
       "channel": "amq-streams-3.2.x"
     },
     {
@@ -2800,6 +2824,18 @@
       "package": "ansible-automation-platform-operator",
       "name": "ansible-automation-platform-operator",
       "version": "2.4.0+0.1793887686",
+      "channel": "stable-2.4-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.4.0+0.1794385968",
+      "channel": "stable-2.4"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.4.0+0.1794390285",
       "channel": "stable-2.4-cluster-scoped"
     },
     {
@@ -3597,6 +3633,18 @@
     {
       "package": "ansible-automation-platform-operator",
       "name": "ansible-automation-platform-operator",
+      "version": "2.6.0+0.1794615193",
+      "channel": "stable-2.6"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.6.0+0.1794615226",
+      "channel": "stable-2.6-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
       "version": "2.7.0+0.1779173639",
       "channel": "stable-2.7"
     },
@@ -3785,6 +3833,18 @@
       "name": "ansible-automation-platform-operator",
       "version": "2.7.0+0.1794269743",
       "channel": "stable-2.7"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1794591164",
+      "channel": "stable-2.7"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1794591166",
+      "channel": "stable-2.7-cluster-scoped"
     },
     {
       "package": "ansible-cloud-addons-operator",
@@ -4312,6 +4372,12 @@
       "package": "apicurio-registry-3",
       "name": "apicurio-registry-3",
       "version": "3.3.3-r2",
+      "channel": "3.3.x"
+    },
+    {
+      "package": "apicurio-registry-3",
+      "name": "apicurio-registry-3",
+      "version": "3.3.4-r1",
       "channel": "3.3.x"
     },
     {
@@ -8338,6 +8404,12 @@
       "package": "cryostat-operator",
       "name": "cryostat-operator",
       "version": "4.2.0+15",
+      "channel": "stable"
+    },
+    {
+      "package": "cryostat-operator",
+      "name": "cryostat-operator",
+      "version": "4.2.0+16",
       "channel": "stable"
     },
     {
@@ -20127,6 +20199,12 @@
     {
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
+      "version": "1.20.12",
+      "channel": "gitops-1.20"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
       "version": "1.20.2",
       "channel": "gitops-1.20"
     },
@@ -20223,6 +20301,12 @@
     {
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
+      "version": "1.21.8",
+      "channel": "gitops-1.21"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
       "version": "1.22.0",
       "channel": "gitops-1.22"
     },
@@ -20242,6 +20326,12 @@
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
       "version": "1.22.3",
+      "channel": "gitops-1.22"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
+      "version": "1.22.4",
       "channel": "gitops-1.22"
     },
     {
@@ -26139,6 +26229,12 @@
     {
       "package": "rhbk-operator",
       "name": "rhbk-operator",
+      "version": "26.4.18-opr.2",
+      "channel": "stable-v26"
+    },
+    {
+      "package": "rhbk-operator",
+      "name": "rhbk-operator",
       "version": "26.4.2-opr.1",
       "channel": "stable-v26"
     },
@@ -26230,6 +26326,12 @@
       "package": "rhbk-operator",
       "name": "rhbk-operator",
       "version": "26.6.9-opr.1",
+      "channel": "stable-v26"
+    },
+    {
+      "package": "rhbk-operator",
+      "name": "rhbk-operator",
+      "version": "26.6.9-opr.2",
       "channel": "stable-v26"
     },
     {
@@ -30715,7 +30817,7 @@
       "channel": "preview"
     }
   ],
-  "count": 5119,
+  "count": 5136,
   "source": "opm",
-  "timestamp": "2026-11-16T08:02:00.514717"
+  "timestamp": "2026-11-25T07:58:02.694306"
 }

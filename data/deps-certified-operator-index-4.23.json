@@ -490,6 +490,12 @@
     "packageregistry.k8s.elastic.co/v1alpha1/PackageRegistry": [
       "elasticsearch-eck-operator-certified"
     ],
+    "cis.f5.com/v1/F5BigIpCtlr": [
+      "f5-bigip-ctlr-operator"
+    ],
+    "fic.f5.com/v1/F5IpamCtlr": [
+      "f5-ipam-controller-operator"
+    ],
     "falcon.crowdstrike.com/v1alpha1/FalconAdmission": [
       "falcon-operator"
     ],
@@ -892,6 +898,9 @@
     "merak.example.com/v1alpha1/MerakAIAgent": [
       "merak-ai-agent"
     ],
+    "defender.microsoft.com/v1alpha1/DefenderEndpoint": [
+      "microsoft-defender-for-containers-operator"
+    ],
     "charts.quay.io/v1alpha1/Directpv": [
       "minio-directpv"
     ],
@@ -1052,6 +1061,9 @@
       "netscaler-operator"
     ],
     "netscaler.com/v1/NetscalerK8sGatewayController": [
+      "netscaler-operator"
+    ],
+    "netscaler.com/v1/NetscalerNodeController": [
       "netscaler-operator"
     ],
     "apm.neuvector.com/v1alpha1/Neuvector": [
@@ -1396,6 +1408,9 @@
     "tenantoperator.stakater.com/v1beta1/ResourceSupervisor": [
       "tenant-operator"
     ],
+    "tenanttab.denegra.ai/v1alpha1/TenantTab": [
+      "tenanttab-operator"
+    ],
     "lmcache.lmcache.ai/v1alpha1/CacheBlendEngine": [
       "tensormesh-platform"
     ],
@@ -1404,6 +1419,9 @@
     ],
     "lmcache.lmcache.ai/v1alpha1/LMCacheEngine": [
       "tensormesh-platform"
+    ],
+    "protect.trident.netapp.io/v1/TridentProtect": [
+      "trident-protect-operator"
     ],
     "csi.truenas.io/v1alpha1/TrueNASCSI": [
       "truenas-csi"
@@ -1535,5 +1553,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-16T08:24:03.658416"
+  "timestamp": "2026-11-25T08:18:44.722718"
 }

@@ -1643,6 +1643,12 @@
     "generators.external-secrets.io/v1alpha1/CloudsmithAccessToken": [
       "openshift-external-secrets-operator"
     ],
+    "generators.external-secrets.io/v1alpha1/BeyondtrustWorkloadCredentialsDynamicSecret": [
+      "openshift-external-secrets-operator"
+    ],
+    "generators.external-secrets.io/v1alpha1/GitlabDeployToken": [
+      "openshift-external-secrets-operator"
+    ],
     "argoproj.io/v1alpha1/AnalysisRun": [
       "openshift-gitops-operator"
     ],
@@ -1801,6 +1807,9 @@
     ],
     "spire.spiffe.io/v1alpha1/ClusterStaticEntry": [
       "openshift-zero-trust-workload-identity-manager"
+    ],
+    "operator.openstack.org/v1beta1/OpenStack": [
+      "openstack-operator"
     ],
     "opentelemetry.io/v1alpha1/Instrumentation": [
       "opentelemetry-product"
@@ -2622,5 +2631,5 @@
       "volsync-product"
     ]
   },
-  "timestamp": "2026-11-16T08:22:47.505758"
+  "timestamp": "2026-11-25T08:17:36.258154"
 }

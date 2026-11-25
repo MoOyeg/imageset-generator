@@ -1632,6 +1632,12 @@
       "package": "ack-athena-controller",
       "name": "ack-athena-controller",
       "version": "1.11.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-athena-controller",
+      "name": "ack-athena-controller",
+      "version": "1.11.1",
       "keywords": [
         "athena",
         "aws",
@@ -4233,6 +4239,12 @@
       "package": "ack-dynamodb-controller",
       "name": "ack-dynamodb-controller",
       "version": "1.15.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-dynamodb-controller",
+      "name": "ack-dynamodb-controller",
+      "version": "1.16.0",
       "keywords": [
         "dynamodb",
         "aws",
@@ -4984,6 +4996,12 @@
       "package": "ack-ec2-controller",
       "name": "ack-ec2-controller",
       "version": "1.24.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ec2-controller",
+      "name": "ack-ec2-controller",
+      "version": "1.25.1",
       "keywords": [
         "ec2",
         "aws",
@@ -8351,6 +8369,12 @@
       "package": "ack-fsx-controller",
       "name": "ack-fsx-controller",
       "version": "0.2.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-fsx-controller",
+      "name": "ack-fsx-controller",
+      "version": "0.4.0",
       "keywords": [
         "fsx",
         "aws",
@@ -9212,6 +9236,12 @@
       "package": "ack-kafka-controller",
       "name": "ack-kafka-controller",
       "version": "1.14.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-kafka-controller",
+      "name": "ack-kafka-controller",
+      "version": "1.15.0",
       "keywords": [
         "kafka",
         "aws",
@@ -10247,6 +10277,12 @@
       "package": "ack-kms-controller",
       "name": "ack-kms-controller",
       "version": "1.6.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-kms-controller",
+      "name": "ack-kms-controller",
+      "version": "1.8.0",
       "keywords": [
         "kms",
         "aws",
@@ -10530,13 +10566,6 @@
       "package": "ack-lambda-controller",
       "name": "ack-lambda-controller",
       "version": "1.19.0",
-      "keywords": [
-        "lambda",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS Lambda controller is a service controller for managing Lambda resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -10549,6 +10578,19 @@
       "package": "ack-lambda-controller",
       "name": "ack-lambda-controller",
       "version": "1.2.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-lambda-controller",
+      "name": "ack-lambda-controller",
+      "version": "1.20.0",
+      "keywords": [
+        "lambda",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS Lambda controller is a service controller for managing Lambda resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -11483,6 +11525,12 @@
       "package": "ack-mwaaserverless-controller",
       "name": "ack-mwaaserverless-controller",
       "version": "0.2.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-mwaaserverless-controller",
+      "name": "ack-mwaaserverless-controller",
+      "version": "0.4.0",
       "keywords": [
         "mwaaserverless",
         "aws",
@@ -11737,6 +11785,12 @@
       "package": "ack-opensearchserverless-controller",
       "name": "ack-opensearchserverless-controller",
       "version": "1.5.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-opensearchserverless-controller",
+      "name": "ack-opensearchserverless-controller",
+      "version": "1.7.0",
       "keywords": [
         "opensearchserverless",
         "aws",
@@ -11953,6 +12007,19 @@
     {
       "package": "ack-opensearchservice-controller",
       "name": "ack-opensearchservice-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "opensearchservice",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS OpenSearch Service controller is a service controller for managing OpenSearch Service resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-opensearchservice-controller",
+      "name": "ack-opensearchservice-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -12068,13 +12135,6 @@
       "package": "ack-opensearchservice-controller",
       "name": "ack-opensearchservice-controller",
       "version": "1.9.0",
-      "keywords": [
-        "opensearchservice",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS OpenSearch Service controller is a service controller for managing OpenSearch Service resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -12279,6 +12339,12 @@
       "package": "ack-organizations-controller",
       "name": "ack-organizations-controller",
       "version": "1.7.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-organizations-controller",
+      "name": "ack-organizations-controller",
+      "version": "1.8.0",
       "keywords": [
         "organizations",
         "aws",
@@ -13063,6 +13129,12 @@
       "package": "ack-ram-controller",
       "name": "ack-ram-controller",
       "version": "1.7.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ram-controller",
+      "name": "ack-ram-controller",
+      "version": "1.8.0",
       "keywords": [
         "ram",
         "aws",
@@ -13364,6 +13436,12 @@
       "package": "ack-rds-controller",
       "name": "ack-rds-controller",
       "version": "1.15.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-rds-controller",
+      "name": "ack-rds-controller",
+      "version": "1.15.1",
       "keywords": [
         "rds",
         "aws",
@@ -14784,6 +14862,12 @@
       "package": "ack-s3-controller",
       "name": "ack-s3-controller",
       "version": "1.15.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-s3-controller",
+      "name": "ack-s3-controller",
+      "version": "1.16.0",
       "keywords": [
         "s3",
         "aws",
@@ -15080,6 +15164,12 @@
       "package": "ack-s3files-controller",
       "name": "ack-s3files-controller",
       "version": "1.3.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-s3files-controller",
+      "name": "ack-s3files-controller",
+      "version": "1.5.0",
       "keywords": [
         "s3files",
         "aws",
@@ -15141,6 +15231,12 @@
       "package": "ack-s3tables-controller",
       "name": "ack-s3tables-controller",
       "version": "1.4.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-s3tables-controller",
+      "name": "ack-s3tables-controller",
+      "version": "1.5.0",
       "keywords": [
         "s3tables",
         "aws",
@@ -15208,6 +15304,12 @@
       "package": "ack-s3vectors-controller",
       "name": "ack-s3vectors-controller",
       "version": "1.4.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-s3vectors-controller",
+      "name": "ack-s3vectors-controller",
+      "version": "1.5.0",
       "keywords": [
         "s3vectors",
         "aws",
@@ -15245,6 +15347,12 @@
       "package": "ack-sagemaker-controller",
       "name": "ack-sagemaker-controller",
       "version": "1.12.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-sagemaker-controller",
+      "name": "ack-sagemaker-controller",
+      "version": "1.13.0",
       "keywords": [
         "sagemaker",
         "aws",
@@ -16539,6 +16647,19 @@
     {
       "package": "ack-sqs-controller",
       "name": "ack-sqs-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "sqs",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS SQS controller is a service controller for managing SQS resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-sqs-controller",
+      "name": "ack-sqs-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -16666,13 +16787,6 @@
       "package": "ack-sqs-controller",
       "name": "ack-sqs-controller",
       "version": "1.9.0",
-      "keywords": [
-        "sqs",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS SQS controller is a service controller for managing SQS resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -17082,6 +17196,12 @@
       "package": "ack-wafv2-controller",
       "name": "ack-wafv2-controller",
       "version": "1.8.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-wafv2-controller",
+      "name": "ack-wafv2-controller",
+      "version": "1.9.0",
       "keywords": [
         "wafv2",
         "aws",
@@ -18618,6 +18738,18 @@
       "package": "attune",
       "name": "attune",
       "version": "0.1.37",
+      "channel": "stable"
+    },
+    {
+      "package": "attune",
+      "name": "attune",
+      "version": "0.1.38",
+      "channel": "stable"
+    },
+    {
+      "package": "attune",
+      "name": "attune",
+      "version": "0.1.39",
       "keywords": [
         "kubernetes",
         "autoscaling",
@@ -20675,10 +20807,6 @@
       "package": "dapr-kubernetes-operator",
       "name": "dapr-kubernetes-operator",
       "version": "0.0.15",
-      "keywords": [
-        "dapr"
-      ],
-      "description": "Dapr Control Plane Operator",
       "channel": "alpha"
     },
     {
@@ -20715,6 +20843,26 @@
       "package": "dapr-kubernetes-operator",
       "name": "dapr-kubernetes-operator",
       "version": "0.0.9",
+      "channel": "alpha"
+    },
+    {
+      "package": "dapr-kubernetes-operator",
+      "name": "dapr-kubernetes-operator",
+      "version": "1.18.10",
+      "keywords": [
+        "dapr"
+      ],
+      "description": "Dapr Control Plane Operator",
+      "channel": "dapr-1.18"
+    },
+    {
+      "package": "dapr-kubernetes-operator",
+      "name": "dapr-kubernetes-operator",
+      "version": "1.19.1",
+      "keywords": [
+        "dapr"
+      ],
+      "description": "Dapr Control Plane Operator",
       "channel": "alpha"
     },
     {
@@ -20926,6 +21074,12 @@
       "package": "datadog-operator",
       "name": "datadog-operator",
       "version": "1.31.2",
+      "channel": "stable"
+    },
+    {
+      "package": "datadog-operator",
+      "name": "datadog-operator",
+      "version": "1.32.0",
       "keywords": [
         "Datadog",
         "Monitoring",
@@ -21270,6 +21424,161 @@
       "channel": "stable"
     },
     {
+      "package": "dotvirt-operator",
+      "name": "dotvirt-operator",
+      "version": "0.0.27",
+      "keywords": [
+        "kubevirt",
+        "gitops",
+        "argocd",
+        "virtualization",
+        "vcenter",
+        "openshift"
+      ],
+      "description": "Installs dotvirt, a vCenter-like GitOps WebUI for KubeVirt, with its platform/tenant tier.",
+      "channel": "stable-v0"
+    },
+    {
+      "package": "dotvirt-operator",
+      "name": "dotvirt-operator",
+      "version": "0.0.28",
+      "keywords": [
+        "kubevirt",
+        "gitops",
+        "argocd",
+        "virtualization",
+        "openshift"
+      ],
+      "description": "Installs dotvirt, a GitOps web console for KubeVirt with a point-and-click workflow familiar to vSphere admins, plus its platform/tenant tier.",
+      "channel": "stable-v0"
+    },
+    {
+      "package": "dotvirt-operator",
+      "name": "dotvirt-operator",
+      "version": "0.0.29",
+      "keywords": [
+        "kubevirt",
+        "gitops",
+        "argocd",
+        "virtualization",
+        "openshift"
+      ],
+      "description": "Installs dotvirt, a GitOps web console for KubeVirt with a point-and-click workflow familiar to vSphere admins, plus its platform/tenant tier.",
+      "channel": "stable-v0"
+    },
+    {
+      "package": "dotvirt-operator",
+      "name": "dotvirt-operator",
+      "version": "0.0.32",
+      "keywords": [
+        "kubevirt",
+        "gitops",
+        "argocd",
+        "virtualization",
+        "openshift"
+      ],
+      "description": "Installs dotvirt, a GitOps web console for KubeVirt with a point-and-click workflow familiar to vSphere admins, plus its platform/tenant tier.",
+      "channel": "stable-v0"
+    },
+    {
+      "package": "dotvirt-operator",
+      "name": "dotvirt-operator",
+      "version": "0.0.35",
+      "keywords": [
+        "kubevirt",
+        "gitops",
+        "argocd",
+        "virtualization",
+        "openshift"
+      ],
+      "description": "Installs dotvirt, a GitOps web console for KubeVirt with a point-and-click workflow familiar to virtualization admins, plus its platform/tenant tier.",
+      "channel": "stable-v0"
+    },
+    {
+      "package": "dotvirt-operator",
+      "name": "dotvirt-operator",
+      "version": "0.0.36",
+      "keywords": [
+        "kubevirt",
+        "gitops",
+        "argocd",
+        "virtualization",
+        "openshift"
+      ],
+      "description": "Installs dotvirt, a GitOps web console for KubeVirt with a point-and-click workflow familiar to virtualization admins, plus its platform/tenant tier.",
+      "channel": "stable-v0"
+    },
+    {
+      "package": "dotvirt-operator",
+      "name": "dotvirt-operator",
+      "version": "0.0.37",
+      "keywords": [
+        "kubevirt",
+        "gitops",
+        "argocd",
+        "virtualization",
+        "openshift"
+      ],
+      "description": "Installs dotvirt, a GitOps web console for KubeVirt with a point-and-click workflow familiar to virtualization admins, plus its platform/tenant tier.",
+      "channel": "stable-v0"
+    },
+    {
+      "package": "dotvirt-operator",
+      "name": "dotvirt-operator",
+      "version": "0.1.0",
+      "keywords": [
+        "kubevirt",
+        "gitops",
+        "argocd",
+        "virtualization",
+        "openshift"
+      ],
+      "description": "Installs dotvirt, a GitOps web console for KubeVirt with a point-and-click workflow familiar to virtualization admins, plus its platform/tenant tier.",
+      "channel": "stable-v0"
+    },
+    {
+      "package": "dotvirt-operator",
+      "name": "dotvirt-operator",
+      "version": "0.2.0",
+      "keywords": [
+        "kubevirt",
+        "gitops",
+        "argocd",
+        "virtualization",
+        "openshift"
+      ],
+      "description": "Installs dotvirt, a GitOps web console for KubeVirt with a point-and-click workflow familiar to virtualization admins, plus its platform/tenant tier.",
+      "channel": "stable-v0"
+    },
+    {
+      "package": "dotvirt-operator",
+      "name": "dotvirt-operator",
+      "version": "0.2.2",
+      "keywords": [
+        "kubevirt",
+        "gitops",
+        "argocd",
+        "virtualization",
+        "openshift"
+      ],
+      "description": "Installs dotvirt, a GitOps web console for KubeVirt with a point-and-click workflow familiar to virtualization admins, plus its platform/tenant tier.",
+      "channel": "stable-v0"
+    },
+    {
+      "package": "dotvirt-operator",
+      "name": "dotvirt-operator",
+      "version": "0.2.5",
+      "keywords": [
+        "kubevirt",
+        "gitops",
+        "argocd",
+        "virtualization",
+        "openshift"
+      ],
+      "description": "Installs dotvirt, a GitOps web console for KubeVirt with a point-and-click workflow familiar to virtualization admins, plus its platform/tenant tier.",
+      "channel": "stable-v0"
+    },
+    {
       "package": "dynatrace-operator",
       "name": "dynatrace-operator",
       "version": "0.5.0",
@@ -21605,6 +21914,12 @@
       "package": "eclipse-che",
       "name": "eclipse-che",
       "version": "7.124.0",
+      "channel": "stable"
+    },
+    {
+      "package": "eclipse-che",
+      "name": "eclipse-che",
+      "version": "7.125.0",
       "keywords": [
         "eclipse che",
         "workspaces",
@@ -22022,6 +22337,12 @@
       "package": "edp-keycloak-operator",
       "name": "edp-keycloak-operator",
       "version": "1.35.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "edp-keycloak-operator",
+      "name": "edp-keycloak-operator",
+      "version": "1.36.0",
       "keywords": [
         "authentication",
         "authorization",
@@ -23486,6 +23807,12 @@
       "package": "grafana-operator",
       "name": "grafana-operator",
       "version": "5.25.0",
+      "channel": "v5"
+    },
+    {
+      "package": "grafana-operator",
+      "name": "grafana-operator",
+      "version": "5.26.0",
       "keywords": [
         "Grafana",
         "Metrics",
@@ -23873,6 +24200,12 @@
       "package": "hyperfoil-bundle",
       "name": "hyperfoil-bundle",
       "version": "0.26.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "hyperfoil-bundle",
+      "name": "hyperfoil-bundle",
+      "version": "0.29.3",
       "keywords": [
         "hyperfoil",
         "benchmark",
@@ -24372,6 +24705,21 @@
         "multi-cluster"
       ],
       "description": "A cloud native Kubernetes Global Balancer",
+      "channel": "alpha"
+    },
+    {
+      "package": "k8s-overcommit",
+      "name": "k8s-overcommit",
+      "version": "1.3.6",
+      "keywords": [
+        "ocp",
+        "k8s",
+        "overcommit",
+        "scheduling",
+        "capacity",
+        "resources"
+      ],
+      "description": "Lower pod resource requests from declarative overcommit classes, so the scheduler can pack more workloads per node.",
       "channel": "alpha"
     },
     {
@@ -26231,6 +26579,19 @@
       ],
       "description": "Konveyor is an open-source application modernization platform that helps organizations safely and predictably modernize applications to Kubernetes at scale.",
       "channel": "alpha"
+    },
+    {
+      "package": "konveyor-operator",
+      "name": "konveyor-operator",
+      "version": "0.11.1",
+      "keywords": [
+        "modernization",
+        "migration",
+        "konveyor",
+        "tackle"
+      ],
+      "description": "Konveyor is an open-source application modernization platform that helps organizations safely and predictably modernize applications to Kubernetes at scale.",
+      "channel": "konveyor-0.11"
     },
     {
       "package": "konveyor-operator",
@@ -29116,6 +29477,21 @@
     {
       "package": "oc-mirror",
       "name": "oc-mirror",
+      "version": "0.1.10",
+      "keywords": [
+        "mirror",
+        "ocp",
+        "images",
+        "operator",
+        "catalog",
+        "disconnected"
+      ],
+      "description": "Mirrors OpenShift releases, operator catalogs, Helm charts and additional images into private registries behind air-gapped or restricted networks, with declarative ImageSets, drift healing and generated IDMS/ITMS resources.",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "oc-mirror",
+      "name": "oc-mirror",
       "version": "0.1.6",
       "keywords": [
         "mirror",
@@ -29238,6 +29614,18 @@
       "package": "ocp-kea-dhcp",
       "name": "ocp-kea-dhcp",
       "version": "0.0.33",
+      "channel": "alpha"
+    },
+    {
+      "package": "ocp-kea-dhcp",
+      "name": "ocp-kea-dhcp",
+      "version": "0.0.34",
+      "channel": "alpha"
+    },
+    {
+      "package": "ocp-kea-dhcp",
+      "name": "ocp-kea-dhcp",
+      "version": "0.0.35",
       "keywords": [
         "dhcp",
         "kea",
@@ -29733,6 +30121,12 @@
       "package": "opentelemetry-operator",
       "name": "opentelemetry-operator",
       "version": "0.161.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "opentelemetry-operator",
+      "name": "opentelemetry-operator",
+      "version": "0.163.0",
       "keywords": [
         "opentelemetry",
         "tracing",
@@ -29897,6 +30291,19 @@
       "package": "patterns-operator",
       "name": "patterns-operator",
       "version": "0.0.82",
+      "keywords": [
+        "Validated",
+        "Pattern",
+        "Blueprint",
+        "Architecture"
+      ],
+      "description": "An operator to deploy and manage architecture patterns from https://validatedpatterns.io. \\nThis operator collects some Analytics like cluster version, cloud type, etc. To disable this\\nadd \"ANALYTICS: false\" to the environment variables in the subscription.",
+      "channel": "fast"
+    },
+    {
+      "package": "patterns-operator",
+      "name": "patterns-operator",
+      "version": "0.0.83",
       "keywords": [
         "Validated",
         "Pattern",
@@ -30441,6 +30848,12 @@
       "package": "redkey-operator",
       "name": "redkey-operator",
       "version": "0.2.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "redkey-operator",
+      "name": "redkey-operator",
+      "version": "0.2.1",
       "keywords": [
         "redis",
         "valkey",
@@ -30646,7 +31059,7 @@
     {
       "package": "ruptura-operator",
       "name": "ruptura-operator",
-      "version": "1.4.2",
+      "version": "1.4.10",
       "keywords": [
         "monitoring",
         "observability",
@@ -30656,6 +31069,18 @@
         "openshift"
       ],
       "description": "Names Kubernetes workload failures before and as they happen, with evidence and a recommended action.",
+      "channel": "alpha"
+    },
+    {
+      "package": "ruptura-operator",
+      "name": "ruptura-operator",
+      "version": "1.4.2",
+      "channel": "alpha"
+    },
+    {
+      "package": "ruptura-operator",
+      "name": "ruptura-operator",
+      "version": "1.4.8",
       "channel": "alpha"
     },
     {
@@ -32089,6 +32514,12 @@
       "package": "strimzi-kafka-operator",
       "name": "strimzi-kafka-operator",
       "version": "1.3.1",
+      "channel": "strimzi-1.3.x"
+    },
+    {
+      "package": "strimzi-kafka-operator",
+      "name": "strimzi-kafka-operator",
+      "version": "1.3.2",
       "keywords": [
         "kafka",
         "messaging",
@@ -32424,6 +32855,48 @@
       "package": "tls-compliance-operator",
       "name": "tls-compliance-operator",
       "version": "1.1.19",
+      "keywords": [
+        "TLS",
+        "security",
+        "compliance",
+        "certificates",
+        "post-quantum"
+      ],
+      "description": "Continuously discovers TLS endpoints and reports their protocol, certificate, and compliance status.",
+      "channel": "stable"
+    },
+    {
+      "package": "tls-compliance-operator",
+      "name": "tls-compliance-operator",
+      "version": "1.1.20",
+      "keywords": [
+        "TLS",
+        "security",
+        "compliance",
+        "certificates",
+        "post-quantum"
+      ],
+      "description": "Continuously discovers TLS endpoints and reports their protocol, certificate, and compliance status.",
+      "channel": "stable"
+    },
+    {
+      "package": "tls-compliance-operator",
+      "name": "tls-compliance-operator",
+      "version": "1.2.0",
+      "keywords": [
+        "TLS",
+        "security",
+        "compliance",
+        "certificates",
+        "post-quantum"
+      ],
+      "description": "Continuously discovers TLS endpoints and reports their protocol, certificate, and compliance status.",
+      "channel": "stable"
+    },
+    {
+      "package": "tls-compliance-operator",
+      "name": "tls-compliance-operator",
+      "version": "1.2.1",
       "keywords": [
         "TLS",
         "security",
@@ -33572,7 +34045,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 5040,
+  "count": 5094,
   "source": "opm",
-  "timestamp": "2026-11-16T08:25:11.755598"
+  "timestamp": "2026-11-25T08:20:01.657119"
 }

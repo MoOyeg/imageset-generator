@@ -39,6 +39,10 @@
         {
           "packageName": "recipe",
           "versionRange": "4.22.3-rhodf"
+        },
+        {
+          "packageName": "ocs-tls-profiles",
+          "versionRange": "5.0.0-rhodf"
         }
       ],
       "requires_gvks": []
@@ -93,6 +97,10 @@
         {
           "packageName": "odr-hub-operator",
           "versionRange": "<=4.22.3"
+        },
+        {
+          "packageName": "ocs-tls-profiles",
+          "versionRange": "<=5.0.0"
         }
       ],
       "requires_gvks": []
@@ -535,6 +543,9 @@
       "cephcsi-operator"
     ],
     "csi.ceph.io/v1alpha1/OperatorConfig": [
+      "cephcsi-operator"
+    ],
+    "csi.ceph.io/v1/ClientProfileReplication": [
       "cephcsi-operator"
     ],
     "updateservice.operator.openshift.io/v1/UpdateService": [
@@ -1404,6 +1415,30 @@
     "ramendr.openshift.io/v1alpha1/DRPolicy": [
       "odr-hub-operator"
     ],
+    "network.openperouter.io/v1alpha1/L2VNI": [
+      "openperouter-operator"
+    ],
+    "network.openperouter.io/v1alpha1/L3Passthrough": [
+      "openperouter-operator"
+    ],
+    "network.openperouter.io/v1alpha1/L3VNI": [
+      "openperouter-operator"
+    ],
+    "network.openperouter.io/v1alpha1/L3VPN": [
+      "openperouter-operator"
+    ],
+    "network.openperouter.io/v1alpha1/OpenPERouter": [
+      "openperouter-operator"
+    ],
+    "network.openperouter.io/v1alpha1/RawFRRConfig": [
+      "openperouter-operator"
+    ],
+    "network.openperouter.io/v1alpha1/RouterNodeConfigurationStatus": [
+      "openperouter-operator"
+    ],
+    "network.openperouter.io/v1alpha1/Underlay": [
+      "openperouter-operator"
+    ],
     "acme.cert-manager.io/v1/Challenge": [
       "openshift-cert-manager-operator"
     ],
@@ -1543,6 +1578,12 @@
       "openshift-external-secrets-operator"
     ],
     "operator.openshift.io/v1alpha1/ExternalSecretsManager": [
+      "openshift-external-secrets-operator"
+    ],
+    "generators.external-secrets.io/v1alpha1/BeyondtrustWorkloadCredentialsDynamicSecret": [
+      "openshift-external-secrets-operator"
+    ],
+    "generators.external-secrets.io/v1alpha1/GitlabDeployToken": [
       "openshift-external-secrets-operator"
     ],
     "argoproj.io/v1alpha1/AnalysisRun": [
@@ -2392,5 +2433,5 @@
       "volsync-product"
     ]
   },
-  "timestamp": "2026-11-16T08:24:42.432987"
+  "timestamp": "2026-11-25T08:19:31.705205"
 }

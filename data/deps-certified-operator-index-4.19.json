@@ -1056,6 +1056,9 @@
     "cis.f5.com/v1/F5BigIpCtlr": [
       "f5-bigip-ctlr-operator"
     ],
+    "fic.f5.com/v1/F5IpamCtlr": [
+      "f5-ipam-controller-operator"
+    ],
     "falcon.crowdstrike.com/v1alpha1/FalconAdmission": [
       "falcon-operator"
     ],
@@ -1259,6 +1262,12 @@
     ],
     "infra.hpe.com/v1alpha1/HPEServerProfileTemplate": [
       "hpeoneview-operator"
+    ],
+    "csi.hitachi.com/v1/HSPC": [
+      "hspc-operator"
+    ],
+    "csi.hitachi.com/v1/GadPairAction": [
+      "hspc-operator"
     ],
     "hulft.saison-technology.com/v1/Hulft": [
       "hulft"
@@ -1760,6 +1769,9 @@
       "netscaler-operator"
     ],
     "netscaler.com/v1/NetscalerK8sGatewayController": [
+      "netscaler-operator"
+    ],
+    "netscaler.com/v1/NetscalerNodeController": [
       "netscaler-operator"
     ],
     "apm.neuvector.com/v1alpha1/Neuvector": [
@@ -2779,6 +2791,9 @@
     "trident.netapp.io/v1/TridentConfigurator": [
       "trident-operator"
     ],
+    "protect.trident.netapp.io/v1/TridentProtect": [
+      "trident-protect-operator"
+    ],
     "tvo.trilio.io/v1/TVOBackupTarget": [
       "tvo-operator"
     ],
@@ -3047,5 +3062,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-16T08:18:30.338630"
+  "timestamp": "2026-11-25T08:13:15.037358"
 }

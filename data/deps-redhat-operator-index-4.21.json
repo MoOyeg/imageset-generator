@@ -1582,6 +1582,12 @@
     "generators.external-secrets.io/v1alpha1/CloudsmithAccessToken": [
       "openshift-external-secrets-operator"
     ],
+    "generators.external-secrets.io/v1alpha1/BeyondtrustWorkloadCredentialsDynamicSecret": [
+      "openshift-external-secrets-operator"
+    ],
+    "generators.external-secrets.io/v1alpha1/GitlabDeployToken": [
+      "openshift-external-secrets-operator"
+    ],
     "argoproj.io/v1alpha1/AnalysisRun": [
       "openshift-gitops-operator"
     ],
@@ -2582,5 +2588,5 @@
       "volsync-product"
     ]
   },
-  "timestamp": "2026-11-16T08:21:18.211396"
+  "timestamp": "2026-11-25T08:15:53.574872"
 }

@@ -476,6 +476,12 @@
     "packageregistry.k8s.elastic.co/v1alpha1/PackageRegistry": [
       "elasticsearch-eck-operator-certified"
     ],
+    "cis.f5.com/v1/F5BigIpCtlr": [
+      "f5-bigip-ctlr-operator"
+    ],
+    "fic.f5.com/v1/F5IpamCtlr": [
+      "f5-ipam-controller-operator"
+    ],
     "falcon.crowdstrike.com/v1alpha1/FalconAdmission": [
       "falcon-operator"
     ],
@@ -547,6 +553,21 @@
     ],
     "compute.functionmesh.io/v1alpha1/Source": [
       "function-mesh"
+    ],
+    "nvidia.com/v1/ClusterPolicy": [
+      "gpu-operator-certified"
+    ],
+    "nvidia.com/v1alpha1/GPUCluster": [
+      "gpu-operator-certified"
+    ],
+    "nvidia.com/v1alpha1/NVIDIADriver": [
+      "gpu-operator-certified"
+    ],
+    "resource.nvidia.com/v1beta1/ComputeDomain": [
+      "gpu-operator-certified"
+    ],
+    "resource.nvidia.com/v1beta1/ComputeDomainClique": [
+      "gpu-operator-certified"
     ],
     "habanalabs.habana.ai/v1/ClusterPolicy": [
       "habana-ai-operator"
@@ -872,6 +893,9 @@
     "merak.example.com/v1alpha1/MerakAIAgent": [
       "merak-ai-agent"
     ],
+    "defender.microsoft.com/v1alpha1/DefenderEndpoint": [
+      "microsoft-defender-for-containers-operator"
+    ],
     "charts.quay.io/v1alpha1/Directpv": [
       "minio-directpv"
     ],
@@ -1034,6 +1058,9 @@
     "netscaler.com/v1/NetscalerK8sGatewayController": [
       "netscaler-operator"
     ],
+    "netscaler.com/v1/NetscalerNodeController": [
+      "netscaler-operator"
+    ],
     "apm.neuvector.com/v1alpha1/Neuvector": [
       "neuvector-certified-operator"
     ],
@@ -1117,6 +1144,36 @@
     ],
     "certification.redhat.com/v1alpha1/OperatorPipeline": [
       "operator-certification-operator"
+    ],
+    "core.libopenstorage.org/v1/StorageCluster": [
+      "portworx-certified"
+    ],
+    "core.libopenstorage.org/v1alpha1/StorageCluster": [
+      "portworx-certified"
+    ],
+    "core.libopenstorage.org/v1/StorageNode": [
+      "portworx-certified"
+    ],
+    "core.libopenstorage.org/v1alpha1/StorageNode": [
+      "portworx-certified"
+    ],
+    "core.libopenstorage.org/v1/ComponentK8sConfig": [
+      "portworx-certified"
+    ],
+    "multicluster.portworx.com/v1alpha1/Cluster": [
+      "portworx-multi-cluster-certified"
+    ],
+    "multicluster.portworx.com/v1alpha1/DisasterRecoveryAction": [
+      "portworx-multi-cluster-certified"
+    ],
+    "multicluster.portworx.com/v1alpha1/DisasterRecoveryPair": [
+      "portworx-multi-cluster-certified"
+    ],
+    "multicluster.portworx.com/v1alpha1/ProtectionGroup": [
+      "portworx-multi-cluster-certified"
+    ],
+    "multicluster.portworx.com/v1alpha1/ReverseProtectionGroup": [
+      "portworx-multi-cluster-certified"
     ],
     "charts.helm.k8s.io/v1/Prometurbo": [
       "prometurbo-certified"
@@ -1376,6 +1433,9 @@
     "tenantoperator.stakater.com/v1beta1/ResourceSupervisor": [
       "tenant-operator"
     ],
+    "tenanttab.denegra.ai/v1alpha1/TenantTab": [
+      "tenanttab-operator"
+    ],
     "lmcache.lmcache.ai/v1alpha1/CacheBlendEngine": [
       "tensormesh-platform"
     ],
@@ -1444,6 +1504,12 @@
     ],
     "operator.tigera.io/v1/TigeraStatus": [
       "tigera-operator"
+    ],
+    "trident.netapp.io/v1/TridentOrchestrator": [
+      "trident-operator"
+    ],
+    "protect.trident.netapp.io/v1/TridentProtect": [
+      "trident-protect-operator"
     ],
     "csi.truenas.io/v1alpha1/TrueNASCSI": [
       "truenas-csi"
@@ -1575,5 +1641,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-16T08:24:55.955884"
+  "timestamp": "2026-11-25T08:19:45.758654"
 }

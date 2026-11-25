@@ -810,6 +810,12 @@
     "fsx.services.k8s.aws/v1alpha1/FileSystem": [
       "ack-fsx-controller"
     ],
+    "fsx.services.k8s.aws/v1alpha1/Backup": [
+      "ack-fsx-controller"
+    ],
+    "fsx.services.k8s.aws/v1alpha1/DataRepositoryAssociation": [
+      "ack-fsx-controller"
+    ],
     "glue.services.k8s.aws/v1alpha1/Job": [
       "ack-glue-controller"
     ],
@@ -943,6 +949,9 @@
       "ack-opensearchserverless-controller"
     ],
     "opensearchserverless.services.k8s.aws/v1alpha1/LifecyclePolicy": [
+      "ack-opensearchserverless-controller"
+    ],
+    "opensearchserverless.services.k8s.aws/v1alpha1/CollectionGroup": [
       "ack-opensearchserverless-controller"
     ],
     "opensearchservice.services.k8s.aws/v1alpha1/Domain": [
@@ -4894,5 +4903,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-11-16T08:03:58.925063"
+  "timestamp": "2026-11-25T07:59:55.494926"
 }
