@@ -837,6 +837,12 @@
     "fsx.services.k8s.aws/v1alpha1/DataRepositoryAssociation": [
       "ack-fsx-controller"
     ],
+    "fsx.services.k8s.aws/v1alpha1/StorageVirtualMachine": [
+      "ack-fsx-controller"
+    ],
+    "fsx.services.k8s.aws/v1alpha1/Volume": [
+      "ack-fsx-controller"
+    ],
     "glue.services.k8s.aws/v1alpha1/Job": [
       "ack-glue-controller"
     ],
@@ -862,6 +868,12 @@
       "ack-iam-controller"
     ],
     "iam.services.k8s.aws/v1alpha1/ServiceLinkedRole": [
+      "ack-iam-controller"
+    ],
+    "iam.services.k8s.aws/v1alpha1/WorkloadIdentityProvider": [
+      "ack-iam-controller"
+    ],
+    "iam.services.k8s.aws/v1alpha1/WorkloadIdentityTemplate": [
       "ack-iam-controller"
     ],
     "kafka.services.k8s.aws/v1alpha1/Cluster": [
@@ -1259,6 +1271,15 @@
     ],
     "migration.lightwell.co.jp/v1alpha1/AHVMigration": [
       "ahv-to-ove-operator"
+    ],
+    "aibom.io/v1/AIBOM": [
+      "aibom-operator"
+    ],
+    "aibom.io/v1/AIBOMTelemetry": [
+      "aibom-operator"
+    ],
+    "aibom.io/v1alpha1/AIBOMWorkloadNamespace": [
+      "aibom-operator"
     ],
     "workflow.apache.org/v1alpha1/AirFlow": [
       "airflow-helm-operator"
@@ -1949,6 +1970,12 @@
     "clickhouse.altinity.com/v1/ClickHouseOperatorConfiguration": [
       "clickhouse"
     ],
+    "clickhouse.com/v1alpha1/ClickHouseCluster": [
+      "clickhouse-operator"
+    ],
+    "clickhouse.com/v1alpha1/KeeperCluster": [
+      "clickhouse-operator"
+    ],
     "clustertemplate.openshift.io/v1alpha1/ClusterTemplate": [
       "cluster-aas-operator"
     ],
@@ -2132,6 +2159,45 @@
     "dapr.io/v2alpha1/Subscription": [
       "dapr-kubernetes-operator"
     ],
+    "dash0.com/v1alpha1/Dash0GenerativeAiEvaluation": [
+      "dash0-operator"
+    ],
+    "dash0.com/v1alpha1/Dash0Team": [
+      "dash0-operator"
+    ],
+    "openslo.com/v1/SLO": [
+      "dash0-operator"
+    ],
+    "operator.dash0.com/v1beta1/Dash0Monitoring": [
+      "dash0-operator"
+    ],
+    "operator.dash0.com/v1beta1/Dash0NotificationChannel": [
+      "dash0-operator"
+    ],
+    "operator.dash0.com/v1alpha1/Dash0OperatorConfiguration": [
+      "dash0-operator"
+    ],
+    "operator.dash0.com/v1alpha1/Dash0SamplingRule": [
+      "dash0-operator"
+    ],
+    "operator.dash0.com/v1alpha1/Dash0SignalControl": [
+      "dash0-operator"
+    ],
+    "operator.dash0.com/v1alpha1/Dash0SignalToMetrics": [
+      "dash0-operator"
+    ],
+    "operator.dash0.com/v1alpha1/Dash0SpamFilter": [
+      "dash0-operator"
+    ],
+    "operator.dash0.com/v1alpha1/Dash0SyntheticCheck": [
+      "dash0-operator"
+    ],
+    "operator.dash0.com/v1alpha1/Dash0TimeSeriesAggregation": [
+      "dash0-operator"
+    ],
+    "operator.dash0.com/v1alpha1/Dash0View": [
+      "dash0-operator"
+    ],
     "datadoghq.com/v1alpha1/DatadogAgent": [
       "datadog-operator"
     ],
@@ -2243,6 +2309,42 @@
     "dotvirt.io/v1alpha1/Dotvirt": [
       "dotvirt-operator"
     ],
+    "dx.europesip.com/v1alpha1/DXConnection": [
+      "dx-delivery-operator"
+    ],
+    "dx.europesip.com/v1alpha1/DXDamCollection": [
+      "dx-delivery-operator"
+    ],
+    "dx.europesip.com/v1alpha1/DXDatabase": [
+      "dx-delivery-operator"
+    ],
+    "dx.europesip.com/v1alpha1/DXExport": [
+      "dx-delivery-operator"
+    ],
+    "dx.europesip.com/v1alpha1/DXJavaExtension": [
+      "dx-delivery-operator"
+    ],
+    "dx.europesip.com/v1alpha1/DXPage": [
+      "dx-delivery-operator"
+    ],
+    "dx.europesip.com/v1alpha1/DXScriptApplication": [
+      "dx-delivery-operator"
+    ],
+    "dx.europesip.com/v1alpha1/DXTheme": [
+      "dx-delivery-operator"
+    ],
+    "dx.europesip.com/v1alpha1/DXWCMAdminTask": [
+      "dx-delivery-operator"
+    ],
+    "dx.europesip.com/v1alpha1/DXWCMLibraryExport": [
+      "dx-delivery-operator"
+    ],
+    "dx.europesip.com/v1alpha1/DXWCMLibraryImport": [
+      "dx-delivery-operator"
+    ],
+    "dx.europesip.com/v1alpha1/DXXMLAccess": [
+      "dx-delivery-operator"
+    ],
     "dynatrace.com/v1alpha1/DynaKube": [
       "dynatrace-operator"
     ],
@@ -2269,6 +2371,9 @@
     ],
     "dynatrace.com/v1beta3/DynaKube": [
       "dynatrace-operator"
+    ],
+    "ea-hub.e20e-tools.github.io/v1alpha1/EAHub": [
+      "ea-hub"
     ],
     "eclipse.org/v1alpha1/Amlen": [
       "eclipse-amlen-operator"
@@ -4524,6 +4629,18 @@
     "k8s.streamnative.io/v1alpha1/AgentTrigger": [
       "sn-operator"
     ],
+    "k8s.streamnative.io/v1alpha1/SQLCatalog": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/SQLGateway": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/SQLWorkspace": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/VirtualKafkaCluster": [
+      "sn-operator"
+    ],
     "snapscheduler.backube/v1/SnapshotSchedule": [
       "snapscheduler"
     ],
@@ -5205,6 +5322,9 @@
     "operator.victoriametrics.com/v1/VTAgent": [
       "victoriametrics-operator"
     ],
+    "operator.victoriametrics.com/v1/VMEstimator": [
+      "victoriametrics-operator"
+    ],
     "virt.mathianasj.github.com/v1alpha1/VirtGitSync": [
       "virt-git-sync"
     ],
@@ -5224,5 +5344,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-11-25T08:12:05.891693"
+  "timestamp": "2026-12-04T08:15:00.347821"
 }

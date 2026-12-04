@@ -1749,6 +1749,12 @@
     {
       "package": "amq-streams",
       "name": "amq-streams",
+      "version": "3.2.2-10",
+      "channel": "amq-streams-3.2.x"
+    },
+    {
+      "package": "amq-streams",
+      "name": "amq-streams",
       "version": "3.2.2-5",
       "channel": "amq-streams-3.2.x"
     },
@@ -1756,12 +1762,6 @@
       "package": "amq-streams",
       "name": "amq-streams",
       "version": "3.2.2-7",
-      "channel": "amq-streams-3.2.x"
-    },
-    {
-      "package": "amq-streams",
-      "name": "amq-streams",
-      "version": "3.2.2-9",
       "channel": "amq-streams-3.2.x"
     },
     {
@@ -2085,7 +2085,7 @@
     {
       "package": "amq-streams-console",
       "name": "amq-streams-console",
-      "version": "3.2.2-6",
+      "version": "3.2.2-7",
       "channel": "amq-streams-3.2.x"
     },
     {
@@ -2229,7 +2229,7 @@
     {
       "package": "amq-streams-proxy",
       "name": "amq-streams-proxy",
-      "version": "3.2.2-7",
+      "version": "3.2.2-8",
       "channel": "amq-streams-3.2.x"
     },
     {
@@ -2853,6 +2853,18 @@
     {
       "package": "ansible-automation-platform-operator",
       "name": "ansible-automation-platform-operator",
+      "version": "2.4.0+0.1795686928",
+      "channel": "stable-2.4"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.4.0+0.1795691912",
+      "channel": "stable-2.4-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
       "version": "2.5.0+0.1727240614",
       "channel": "stable-2.5"
     },
@@ -3340,6 +3352,30 @@
       "package": "ansible-automation-platform-operator",
       "name": "ansible-automation-platform-operator",
       "version": "2.5.0+0.1793872138",
+      "channel": "stable-2.5-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.5.0+0.1795521448",
+      "channel": "stable-2.5-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.5.0+0.1795524930",
+      "channel": "stable-2.5"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.5.0+0.1796073216",
+      "channel": "stable-2.5"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.5.0+0.1796073863",
       "channel": "stable-2.5-cluster-scoped"
     },
     {
@@ -4635,6 +4671,18 @@
     {
       "package": "automation-orchestrator-operator",
       "name": "automation-orchestrator-operator",
+      "version": "2026.8.1795693421",
+      "channel": "early-access"
+    },
+    {
+      "package": "automation-orchestrator-operator",
+      "name": "automation-orchestrator-operator",
+      "version": "2026.8.1796129084",
+      "channel": "stable"
+    },
+    {
+      "package": "automation-orchestrator-operator",
+      "name": "automation-orchestrator-operator",
       "version": "2026.9.1784677103",
       "channel": "early-access"
     },
@@ -4960,6 +5008,12 @@
       "package": "aws-efs-csi-driver-operator",
       "name": "aws-efs-csi-driver-operator",
       "version": "4.16.0-202610301906",
+      "channel": "stable"
+    },
+    {
+      "package": "aws-efs-csi-driver-operator",
+      "name": "aws-efs-csi-driver-operator",
+      "version": "4.16.0-202611200935",
       "channel": "stable"
     },
     {
@@ -6243,6 +6297,12 @@
     {
       "package": "cluster-logging",
       "name": "cluster-logging",
+      "version": "6.0.18",
+      "channel": "stable-6.0"
+    },
+    {
+      "package": "cluster-logging",
+      "name": "cluster-logging",
       "version": "6.0.2",
       "channel": "stable-6.0"
     },
@@ -6859,6 +6919,12 @@
       "channel": "stable"
     },
     {
+      "package": "clusterresourceoverride",
+      "name": "clusterresourceoverride",
+      "version": "4.16.0-202611200935",
+      "channel": "stable"
+    },
+    {
       "package": "compliance-operator",
       "name": "compliance-operator",
       "version": "0.1.32",
@@ -7461,6 +7527,12 @@
     {
       "package": "container-security-operator",
       "name": "container-security-operator",
+      "version": "3.14.11",
+      "channel": "stable-3.14"
+    },
+    {
+      "package": "container-security-operator",
+      "name": "container-security-operator",
       "version": "3.14.2",
       "channel": "stable-3.14"
     },
@@ -7516,6 +7588,12 @@
       "package": "container-security-operator",
       "name": "container-security-operator",
       "version": "3.15.1",
+      "channel": "stable-3.15"
+    },
+    {
+      "package": "container-security-operator",
+      "name": "container-security-operator",
+      "version": "3.15.10",
       "channel": "stable-3.15"
     },
     {
@@ -7654,6 +7732,12 @@
       "package": "container-security-operator",
       "name": "container-security-operator",
       "version": "3.17.7",
+      "channel": "stable-3.17"
+    },
+    {
+      "package": "container-security-operator",
+      "name": "container-security-operator",
+      "version": "3.17.8",
       "channel": "stable-3.17"
     },
     {
@@ -8677,6 +8761,12 @@
       "channel": "stable"
     },
     {
+      "package": "cryostat-operator",
+      "name": "cryostat-operator",
+      "version": "4.3.0",
+      "channel": "stable"
+    },
+    {
       "package": "datagrid",
       "name": "datagrid",
       "version": "8.2.4",
@@ -9387,6 +9477,12 @@
     {
       "package": "devspaces",
       "name": "devspaces",
+      "version": "3.31.5",
+      "channel": "stable"
+    },
+    {
+      "package": "devspaces",
+      "name": "devspaces",
       "version": "3.4.0",
       "channel": "stable"
     },
@@ -9760,6 +9856,12 @@
       "package": "devworkspace-operator",
       "name": "devworkspace-operator",
       "version": "1.0.0",
+      "channel": "fast"
+    },
+    {
+      "package": "devworkspace-operator",
+      "name": "devworkspace-operator",
+      "version": "1.1.1",
       "channel": "fast"
     },
     {
@@ -10401,6 +10503,12 @@
     {
       "package": "eap",
       "name": "eap",
+      "version": "3.2.28",
+      "channel": "stable"
+    },
+    {
+      "package": "eap",
+      "name": "eap",
       "version": "3.2.3",
       "channel": "stable"
     },
@@ -10840,6 +10948,12 @@
       "package": "file-integrity-operator",
       "name": "file-integrity-operator",
       "version": "1.5.0",
+      "channel": "stable"
+    },
+    {
+      "package": "file-integrity-operator",
+      "name": "file-integrity-operator",
+      "version": "1.6.0",
       "channel": "stable"
     },
     {
@@ -12493,6 +12607,12 @@
       "channel": "stable"
     },
     {
+      "package": "gcp-filestore-csi-driver-operator",
+      "name": "gcp-filestore-csi-driver-operator",
+      "version": "4.16.0-202611200935",
+      "channel": "stable"
+    },
+    {
       "package": "glance-operator",
       "name": "glance-operator",
       "version": "1.0.0",
@@ -12979,6 +13099,12 @@
       "channel": "stable"
     },
     {
+      "package": "ingress-node-firewall",
+      "name": "ingress-node-firewall",
+      "version": "4.16.0-202611200935",
+      "channel": "stable"
+    },
+    {
       "package": "ironic-operator",
       "name": "ironic-operator",
       "version": "1.0.0",
@@ -13383,6 +13509,12 @@
     {
       "package": "kernel-module-management",
       "name": "kernel-module-management",
+      "version": "2.5.4",
+      "channel": "release-2.5"
+    },
+    {
+      "package": "kernel-module-management",
+      "name": "kernel-module-management",
       "version": "2.6.0",
       "channel": "release-2.6"
     },
@@ -13409,6 +13541,18 @@
       "name": "kernel-module-management",
       "version": "2.7.1",
       "channel": "release-2.7"
+    },
+    {
+      "package": "kernel-module-management",
+      "name": "kernel-module-management",
+      "version": "2.7.2",
+      "channel": "release-2.7"
+    },
+    {
+      "package": "kernel-module-management",
+      "name": "kernel-module-management",
+      "version": "2.8.0",
+      "channel": "release-2.8"
     },
     {
       "package": "kernel-module-management-hub",
@@ -13497,6 +13641,12 @@
     {
       "package": "kernel-module-management-hub",
       "name": "kernel-module-management-hub",
+      "version": "2.5.4",
+      "channel": "release-2.5"
+    },
+    {
+      "package": "kernel-module-management-hub",
+      "name": "kernel-module-management-hub",
       "version": "2.6.0",
       "channel": "release-2.6"
     },
@@ -13523,6 +13673,18 @@
       "name": "kernel-module-management-hub",
       "version": "2.7.1",
       "channel": "release-2.7"
+    },
+    {
+      "package": "kernel-module-management-hub",
+      "name": "kernel-module-management-hub",
+      "version": "2.7.2",
+      "channel": "release-2.7"
+    },
+    {
+      "package": "kernel-module-management-hub",
+      "name": "kernel-module-management-hub",
+      "version": "2.8.0",
+      "channel": "release-2.8"
     },
     {
       "package": "keystone-operator",
@@ -13792,6 +13954,12 @@
       "package": "kiali-ossm",
       "name": "kiali-ossm",
       "version": "2.33.1",
+      "channel": "stable"
+    },
+    {
+      "package": "kiali-ossm",
+      "name": "kiali-ossm",
+      "version": "2.33.2",
       "channel": "stable"
     },
     {
@@ -14098,6 +14266,12 @@
       "package": "kubernetes-nmstate-operator",
       "name": "kubernetes-nmstate-operator",
       "version": "4.16.0-202511060125",
+      "channel": "stable"
+    },
+    {
+      "package": "kubernetes-nmstate-operator",
+      "name": "kubernetes-nmstate-operator",
+      "version": "4.16.0-202611241049",
       "channel": "stable"
     },
     {
@@ -15043,6 +15217,12 @@
       "channel": "stable"
     },
     {
+      "package": "local-storage-operator",
+      "name": "local-storage-operator",
+      "version": "4.18.0-202611200935",
+      "channel": "stable"
+    },
+    {
       "package": "logic-operator",
       "name": "logic-operator",
       "version": "1.37.0",
@@ -15316,6 +15496,12 @@
       "package": "loki-operator",
       "name": "loki-operator",
       "version": "6.0.17",
+      "channel": "stable-6.0"
+    },
+    {
+      "package": "loki-operator",
+      "name": "loki-operator",
+      "version": "6.0.18",
       "channel": "stable-6.0"
     },
     {
@@ -16609,6 +16795,12 @@
       "channel": "stable"
     },
     {
+      "package": "metallb-operator",
+      "name": "metallb-operator",
+      "version": "4.16.0-202611240247",
+      "channel": "stable"
+    },
+    {
       "package": "model-validation-operator",
       "name": "model-validation-operator",
       "version": "0.0.1",
@@ -17050,6 +17242,12 @@
       "package": "mtc-operator",
       "name": "mtc-operator",
       "version": "1.8.18",
+      "channel": "release-v1.8"
+    },
+    {
+      "package": "mtc-operator",
+      "name": "mtc-operator",
+      "version": "1.8.19",
       "channel": "release-v1.8"
     },
     {
@@ -18229,6 +18427,12 @@
       "channel": "stable"
     },
     {
+      "package": "netobserv-operator",
+      "name": "netobserv-operator",
+      "version": "2.0.1",
+      "channel": "stable"
+    },
+    {
       "package": "neutron-operator",
       "name": "neutron-operator",
       "version": "1.0.0",
@@ -18571,6 +18775,12 @@
       "channel": "stable"
     },
     {
+      "package": "nfd",
+      "name": "nfd",
+      "version": "4.16.0-202611200935",
+      "channel": "stable"
+    },
+    {
       "package": "node-healthcheck-operator",
       "name": "node-healthcheck-operator",
       "version": "0.10.0",
@@ -18730,6 +18940,12 @@
       "package": "numaresources-operator",
       "name": "numaresources-operator",
       "version": "4.16.1",
+      "channel": "4.16"
+    },
+    {
+      "package": "numaresources-operator",
+      "name": "numaresources-operator",
+      "version": "4.16.10",
       "channel": "4.16"
     },
     {
@@ -22767,6 +22983,12 @@
     {
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
+      "version": "1.20.13",
+      "channel": "gitops-1.20"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
       "version": "1.20.2",
       "channel": "gitops-1.20"
     },
@@ -22869,6 +23091,12 @@
     {
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
+      "version": "1.21.9",
+      "channel": "gitops-1.21"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
       "version": "1.22.0",
       "channel": "gitops-1.22"
     },
@@ -22894,6 +23122,12 @@
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
       "version": "1.22.4",
+      "channel": "gitops-1.22"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
+      "version": "1.22.5",
       "channel": "gitops-1.22"
     },
     {
@@ -23349,6 +23583,12 @@
     {
       "package": "openshift-pipelines-operator-rh",
       "name": "openshift-pipelines-operator-rh",
+      "version": "1.23.5",
+      "channel": "latest"
+    },
+    {
+      "package": "openshift-pipelines-operator-rh",
+      "name": "openshift-pipelines-operator-rh",
       "version": "1.24.0",
       "channel": "latest"
     },
@@ -23368,6 +23608,12 @@
       "package": "openshift-pipelines-operator-rh",
       "name": "openshift-pipelines-operator-rh",
       "version": "1.24.3",
+      "channel": "latest"
+    },
+    {
+      "package": "openshift-pipelines-operator-rh",
+      "name": "openshift-pipelines-operator-rh",
+      "version": "1.24.4",
       "channel": "latest"
     },
     {
@@ -23824,6 +24070,12 @@
       "package": "opentelemetry-product",
       "name": "opentelemetry-product",
       "version": "0.158.0-202611041238",
+      "channel": "stable"
+    },
+    {
+      "package": "opentelemetry-product",
+      "name": "opentelemetry-product",
+      "version": "0.158.0-202611240509",
       "channel": "stable"
     },
     {
@@ -24463,6 +24715,12 @@
       "channel": "stable"
     },
     {
+      "package": "ptp-operator",
+      "name": "ptp-operator",
+      "version": "4.16.0-202611200935",
+      "channel": "stable"
+    },
+    {
       "package": "quay-bridge-operator",
       "name": "quay-bridge-operator",
       "version": "3.10.0",
@@ -24951,6 +25209,12 @@
     {
       "package": "quay-bridge-operator",
       "name": "quay-bridge-operator",
+      "version": "3.14.11",
+      "channel": "stable-3.14"
+    },
+    {
+      "package": "quay-bridge-operator",
+      "name": "quay-bridge-operator",
       "version": "3.14.2",
       "channel": "stable-3.14"
     },
@@ -25006,6 +25270,12 @@
       "package": "quay-bridge-operator",
       "name": "quay-bridge-operator",
       "version": "3.15.1",
+      "channel": "stable-3.15"
+    },
+    {
+      "package": "quay-bridge-operator",
+      "name": "quay-bridge-operator",
+      "version": "3.15.10",
       "channel": "stable-3.15"
     },
     {
@@ -25144,6 +25414,12 @@
       "package": "quay-bridge-operator",
       "name": "quay-bridge-operator",
       "version": "3.17.7",
+      "channel": "stable-3.17"
+    },
+    {
+      "package": "quay-bridge-operator",
+      "name": "quay-bridge-operator",
+      "version": "3.17.8",
       "channel": "stable-3.17"
     },
     {
@@ -26085,6 +26361,12 @@
     {
       "package": "quay-operator",
       "name": "quay-operator",
+      "version": "3.14.11",
+      "channel": "stable-3.14"
+    },
+    {
+      "package": "quay-operator",
+      "name": "quay-operator",
       "version": "3.14.2",
       "channel": "stable-3.14"
     },
@@ -26140,6 +26422,12 @@
       "package": "quay-operator",
       "name": "quay-operator",
       "version": "3.15.1",
+      "channel": "stable-3.15"
+    },
+    {
+      "package": "quay-operator",
+      "name": "quay-operator",
+      "version": "3.15.10",
       "channel": "stable-3.15"
     },
     {
@@ -26284,6 +26572,12 @@
       "package": "quay-operator",
       "name": "quay-operator",
       "version": "3.17.7",
+      "channel": "stable-3.17"
+    },
+    {
+      "package": "quay-operator",
+      "name": "quay-operator",
+      "version": "3.17.8",
       "channel": "stable-3.17"
     },
     {
@@ -28885,6 +29179,12 @@
       "channel": "rhacs-5.0"
     },
     {
+      "package": "rhacs-operator",
+      "name": "rhacs-operator",
+      "version": "5.0.1",
+      "channel": "rhacs-5.0"
+    },
+    {
       "package": "rhbk-operator",
       "name": "rhbk-operator",
       "version": "22.0.10-opr.1",
@@ -31471,6 +31771,12 @@
       "channel": "preview"
     },
     {
+      "package": "secrets-store-csi-driver-operator",
+      "name": "secrets-store-csi-driver-operator",
+      "version": "4.16.0-202611200935",
+      "channel": "preview"
+    },
+    {
       "package": "security-profiles-operator",
       "name": "security-profiles-operator",
       "version": "0.10.0",
@@ -31750,6 +32056,12 @@
       "package": "serverless-operator",
       "name": "serverless-operator",
       "version": "1.37.3",
+      "channel": "stable"
+    },
+    {
+      "package": "serverless-operator",
+      "name": "serverless-operator",
+      "version": "1.37.4",
       "channel": "stable"
     },
     {
@@ -32601,6 +32913,12 @@
     {
       "package": "servicemeshoperator3",
       "name": "servicemeshoperator3",
+      "version": "3.1.15",
+      "channel": "stable"
+    },
+    {
+      "package": "servicemeshoperator3",
+      "name": "servicemeshoperator3",
       "version": "3.1.2",
       "channel": "stable"
     },
@@ -33349,6 +33667,12 @@
       "channel": "stable"
     },
     {
+      "package": "smb-csi-driver-operator",
+      "name": "smb-csi-driver-operator",
+      "version": "4.18.0-202611200935",
+      "channel": "stable"
+    },
+    {
       "package": "sriov-network-operator",
       "name": "sriov-network-operator",
       "version": "4.13.0-202309190544",
@@ -33694,6 +34018,12 @@
       "package": "sriov-network-operator",
       "name": "sriov-network-operator",
       "version": "4.16.0-202610260938",
+      "channel": "stable"
+    },
+    {
+      "package": "sriov-network-operator",
+      "name": "sriov-network-operator",
+      "version": "4.16.0-202611200935",
       "channel": "stable"
     },
     {
@@ -34144,6 +34474,12 @@
       "package": "tempo-product",
       "name": "tempo-product",
       "version": "0.22.0-5",
+      "channel": "stable"
+    },
+    {
+      "package": "tempo-product",
+      "name": "tempo-product",
+      "version": "0.22.0-6",
       "channel": "stable"
     },
     {
@@ -34627,6 +34963,12 @@
       "channel": "stable"
     },
     {
+      "package": "vertical-pod-autoscaler",
+      "name": "vertical-pod-autoscaler",
+      "version": "4.16.0-202611240247",
+      "channel": "stable"
+    },
+    {
       "package": "volsync-product",
       "name": "volsync-product",
       "version": "0.10.0",
@@ -34791,6 +35133,12 @@
     {
       "package": "volsync-product",
       "name": "volsync-product",
+      "version": "0.16.4",
+      "channel": "stable"
+    },
+    {
+      "package": "volsync-product",
+      "name": "volsync-product",
       "version": "0.17.0",
       "channel": "stable"
     },
@@ -34798,6 +35146,12 @@
       "package": "volsync-product",
       "name": "volsync-product",
       "version": "0.17.1",
+      "channel": "stable"
+    },
+    {
+      "package": "volsync-product",
+      "name": "volsync-product",
+      "version": "0.17.2",
       "channel": "stable"
     },
     {
@@ -35089,7 +35443,7 @@
       "channel": "preview"
     }
   ],
-  "count": 5848,
+  "count": 5907,
   "source": "opm",
-  "timestamp": "2026-11-25T08:06:32.334530"
+  "timestamp": "2026-12-04T08:09:17.674964"
 }

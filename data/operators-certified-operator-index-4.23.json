@@ -757,6 +757,19 @@
       "channel": "2022.4"
     },
     {
+      "package": "aqua-operator-certified",
+      "name": "aqua-operator-certified",
+      "version": "2022.4.992",
+      "keywords": [
+        "aqua-security",
+        "scanning",
+        "security",
+        "runtime-security"
+      ],
+      "description": "The Aqua Security Operator runs within a Openshift cluster and provides a means to deploy and manage Aqua Security cluster and components.",
+      "channel": "2022.4"
+    },
+    {
       "package": "axera-operator",
       "name": "axera-operator",
       "version": "0.1.0",
@@ -1605,6 +1618,54 @@
       "channel": "alpha"
     },
     {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.0.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.1.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.2.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
       "package": "cfm-operator",
       "name": "cfm-operator",
       "version": "2.11.0-b57",
@@ -2050,6 +2111,16 @@
       "name": "cilium-enterprise",
       "version": "1.13.9+xe8a359b",
       "channel": "1.13"
+    },
+    {
+      "package": "cloudcasa-operator",
+      "name": "cloudcasa-operator",
+      "version": "4.1.7",
+      "keywords": [
+        "storage"
+      ],
+      "description": "CloudCasa is a backup, restore, disaster recovery, and migration service for Red Hat OpenShift, OpenShift Virtualization, and all Kubernetes platforms.",
+      "channel": "stable"
     },
     {
       "package": "cloudera-streams-messaging-kubernetes-operator",
@@ -3808,6 +3879,27 @@
       "channel": "fast"
     },
     {
+      "package": "infoscale-dr-manager",
+      "name": "infoscale-dr-manager",
+      "version": "9.3.0",
+      "keywords": [
+        "Infoscale",
+        "Storage foundation",
+        "Data storage",
+        "Storage",
+        "Data",
+        "SDS",
+        "Software",
+        "Defined Storage",
+        "Clustered storage",
+        "CFS",
+        "DR",
+        "Disaster Recovery"
+      ],
+      "description": "InfoScale\u2122 DR Manager manages the Disaster Recovery operations of InfoScale\u2122 for container environment",
+      "channel": "fast"
+    },
+    {
       "package": "infoscale-licensing-operator",
       "name": "infoscale-licensing-operator",
       "version": "8.0.100",
@@ -3953,6 +4045,22 @@
       "package": "infoscale-licensing-operator",
       "name": "infoscale-licensing-operator",
       "version": "9.2.1",
+      "keywords": [
+        "InfoScale",
+        "Licensing",
+        "VLIC",
+        "Storage",
+        "Data Storage",
+        "SDS",
+        "Software Defined Storage"
+      ],
+      "description": "InfoScale\u2122 Licensing Operator manages the lifecycle of the Licensing for InfoScale\u2122 cluster",
+      "channel": "fast"
+    },
+    {
+      "package": "infoscale-licensing-operator",
+      "name": "infoscale-licensing-operator",
+      "version": "9.3.0",
       "keywords": [
         "InfoScale",
         "Licensing",
@@ -4129,6 +4237,24 @@
       "package": "infoscale-sds-operator",
       "name": "infoscale-sds-operator",
       "version": "9.2.1",
+      "keywords": [
+        "Infoscale",
+        "Storage foundation",
+        "Data storage",
+        "Storage",
+        "Data",
+        "SDS",
+        "Software Defined Storage",
+        "Clustered storage",
+        "CFS"
+      ],
+      "description": "InfoScale\u2122 SDS Operator manages the lifecycle of the InfoScale\u2122 cluster",
+      "channel": "fast"
+    },
+    {
+      "package": "infoscale-sds-operator",
+      "name": "infoscale-sds-operator",
+      "version": "9.3.0",
       "keywords": [
         "Infoscale",
         "Storage foundation",
@@ -4735,6 +4861,438 @@
       ],
       "description": "",
       "channel": "stable"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "3.1.0",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "3.1.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "3.1.1",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "3.1.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "3.1.2",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "3.1.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "3.1.3",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "3.1.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "4.0.0",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "4.0.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "4.0.1",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "4.0.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "4.0.2",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "4.0.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "4.0.3",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "4.0.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "4.0.4",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "4.0.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "4.0.5",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "4.0.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.0.0",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.0.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.0.1",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.0.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.0.2",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.0.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.0.3",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.0.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.0.4",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.0.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.1.0",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.1.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.1.1",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.1.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.1.2",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.1.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.2.0",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.2.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.3.0",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.3.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.3.1",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.3.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.4.0",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.4.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.4.1",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.4.x"
+    },
+    {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.4.2",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.4.x"
     },
     {
       "package": "kalybr-ent-operator",
@@ -6100,9 +6658,21 @@
       "channel": "beta"
     },
     {
+      "package": "neuvector-certified-operator",
+      "name": "neuvector-certified-operator",
+      "version": "1.6.0",
+      "keywords": [
+        "Monitoring",
+        "Networking",
+        "Security"
+      ],
+      "description": "NeuVector delivers the only cloud-native Kubernetes security platform with uncompromising end-to-end protection from DevOps vulnerability protection to automated run-time security, and featuring a true Layer 7 container firewall.",
+      "channel": "beta"
+    },
+    {
       "package": "nexus-repository-ha-operator-certified",
       "name": "nexus-repository-ha-operator-certified",
-      "version": "3.97.2-1",
+      "version": "3.99.0-1",
       "keywords": [
         "repository",
         "sonatype"
@@ -6582,9 +7152,20 @@
       "channel": "alpha"
     },
     {
+      "package": "operator-aims-mobile",
+      "name": "operator-aims-mobile",
+      "version": "0.1.28",
+      "keywords": [
+        "aims mobile",
+        "aims"
+      ],
+      "description": "Este operador despliega los servicios AIMS Mobile.",
+      "channel": "stable"
+    },
+    {
       "package": "operator-certification-operator",
       "name": "operator-certification-operator",
-      "version": "1.6.2",
+      "version": "1.6.3",
       "keywords": [
         "certification",
         "pipeline",
@@ -6872,6 +7453,24 @@
       "package": "simplyblock-operator",
       "name": "simplyblock-operator",
       "version": "26.4.0-beta6.1",
+      "keywords": [
+        "simplyblock",
+        "storage",
+        "nvme",
+        "nvme-tcp",
+        "nvme-rdma",
+        "software-defined storage",
+        "openshift",
+        "hyper-converged",
+        "disaggregated"
+      ],
+      "description": "The Simplyblock Operator helps with installation, operation, and management",
+      "channel": "alpha"
+    },
+    {
+      "package": "simplyblock-operator",
+      "name": "simplyblock-operator",
+      "version": "26.4.0-beta6.2",
       "keywords": [
         "simplyblock",
         "storage",
@@ -7496,7 +8095,7 @@
     {
       "package": "vast-csi-operator",
       "name": "vast-csi-operator",
-      "version": "2.6.4",
+      "version": "2.7.4",
       "keywords": [
         "VAST",
         "VASTData",
@@ -8029,7 +8628,7 @@
       "channel": "stable"
     }
   ],
-  "count": 864,
+  "count": 899,
   "source": "opm",
-  "timestamp": "2026-11-25T08:18:44.413161"
+  "timestamp": "2026-12-04T08:21:42.751935"
 }

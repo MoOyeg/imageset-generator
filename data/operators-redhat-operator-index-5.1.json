@@ -2932,6 +2932,23 @@
     {
       "package": "amq-streams",
       "name": "amq-streams",
+      "version": "3.2.2-10",
+      "keywords": [
+        "kafka",
+        "messaging",
+        "kafka-connect",
+        "kafka-streams",
+        "data-streaming",
+        "data-streams",
+        "streaming",
+        "streams"
+      ],
+      "description": "Streams for Apache Kafka is a massively scalable, distributed, and high performance data streaming platform based on Apache Kafka\u00ae.",
+      "channel": "amq-streams-3.2.x"
+    },
+    {
+      "package": "amq-streams",
+      "name": "amq-streams",
       "version": "3.2.2-5",
       "keywords": [
         "kafka",
@@ -2950,23 +2967,6 @@
       "package": "amq-streams",
       "name": "amq-streams",
       "version": "3.2.2-7",
-      "keywords": [
-        "kafka",
-        "messaging",
-        "kafka-connect",
-        "kafka-streams",
-        "data-streaming",
-        "data-streams",
-        "streaming",
-        "streams"
-      ],
-      "description": "Streams for Apache Kafka is a massively scalable, distributed, and high performance data streaming platform based on Apache Kafka\u00ae.",
-      "channel": "amq-streams-3.2.x"
-    },
-    {
-      "package": "amq-streams",
-      "name": "amq-streams",
-      "version": "3.2.2-9",
       "keywords": [
         "kafka",
         "messaging",
@@ -4043,7 +4043,7 @@
     {
       "package": "amq-streams-console",
       "name": "amq-streams-console",
-      "version": "3.2.2-6",
+      "version": "3.2.2-7",
       "keywords": [
         "kafka",
         "messaging",
@@ -4419,7 +4419,7 @@
     {
       "package": "amq-streams-proxy",
       "name": "amq-streams-proxy",
-      "version": "3.2.2-7",
+      "version": "3.2.2-8",
       "keywords": [
         "kafka",
         "messaging",
@@ -9059,6 +9059,24 @@
       "channel": "stable"
     },
     {
+      "package": "cryostat-operator",
+      "name": "cryostat-operator",
+      "version": "4.3.0",
+      "keywords": [
+        "flightrecorder",
+        "java",
+        "jdk",
+        "jfr",
+        "jmc",
+        "missioncontrol",
+        "monitoring",
+        "profiling",
+        "diagnostic"
+      ],
+      "description": "JVM monitoring and profiling tool",
+      "channel": "stable"
+    },
+    {
       "package": "datagrid",
       "name": "datagrid",
       "version": "8.2.4",
@@ -10966,6 +10984,19 @@
       "package": "eap",
       "name": "eap",
       "version": "3.2.27",
+      "keywords": [
+        "eap",
+        "java",
+        "open source",
+        "application runtime"
+      ],
+      "description": "Operator that creates and manages Java applications running on JBoss EAP.",
+      "channel": "stable"
+    },
+    {
+      "package": "eap",
+      "name": "eap",
+      "version": "3.2.28",
       "keywords": [
         "eap",
         "java",
@@ -13591,6 +13622,23 @@
       "channel": "stable"
     },
     {
+      "package": "netobserv-operator",
+      "name": "netobserv-operator",
+      "version": "2.0.1",
+      "keywords": [
+        "netobserv",
+        "ebpf",
+        "ipfix",
+        "netflows",
+        "flows",
+        "topology",
+        "network",
+        "observability"
+      ],
+      "description": "Network flows collector and monitoring solution",
+      "channel": "stable"
+    },
+    {
       "package": "node-observability-operator",
       "name": "node-observability-operator",
       "version": "0.2.0",
@@ -13599,6 +13647,24 @@
       ],
       "description": "",
       "channel": "alpha"
+    },
+    {
+      "package": "openshift-cert-manager-operator",
+      "name": "openshift-cert-manager-operator",
+      "version": "1.21.0",
+      "keywords": [
+        "cert-manager",
+        "cert-manager-operator",
+        "cert",
+        "certificates",
+        "security",
+        "TLS",
+        "istio-csr",
+        "trust-manager",
+        "approver-policy"
+      ],
+      "description": "",
+      "channel": "stable-v1"
     },
     {
       "package": "openshift-external-secrets-operator",
@@ -16083,6 +16149,159 @@
         "kafka"
       ],
       "description": "Deploy and manage event-driven serverless applications and functions using Knative.",
+      "channel": "stable-1.34"
+    },
+    {
+      "package": "serverless-operator",
+      "name": "serverless-operator",
+      "version": "1.35.0",
+      "keywords": [
+        "serverless",
+        "FaaS",
+        "microservices",
+        "scale to zero",
+        "knative",
+        "serving",
+        "eventing",
+        "kafka"
+      ],
+      "description": "Deploy and manage event-driven serverless applications and functions using Knative.",
+      "channel": "stable"
+    },
+    {
+      "package": "serverless-operator",
+      "name": "serverless-operator",
+      "version": "1.35.1",
+      "keywords": [
+        "serverless",
+        "FaaS",
+        "microservices",
+        "scale to zero",
+        "knative",
+        "serving",
+        "eventing",
+        "kafka"
+      ],
+      "description": "Deploy and manage event-driven serverless applications and functions using Knative.",
+      "channel": "stable-1.35"
+    },
+    {
+      "package": "serverless-operator",
+      "name": "serverless-operator",
+      "version": "1.36.0",
+      "keywords": [
+        "serverless",
+        "FaaS",
+        "microservices",
+        "scale to zero",
+        "knative",
+        "serving",
+        "eventing",
+        "kafka"
+      ],
+      "description": "Deploy and manage event-driven serverless applications and functions using Knative.",
+      "channel": "stable"
+    },
+    {
+      "package": "serverless-operator",
+      "name": "serverless-operator",
+      "version": "1.36.1",
+      "keywords": [
+        "serverless",
+        "FaaS",
+        "microservices",
+        "scale to zero",
+        "knative",
+        "serving",
+        "eventing",
+        "kafka"
+      ],
+      "description": "Deploy and manage event-driven serverless applications and functions using Knative.",
+      "channel": "stable"
+    },
+    {
+      "package": "serverless-operator",
+      "name": "serverless-operator",
+      "version": "1.37.0",
+      "keywords": [
+        "serverless",
+        "FaaS",
+        "microservices",
+        "scale to zero",
+        "knative",
+        "serving",
+        "eventing",
+        "kafka"
+      ],
+      "description": "Deploy and manage event-driven serverless applications and functions using Knative.",
+      "channel": "stable"
+    },
+    {
+      "package": "serverless-operator",
+      "name": "serverless-operator",
+      "version": "1.37.1",
+      "keywords": [
+        "serverless",
+        "FaaS",
+        "microservices",
+        "scale to zero",
+        "knative",
+        "serving",
+        "eventing",
+        "kafka"
+      ],
+      "description": "Deploy and manage event-driven serverless applications and functions using Knative.",
+      "channel": "stable"
+    },
+    {
+      "package": "serverless-operator",
+      "name": "serverless-operator",
+      "version": "1.37.2",
+      "keywords": [
+        "serverless",
+        "FaaS",
+        "microservices",
+        "scale to zero",
+        "knative",
+        "serving",
+        "eventing",
+        "kafka"
+      ],
+      "description": "Deploy and manage event-driven serverless applications and functions using Knative.",
+      "channel": "stable"
+    },
+    {
+      "package": "serverless-operator",
+      "name": "serverless-operator",
+      "version": "1.37.3",
+      "keywords": [
+        "serverless",
+        "FaaS",
+        "microservices",
+        "scale to zero",
+        "knative",
+        "serving",
+        "eventing",
+        "kafka"
+      ],
+      "description": "Deploy and manage event-driven serverless applications and functions using Knative.",
+      "channel": "stable"
+    },
+    {
+      "package": "serverless-operator",
+      "name": "serverless-operator",
+      "version": "1.37.4",
+      "keywords": [
+        "serverless",
+        "FaaS",
+        "microservices",
+        "scale to zero",
+        "knative",
+        "serving",
+        "eventing",
+        "kafka"
+      ],
+      "description": "Deploy and manage event-driven serverless applications and functions using Knative.",
       "channel": "stable"
     },
     {
@@ -17775,6 +17994,21 @@
       "channel": "stable"
     },
     {
+      "package": "volsync-product",
+      "name": "volsync-product",
+      "version": "0.17.2",
+      "keywords": [
+        "backup",
+        "csi",
+        "data",
+        "disaster recovery",
+        "replication",
+        "storage"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
       "package": "web-terminal",
       "name": "web-terminal",
       "version": "1.10.0",
@@ -18279,7 +18513,7 @@
       "channel": "fast"
     }
   ],
-  "count": 1224,
+  "count": 1238,
   "source": "opm",
-  "timestamp": "2026-11-25T08:20:20.853687"
+  "timestamp": "2026-12-04T08:23:11.661146"
 }

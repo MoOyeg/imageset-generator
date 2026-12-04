@@ -43,15 +43,6 @@
         }
       ]
     },
-    "edb-plugin-for-cnpg": {
-      "requires_packages": [
-        {
-          "packageName": "cloudnative-pg",
-          "versionRange": ">=1.30.0"
-        }
-      ],
-      "requires_gvks": []
-    },
     "ibm-data-reporter-operator": {
       "requires_packages": [],
       "requires_gvks": [
@@ -981,9 +972,6 @@
     "edbpgai.edb.com/v1alpha1/HMFederationToken": [
       "edb-hcp-operator"
     ],
-    "cnpg.enterprisedb.io/v1/TransparentDataEncryption": [
-      "edb-plugin-for-cnpg"
-    ],
     "eginnovations.com/v1beta1/EgUniversalAgent": [
       "eginnovations-operator"
     ],
@@ -1353,6 +1341,9 @@
     "infoscale.veritas.com/v1/InfoScaleClusterSet": [
       "infoscale-sds-operator"
     ],
+    "infoscale.veritas.com/v1/IKEResourceHealthMonitor": [
+      "infoscale-sds-operator"
+    ],
     "instana.io/v1/InstanaAgent": [
       "instana-agent-operator"
     ],
@@ -1384,6 +1375,9 @@
       "intel-tdx-dcap-operator"
     ],
     "ipm.intel.com/v1/CPUPowerProv": [
+      "ipm-controller"
+    ],
+    "ipm.intel.com/v1/NodePowerConfiguration": [
       "ipm-controller"
     ],
     "jenkins2tekton.io/v1alpha1/JenkinsPipeline": [
@@ -2377,6 +2371,15 @@
     "k8s.streamnative.io/v1alpha1/PulsarCoordinator": [
       "sn-operator"
     ],
+    "k8s.streamnative.io/v1alpha1/SQLCatalog": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/SQLGateway": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/SQLWorkspace": [
+      "sn-operator"
+    ],
     "k8s.streamnative.io/v1alpha1/SnSchemaRegistry": [
       "sn-operator"
     ],
@@ -2387,6 +2390,9 @@
       "sn-operator"
     ],
     "k8s.streamnative.io/v1alpha1/UniLinkSchema": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/VirtualKafkaCluster": [
       "sn-operator"
     ],
     "pulsar.streamnative.io/v1alpha1/PulsarBroker": [
@@ -2950,6 +2956,9 @@
     "operator.victoriametrics.com/v1/VTAgent": [
       "victoriametrics-operator"
     ],
+    "operator.victoriametrics.com/v1/VMEstimator": [
+      "victoriametrics-operator"
+    ],
     "container-security.trendmicro.com/v1alpha1/VisionOneContainerSecurity": [
       "visionone-containersecurity"
     ],
@@ -3062,5 +3071,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-25T08:13:15.037358"
+  "timestamp": "2026-12-04T08:16:14.243250"
 }

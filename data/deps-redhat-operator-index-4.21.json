@@ -816,6 +816,9 @@
     "kmm.sigs.x-k8s.io/v1beta1/BootModuleConfig": [
       "kernel-module-management"
     ],
+    "kmm.sigs.x-k8s.io/v1beta1/InitramfsModule": [
+      "kernel-module-management"
+    ],
     "hub.kmm.sigs.x-k8s.io/v1beta1/ManagedClusterModule": [
       "kernel-module-management-hub"
     ],
@@ -1469,6 +1472,15 @@
       "openshift-cert-manager-operator"
     ],
     "trust.cert-manager.io/v1alpha1/Bundle": [
+      "openshift-cert-manager-operator"
+    ],
+    "operator.openshift.io/v1alpha1/ApproverPolicyManager": [
+      "openshift-cert-manager-operator"
+    ],
+    "operator.openshift.io/v1alpha1/HTTP01Proxy": [
+      "openshift-cert-manager-operator"
+    ],
+    "policy.cert-manager.io/v1alpha1/CertificateRequestPolicy": [
       "openshift-cert-manager-operator"
     ],
     "keda.sh/v1alpha1/ClusterTriggerAuthentication": [
@@ -2588,5 +2600,5 @@
       "volsync-product"
     ]
   },
-  "timestamp": "2026-11-25T08:15:53.574872"
+  "timestamp": "2026-12-04T08:19:05.185072"
 }

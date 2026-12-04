@@ -743,6 +743,12 @@
     "fsx.services.k8s.aws/v1alpha1/DataRepositoryAssociation": [
       "ack-fsx-controller"
     ],
+    "fsx.services.k8s.aws/v1alpha1/StorageVirtualMachine": [
+      "ack-fsx-controller"
+    ],
+    "fsx.services.k8s.aws/v1alpha1/Volume": [
+      "ack-fsx-controller"
+    ],
     "glue.services.k8s.aws/v1alpha1/Job": [
       "ack-glue-controller"
     ],
@@ -768,6 +774,12 @@
       "ack-iam-controller"
     ],
     "iam.services.k8s.aws/v1alpha1/ServiceLinkedRole": [
+      "ack-iam-controller"
+    ],
+    "iam.services.k8s.aws/v1alpha1/WorkloadIdentityProvider": [
+      "ack-iam-controller"
+    ],
+    "iam.services.k8s.aws/v1alpha1/WorkloadIdentityTemplate": [
       "ack-iam-controller"
     ],
     "kafka.services.k8s.aws/v1alpha1/Cluster": [
@@ -2042,6 +2054,9 @@
     ],
     "dynatrace.com/v1beta3/DynaKube": [
       "dynatrace-operator"
+    ],
+    "ea-hub.e20e-tools.github.io/v1alpha1/EAHub": [
+      "ea-hub"
     ],
     "eclipse.org/v1alpha1/Amlen": [
       "eclipse-amlen-operator"
@@ -4196,5 +4211,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-11-25T08:19:00.589343"
+  "timestamp": "2026-12-04T08:22:00.077216"
 }

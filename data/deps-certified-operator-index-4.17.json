@@ -884,6 +884,9 @@
     "datasance.com/v3/ControlPlane": [
       "datasance-pot-operator"
     ],
+    "agents.datexa.io/v1alpha1/DatexaAgent": [
+      "datexa-operator"
+    ],
     "storage.dell.com/v1/ContainerStorageModule": [
       "dell-csm-operator-certified"
     ],
@@ -1419,6 +1422,9 @@
       "iomete-operator"
     ],
     "ipm.intel.com/v1/CPUPowerProv": [
+      "ipm-controller"
+    ],
+    "ipm.intel.com/v1/NodePowerConfiguration": [
       "ipm-controller"
     ],
     "jenkins2tekton.io/v1alpha1/JenkinsPipeline": [
@@ -2323,6 +2329,15 @@
     "k8s.streamnative.io/v1alpha1/PulsarCoordinator": [
       "sn-operator"
     ],
+    "k8s.streamnative.io/v1alpha1/SQLCatalog": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/SQLGateway": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/SQLWorkspace": [
+      "sn-operator"
+    ],
     "k8s.streamnative.io/v1alpha1/SnSchemaRegistry": [
       "sn-operator"
     ],
@@ -2333,6 +2348,9 @@
       "sn-operator"
     ],
     "k8s.streamnative.io/v1alpha1/UniLinkSchema": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/VirtualKafkaCluster": [
       "sn-operator"
     ],
     "pulsar.streamnative.io/v1alpha1/PulsarBroker": [
@@ -2881,6 +2899,9 @@
     "operator.victoriametrics.com/v1/VTAgent": [
       "victoriametrics-operator"
     ],
+    "operator.victoriametrics.com/v1/VMEstimator": [
+      "victoriametrics-operator"
+    ],
     "container-security.trendmicro.com/v1alpha1/VisionOneContainerSecurity": [
       "visionone-containersecurity"
     ],
@@ -2960,5 +2981,5 @@
       "zk-operator"
     ]
   },
-  "timestamp": "2026-11-25T08:10:02.823609"
+  "timestamp": "2026-12-04T08:12:49.366891"
 }

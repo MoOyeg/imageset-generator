@@ -34,7 +34,7 @@
       "requires_packages": [
         {
           "packageName": "cloudnative-pg",
-          "versionRange": ">=1.30.0"
+          "versionRange": ">=1.31.0-0"
         }
       ],
       "requires_gvks": []
@@ -1146,6 +1146,9 @@
     "infoscale.veritas.com/v1/InfoScaleClusterSet": [
       "infoscale-sds-operator"
     ],
+    "infoscale.veritas.com/v1/IKEResourceHealthMonitor": [
+      "infoscale-sds-operator"
+    ],
     "instana.io/v1/InstanaAgent": [
       "instana-agent-operator"
     ],
@@ -1172,6 +1175,12 @@
     ],
     "trustedservices.intel.com/v1/TdxQuoteGenerationService": [
       "intel-tdx-dcap-operator"
+    ],
+    "ipm.intel.com/v1/CPUPowerProv": [
+      "ipm-controller"
+    ],
+    "ipm.intel.com/v1/NodePowerConfiguration": [
+      "ipm-controller"
     ],
     "apik10.kasten.io/v1alpha1/K10": [
       "k10-kasten-operator-rhmp"
@@ -1959,6 +1968,114 @@
     "storage.simplyblock.io/v1alpha2/S3Bucket": [
       "simplyblock-operator"
     ],
+    "bookkeeper.streamnative.io/v1alpha1/BookKeeperCluster": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/Agent": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/AgentEnvironment": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/AgentFile": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/AgentFunction": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/AgentMemoryStore": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/AgentSession": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/AgentSkill": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/AgentTrigger": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/AgentVault": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/ApiKeys": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/Connection": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/ConnectorCatalog": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/Console": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/Coordinator": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/KafkaCluster": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/KafkaConnect": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/KafkaRestProxy": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/MqttProxy": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/OxiaCluster": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/OxiaNamespace": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/PFSQLCluster": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/PulsarCoordinator": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/SQLCatalog": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/SQLGateway": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/SQLWorkspace": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/SnSchemaRegistry": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/StorageCatalog": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/UniLink": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/UniLinkSchema": [
+      "sn-operator"
+    ],
+    "k8s.streamnative.io/v1alpha1/VirtualKafkaCluster": [
+      "sn-operator"
+    ],
+    "pulsar.streamnative.io/v1alpha1/PulsarBroker": [
+      "sn-operator"
+    ],
+    "pulsar.streamnative.io/v1alpha1/PulsarBrokerRevision": [
+      "sn-operator"
+    ],
+    "pulsar.streamnative.io/v1alpha1/PulsarFunctionsWorker": [
+      "sn-operator"
+    ],
+    "pulsar.streamnative.io/v1alpha1/PulsarProxy": [
+      "sn-operator"
+    ],
+    "zookeeper.streamnative.io/v1alpha1/ZooKeeperCluster": [
+      "sn-operator"
+    ],
     "enterprise.splunk.com/v4/ClusterManager": [
       "splunk-operator"
     ],
@@ -2496,6 +2613,9 @@
     "operator.victoriametrics.com/v1/VTAgent": [
       "victoriametrics-operator"
     ],
+    "operator.victoriametrics.com/v1/VMEstimator": [
+      "victoriametrics-operator"
+    ],
     "wavek8s.com/v1alpha1/Wave": [
       "wave"
     ],
@@ -2602,5 +2722,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-25T08:17:53.572095"
+  "timestamp": "2026-12-04T08:20:42.589952"
 }

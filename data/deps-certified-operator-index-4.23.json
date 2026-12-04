@@ -280,6 +280,9 @@
     "cilium.io/v1alpha1/CiliumConfig": [
       "cilium-enterprise"
     ],
+    "apps.cloudcasa.io/v1alpha1/Cloudcasa": [
+      "cloudcasa-operator"
+    ],
     "core.strimzi.io/v1beta2/StrimziPodSet": [
       "cloudera-streams-messaging-kubernetes-operator"
     ],
@@ -718,6 +721,9 @@
     "infoscale.veritas.com/v1/InfoScaleClusterSet": [
       "infoscale-sds-operator"
     ],
+    "infoscale.veritas.com/v1/IKEResourceHealthMonitor": [
+      "infoscale-sds-operator"
+    ],
     "instana.io/v1/InstanaAgent": [
       "instana-agent-operator"
     ],
@@ -744,6 +750,9 @@
     ],
     "trustedservices.intel.com/v1/TdxQuoteGenerationService": [
       "intel-tdx-dcap-operator"
+    ],
+    "triliovault.trilio.io/v1/TrilioVaultManager": [
+      "k8s-triliovault"
     ],
     "kalybr.ai/v1alpha1/Kalybr": [
       "kalybr-ent-operator"
@@ -1438,7 +1447,16 @@
     "storage.vastdata.com/v1/VastCluster": [
       "vast-csi-operator"
     ],
+    "storage.vastdata.com/v1/VastExtensionsManager": [
+      "vast-csi-operator"
+    ],
     "storage.vastdata.com/v1/VastStorage": [
+      "vast-csi-operator"
+    ],
+    "vastdata.com/v1alpha1/VastStorageClassReplication": [
+      "vast-csi-operator"
+    ],
+    "vastdata.com/v1alpha1/VastVolumeReplication": [
       "vast-csi-operator"
     ],
     "secrets.hashicorp.com/v1beta1/HCPAuth": [
@@ -1553,5 +1571,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-25T08:18:44.722718"
+  "timestamp": "2026-12-04T08:21:43.155235"
 }

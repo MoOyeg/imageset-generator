@@ -1,5 +1,14 @@
 {
   "dependencies": {
+    "edb-plugin-for-cnpg": {
+      "requires_packages": [
+        {
+          "packageName": "cloudnative-pg",
+          "versionRange": ">=1.31.0-0"
+        }
+      ],
+      "requires_gvks": []
+    },
     "infoscale-sds-operator": {
       "requires_packages": [
         {
@@ -269,6 +278,45 @@
     "isovalent.com/v1alpha1/RegistryCredential": [
       "clife"
     ],
+    "postgresql.k8s.enterprisedb.io/v1/Backup": [
+      "cloud-native-postgresql"
+    ],
+    "postgresql.k8s.enterprisedb.io/v1/Cluster": [
+      "cloud-native-postgresql"
+    ],
+    "postgresql.k8s.enterprisedb.io/v1/ClusterImageCatalog": [
+      "cloud-native-postgresql"
+    ],
+    "postgresql.k8s.enterprisedb.io/v1/Database": [
+      "cloud-native-postgresql"
+    ],
+    "postgresql.k8s.enterprisedb.io/v1/ImageCatalog": [
+      "cloud-native-postgresql"
+    ],
+    "postgresql.k8s.enterprisedb.io/v1/Pooler": [
+      "cloud-native-postgresql"
+    ],
+    "postgresql.k8s.enterprisedb.io/v1/Publication": [
+      "cloud-native-postgresql"
+    ],
+    "postgresql.k8s.enterprisedb.io/v1/ScheduledBackup": [
+      "cloud-native-postgresql"
+    ],
+    "postgresql.k8s.enterprisedb.io/v1/Subscription": [
+      "cloud-native-postgresql"
+    ],
+    "barmancloud.cnpg.io/v1/ObjectStore": [
+      "cloud-native-postgresql"
+    ],
+    "postgresql.k8s.enterprisedb.io/v1/FailoverQuorum": [
+      "cloud-native-postgresql"
+    ],
+    "postgresql.k8s.enterprisedb.io/v1/DatabaseRole": [
+      "cloud-native-postgresql"
+    ],
+    "apps.cloudcasa.io/v1alpha1/Cloudcasa": [
+      "cloudcasa-operator"
+    ],
     "core.strimzi.io/v1beta2/StrimziPodSet": [
       "cloudera-streams-messaging-kubernetes-operator"
     ],
@@ -313,6 +361,39 @@
     ],
     "kafka.strimzi.io/v1beta2/KafkaUser": [
       "cloudera-streams-messaging-kubernetes-operator"
+    ],
+    "postgresql.cnpg.io/v1/Backup": [
+      "cloudnative-pg"
+    ],
+    "postgresql.cnpg.io/v1/Cluster": [
+      "cloudnative-pg"
+    ],
+    "postgresql.cnpg.io/v1/ClusterImageCatalog": [
+      "cloudnative-pg"
+    ],
+    "postgresql.cnpg.io/v1/ImageCatalog": [
+      "cloudnative-pg"
+    ],
+    "postgresql.cnpg.io/v1/Pooler": [
+      "cloudnative-pg"
+    ],
+    "postgresql.cnpg.io/v1/ScheduledBackup": [
+      "cloudnative-pg"
+    ],
+    "postgresql.cnpg.io/v1/Database": [
+      "cloudnative-pg"
+    ],
+    "postgresql.cnpg.io/v1/Publication": [
+      "cloudnative-pg"
+    ],
+    "postgresql.cnpg.io/v1/Subscription": [
+      "cloudnative-pg"
+    ],
+    "postgresql.cnpg.io/v1/FailoverQuorum": [
+      "cloudnative-pg"
+    ],
+    "postgresql.cnpg.io/v1/DatabaseRole": [
+      "cloudnative-pg"
     ],
     "coherence.oracle.com/v1/Coherence": [
       "coherence-operator"
@@ -383,6 +464,9 @@
     "datadoghq.com/v1alpha1/DatadogInstrumentation": [
       "datadog-operator-certified"
     ],
+    "storage.dell.com/v1/ContainerStorageModule": [
+      "dell-csm-operator-certified"
+    ],
     "xld.digital.ai/v1alpha1/DigitalaiDeploy": [
       "digitalai-deploy-operator"
     ],
@@ -415,6 +499,9 @@
     ],
     "dynatrace.com/v1beta3/DynaKube": [
       "dynatrace-operator"
+    ],
+    "cnpg.enterprisedb.io/v1/TransparentDataEncryption": [
+      "edb-plugin-for-cnpg"
     ],
     "eginnovations.com/v1beta1/EgUniversalAgent": [
       "eginnovations-operator"
@@ -713,6 +800,9 @@
     "infoscale.veritas.com/v1/InfoScaleClusterSet": [
       "infoscale-sds-operator"
     ],
+    "infoscale.veritas.com/v1/IKEResourceHealthMonitor": [
+      "infoscale-sds-operator"
+    ],
     "instana.io/v1/InstanaAgent": [
       "instana-agent-operator"
     ],
@@ -739,6 +829,9 @@
     ],
     "trustedservices.intel.com/v1/TdxQuoteGenerationService": [
       "intel-tdx-dcap-operator"
+    ],
+    "triliovault.trilio.io/v1/TrilioVaultManager": [
+      "k8s-triliovault"
     ],
     "kalybr.ai/v1alpha1/Kalybr": [
       "kalybr-ent-operator"
@@ -1526,7 +1619,16 @@
     "storage.vastdata.com/v1/VastCluster": [
       "vast-csi-operator"
     ],
+    "storage.vastdata.com/v1/VastExtensionsManager": [
+      "vast-csi-operator"
+    ],
     "storage.vastdata.com/v1/VastStorage": [
+      "vast-csi-operator"
+    ],
+    "vastdata.com/v1alpha1/VastStorageClassReplication": [
+      "vast-csi-operator"
+    ],
+    "vastdata.com/v1alpha1/VastVolumeReplication": [
       "vast-csi-operator"
     ],
     "secrets.hashicorp.com/v1beta1/HCPAuth": [
@@ -1641,5 +1743,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-11-25T08:19:45.758654"
+  "timestamp": "2026-12-04T08:22:38.347694"
 }
