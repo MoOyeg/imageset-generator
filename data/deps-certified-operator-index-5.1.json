@@ -668,6 +668,9 @@
     "instana.io/v1/InstanaAgentRemote": [
       "instana-agent-operator"
     ],
+    "charts.iomete.com/v1/IometeDataPlaneEnterprise": [
+      "iomete-operator"
+    ],
     "kalybr.ai/v1alpha1/Kalybr": [
       "kalybr-ent-operator"
     ],
@@ -909,6 +912,9 @@
       "mongodb-kubernetes"
     ],
     "mongodb.com/v1/ClusterMongoDBRole": [
+      "mongodb-kubernetes"
+    ],
+    "ai.mongodb.com/v1/VoyageRouter": [
       "mongodb-kubernetes"
     ],
     "dependencies.tenantoperator.stakater.com/v1alpha1/Dex": [
@@ -1232,6 +1238,9 @@
     "storage.simplyblock.io/v1alpha2/S3Bucket": [
       "simplyblock-operator"
     ],
+    "storage.simplyblock.io/v1alpha2/VolumeGroupReplicationOps": [
+      "simplyblock-operator"
+    ],
     "sriovfec.intel.com/v1/SriovFecClusterConfig": [
       "sriov-fec"
     ],
@@ -1452,5 +1461,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-12-04T08:23:25.595580"
+  "timestamp": "2026-12-10T08:27:41.107954"
 }

@@ -5038,6 +5038,12 @@
       "package": "ack-ec2-controller",
       "name": "ack-ec2-controller",
       "version": "1.25.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ec2-controller",
+      "name": "ack-ec2-controller",
+      "version": "1.26.0",
       "keywords": [
         "ec2",
         "aws",
@@ -6651,6 +6657,12 @@
       "package": "ack-eks-controller",
       "name": "ack-eks-controller",
       "version": "1.28.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-eks-controller",
+      "name": "ack-eks-controller",
+      "version": "1.28.1",
       "keywords": [
         "eks",
         "aws",
@@ -8773,6 +8785,12 @@
       "package": "ack-iam-controller",
       "name": "ack-iam-controller",
       "version": "1.13.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-iam-controller",
+      "name": "ack-iam-controller",
+      "version": "1.13.1",
       "keywords": [
         "iam",
         "aws",
@@ -17135,6 +17153,19 @@
     {
       "package": "ack-wafv2-controller",
       "name": "ack-wafv2-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "wafv2",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS WAFV2 controller is a service controller for managing WAFV2 resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-wafv2-controller",
+      "name": "ack-wafv2-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -17244,13 +17275,6 @@
       "package": "ack-wafv2-controller",
       "name": "ack-wafv2-controller",
       "version": "1.9.0",
-      "keywords": [
-        "wafv2",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS WAFV2 controller is a service controller for managing WAFV2 resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -20129,6 +20153,12 @@
       "package": "clickhouse",
       "name": "clickhouse",
       "version": "0.27.4",
+      "channel": "latest"
+    },
+    {
+      "package": "clickhouse",
+      "name": "clickhouse",
+      "version": "0.28.0",
       "keywords": [
         "clickhouse",
         "database",
@@ -21639,6 +21669,66 @@
       "package": "ea-hub",
       "name": "ea-hub",
       "version": "1.6.12",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.14",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.15",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.16",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.17",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.18",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.20",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.21",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.22",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.23",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.24",
       "keywords": [
         "ea-hub",
         "enterprise architecture",
@@ -22979,6 +23069,12 @@
       "package": "fence-agents-remediation",
       "name": "fence-agents-remediation",
       "version": "0.8.0",
+      "channel": "stable"
+    },
+    {
+      "package": "fence-agents-remediation",
+      "name": "fence-agents-remediation",
+      "version": "0.8.1",
       "keywords": [
         "medik8s",
         "fencing",
@@ -23755,6 +23851,12 @@
     {
       "package": "grafana-operator",
       "name": "grafana-operator",
+      "version": "5.25.1",
+      "channel": "v5"
+    },
+    {
+      "package": "grafana-operator",
+      "name": "grafana-operator",
       "version": "5.26.0",
       "keywords": [
         "Grafana",
@@ -24107,6 +24209,12 @@
       "package": "hostzero-keycloak-operator",
       "name": "hostzero-keycloak-operator",
       "version": "0.14.0",
+      "channel": "stable"
+    },
+    {
+      "package": "hostzero-keycloak-operator",
+      "name": "hostzero-keycloak-operator",
+      "version": "0.15.0",
       "keywords": [
         "keycloak",
         "identity",
@@ -27040,6 +27148,12 @@
       "package": "machine-deletion-remediation",
       "name": "machine-deletion-remediation",
       "version": "0.7.0",
+      "channel": "stable"
+    },
+    {
+      "package": "machine-deletion-remediation",
+      "name": "machine-deletion-remediation",
+      "version": "0.7.1",
       "keywords": [
         "medik8s",
         "machine",
@@ -28695,6 +28809,12 @@
       "package": "node-healthcheck-operator",
       "name": "node-healthcheck-operator",
       "version": "0.12.0",
+      "channel": "stable"
+    },
+    {
+      "package": "node-healthcheck-operator",
+      "name": "node-healthcheck-operator",
+      "version": "0.12.1",
       "keywords": [
         "NHC",
         "Self Node Remediation",
@@ -28823,6 +28943,12 @@
       "package": "node-maintenance-operator",
       "name": "node-maintenance-operator",
       "version": "0.21.0",
+      "channel": "stable"
+    },
+    {
+      "package": "node-maintenance-operator",
+      "name": "node-maintenance-operator",
+      "version": "0.21.1",
       "keywords": [
         "medik8s",
         "Node-maintenance",
@@ -30643,6 +30769,12 @@
       "package": "self-node-remediation",
       "name": "self-node-remediation",
       "version": "0.13.0",
+      "channel": "stable"
+    },
+    {
+      "package": "self-node-remediation",
+      "name": "self-node-remediation",
+      "version": "0.13.1",
       "keywords": [
         "fencing",
         "remediation",
@@ -31278,6 +31410,12 @@
       "package": "storage-based-remediation",
       "name": "storage-based-remediation",
       "version": "0.3.0",
+      "channel": "stable"
+    },
+    {
+      "package": "storage-based-remediation",
+      "name": "storage-based-remediation",
+      "version": "0.3.1",
       "keywords": [
         "sbr",
         "storage",
@@ -33317,7 +33455,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 5055,
+  "count": 5078,
   "source": "opm",
-  "timestamp": "2026-12-04T08:23:46.374659"
+  "timestamp": "2026-12-10T08:27:56.586497"
 }

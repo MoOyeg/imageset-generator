@@ -1459,6 +1459,17 @@
     {
       "package": "amq-broker-rhel9",
       "name": "amq-broker-rhel9",
+      "version": "7.13.7-opr-1",
+      "keywords": [
+        "activemqartemis",
+        "operator"
+      ],
+      "description": "AMQ Broker Operator for RHEL 9 (Multiarch) provides the ability to deploy and manage stateful AMQ Broker clusters",
+      "channel": "7.13.x"
+    },
+    {
+      "package": "amq-broker-rhel9",
+      "name": "amq-broker-rhel9",
       "version": "7.14.0-opr-1",
       "keywords": [
         "activemqartemis",
@@ -1581,6 +1592,17 @@
       "package": "amq-broker-rhel9",
       "name": "amq-broker-rhel9",
       "version": "7.14.1-opr-1+0.1794427551.p",
+      "keywords": [
+        "activemqartemis",
+        "operator"
+      ],
+      "description": "AMQ Broker Operator for RHEL 9 (Multiarch) provides the ability to deploy and manage stateful AMQ Broker clusters",
+      "channel": "7.14.x"
+    },
+    {
+      "package": "amq-broker-rhel9",
+      "name": "amq-broker-rhel9",
+      "version": "7.14.2-opr-1",
       "keywords": [
         "activemqartemis",
         "operator"
@@ -4573,6 +4595,40 @@
     {
       "package": "ansible-automation-platform-operator",
       "name": "ansible-automation-platform-operator",
+      "version": "2.6.0+0.1796204866",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.6-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.6.0+0.1796204974",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.6"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
       "version": "2.7.0+0.1788929740",
       "keywords": [
         "ansible",
@@ -4875,6 +4931,74 @@
       ],
       "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
       "channel": "stable-2.7-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1796209106",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.7"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1796209118",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.7-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1796272171",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.7-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1796272882",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.7"
     },
     {
       "package": "ansible-cloud-addons-operator",
@@ -8466,6 +8590,20 @@
       "package": "cluster-logging",
       "name": "cluster-logging",
       "version": "6.6.2",
+      "keywords": [
+        "logging",
+        "observability",
+        "loki",
+        "vector",
+        "otlp"
+      ],
+      "description": "The Red Hat OpenShift Logging Operator for OCP provides a means for configuring and managing log collection and forwarding.",
+      "channel": "stable-6.6"
+    },
+    {
+      "package": "cluster-logging",
+      "name": "cluster-logging",
+      "version": "6.6.3",
       "keywords": [
         "logging",
         "observability",
@@ -14579,6 +14717,36 @@
       "channel": "stable"
     },
     {
+      "package": "leader-worker-set",
+      "name": "leader-worker-set",
+      "version": "1.0.0",
+      "keywords": [
+        "leader-worker-set"
+      ],
+      "description": "",
+      "channel": "stable-v1.0"
+    },
+    {
+      "package": "leader-worker-set",
+      "name": "leader-worker-set",
+      "version": "1.0.1",
+      "keywords": [
+        "leader-worker-set"
+      ],
+      "description": "",
+      "channel": "stable-v1.0"
+    },
+    {
+      "package": "leader-worker-set",
+      "name": "leader-worker-set",
+      "version": "1.1.0",
+      "keywords": [
+        "leader-worker-set"
+      ],
+      "description": "",
+      "channel": "stable-v1.1"
+    },
+    {
       "package": "logic-operator",
       "name": "logic-operator",
       "version": "1.37.0",
@@ -14775,6 +14943,20 @@
       "channel": "stable"
     },
     {
+      "package": "logic-operator",
+      "name": "logic-operator",
+      "version": "1.39.3",
+      "keywords": [
+        "sonataflow",
+        "cncf",
+        "serverless",
+        "serverlessworkflow",
+        "workflows"
+      ],
+      "description": "OpenShift Serverless Logic Kubernetes Operator for deploying workflow applications based on the CNCF Serverless Workflow specification",
+      "channel": "stable"
+    },
+    {
       "package": "logic-operator-rhel8",
       "name": "logic-operator-rhel8",
       "version": "1.33.0",
@@ -14870,6 +15052,17 @@
       "package": "loki-operator",
       "name": "loki-operator",
       "version": "6.6.2",
+      "keywords": [
+        "logging",
+        "loki"
+      ],
+      "description": "The Loki Operator for OCP provides a means for configuring and managing a Loki stack for cluster logging.\\n## Prerequisites and Requirements\\n### Loki Operator Namespace\\nThe Loki Operator must be deployed to the global operator group namespace `openshift-operators-redhat`.\\n### Memory Considerations\\nLoki is a memory intensive application.  The initial\\nset of OCP nodes may not be large enough to support the Loki stack.  Additional OCP nodes must be added\\nto the OCP cluster if you desire to run with the recommended (or better) memory.\\n",
+      "channel": "stable-6.6"
+    },
+    {
+      "package": "loki-operator",
+      "name": "loki-operator",
+      "version": "6.6.3",
       "keywords": [
         "logging",
         "loki"
@@ -19092,6 +19285,50 @@
       "keywords": [],
       "description": "An operator to support binding capabilities between imported apps and operator backed services",
       "channel": "stable"
+    },
+    {
+      "package": "rhcl-operator",
+      "name": "rhcl-operator",
+      "version": "1.5.0",
+      "keywords": [
+        "api",
+        "api-management",
+        "Kuadrant",
+        "kubernetes",
+        "openshift",
+        "cloud-service-protection",
+        "rate-limiting",
+        "authentication",
+        "authorization"
+      ],
+      "description": "A Kubernetes Operator to manage the lifecycle of the Kuadrant system",
+      "channel": "stable-1.5"
+    },
+    {
+      "package": "rhcl-operator",
+      "name": "rhcl-operator",
+      "version": "1.5.1",
+      "keywords": [
+        "api",
+        "api-management",
+        "Kuadrant",
+        "kubernetes",
+        "openshift",
+        "cloud-service-protection",
+        "rate-limiting",
+        "authentication",
+        "authorization",
+        "rhcl",
+        "RHCL",
+        "connectivity link",
+        "Red Hat Connectivity Link",
+        "gateway api",
+        "api gateway",
+        "dns policy",
+        "tls policy"
+      ],
+      "description": "A Kubernetes Operator to manage the lifecycle of the Kuadrant system",
+      "channel": "stable-1.5"
     },
     {
       "package": "rhpam-kogito-operator",
@@ -24680,7 +24917,7 @@
       "channel": "fast"
     }
   ],
-  "count": 1692,
+  "count": 1708,
   "source": "opm",
-  "timestamp": "2026-12-04T08:21:28.380237"
+  "timestamp": "2026-12-10T08:25:47.748313"
 }

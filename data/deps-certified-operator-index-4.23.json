@@ -1,5 +1,15 @@
 {
   "dependencies": {
+    "ibm-data-reporter-operator": {
+      "requires_packages": [],
+      "requires_gvks": [
+        {
+          "group": "marketplace.redhat.com",
+          "kind": "MarketplaceConfig",
+          "version": "v1alpha1"
+        }
+      ]
+    },
     "ibm-storage-odf-operator": {
       "requires_packages": [
         {
@@ -679,6 +689,24 @@
     "csi.ibm.com/v1/IBMBlockCSI": [
       "ibm-block-csi-operator"
     ],
+    "marketplace.redhat.com/v1alpha1/DataReporterConfig": [
+      "ibm-data-reporter-operator"
+    ],
+    "marketplace.redhat.com/v1alpha1/MarketplaceConfig": [
+      "ibm-metrics-operator"
+    ],
+    "marketplace.redhat.com/v1alpha1/MeterBase": [
+      "ibm-metrics-operator"
+    ],
+    "marketplace.redhat.com/v1alpha1/MeterDefinition": [
+      "ibm-metrics-operator"
+    ],
+    "marketplace.redhat.com/v1beta1/MeterDefinition": [
+      "ibm-metrics-operator"
+    ],
+    "marketplace.redhat.com/v1alpha1/MeterReport": [
+      "ibm-metrics-operator"
+    ],
     "ibm.com/v1/IBMSecurityVerifyAccess": [
       "ibm-security-verify-access-operator"
     ],
@@ -750,6 +778,9 @@
     ],
     "trustedservices.intel.com/v1/TdxQuoteGenerationService": [
       "intel-tdx-dcap-operator"
+    ],
+    "charts.iomete.com/v1/IometeDataPlaneEnterprise": [
+      "iomete-operator"
     ],
     "triliovault.trilio.io/v1/TrilioVaultManager": [
       "k8s-triliovault"
@@ -1010,6 +1041,9 @@
       "mongodb-kubernetes"
     ],
     "mongodb.com/v1/ClusterMongoDBRole": [
+      "mongodb-kubernetes"
+    ],
+    "ai.mongodb.com/v1/VoyageRouter": [
       "mongodb-kubernetes"
     ],
     "dependencies.tenantoperator.stakater.com/v1alpha1/Dex": [
@@ -1333,6 +1367,9 @@
     "storage.simplyblock.io/v1alpha2/S3Bucket": [
       "simplyblock-operator"
     ],
+    "storage.simplyblock.io/v1alpha2/VolumeGroupReplicationOps": [
+      "simplyblock-operator"
+    ],
     "sriovfec.intel.com/v1/SriovFecClusterConfig": [
       "sriov-fec"
     ],
@@ -1571,5 +1608,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-12-04T08:21:43.155235"
+  "timestamp": "2026-12-10T08:26:02.450684"
 }

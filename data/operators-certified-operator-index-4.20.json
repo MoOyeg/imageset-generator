@@ -1300,13 +1300,6 @@
       "package": "aqua-operator-certified",
       "name": "aqua-operator-certified",
       "version": "2022.4.941",
-      "keywords": [
-        "aqua-security",
-        "scanning",
-        "security",
-        "runtime-security"
-      ],
-      "description": "The Aqua Security Operator runs within a Openshift cluster and provides a means to deploy and manage Aqua Security cluster and components.",
       "channel": "2022.4"
     },
     {
@@ -2219,6 +2212,22 @@
       "channel": "alpha"
     },
     {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.3.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
       "package": "cass-operator",
       "name": "cass-operator",
       "version": "1.23.2",
@@ -2697,19 +2706,24 @@
       "package": "cisco-intersight",
       "name": "cisco-intersight",
       "version": "1.0.3",
-      "keywords": [
-        "Cisco",
-        "Intersight",
-        "ConsolePlugin",
-        "UCS"
-      ],
-      "description": "",
       "channel": "stable"
     },
     {
       "package": "cisco-intersight",
       "name": "cisco-intersight",
       "version": "1.0.4",
+      "channel": "stable"
+    },
+    {
+      "package": "cisco-intersight",
+      "name": "cisco-intersight",
+      "version": "1.0.5",
+      "channel": "stable"
+    },
+    {
+      "package": "cisco-intersight",
+      "name": "cisco-intersight",
+      "version": "2.0.0",
       "keywords": [
         "Cisco",
         "Intersight",
@@ -2722,7 +2736,7 @@
     {
       "package": "cisco-intersight",
       "name": "cisco-intersight",
-      "version": "1.0.5",
+      "version": "2.0.1",
       "keywords": [
         "Cisco",
         "Intersight",
@@ -3391,6 +3405,21 @@
       ],
       "description": "",
       "channel": "1.19"
+    },
+    {
+      "package": "clife",
+      "name": "clife",
+      "version": "1.20.5-cee.1",
+      "keywords": [
+        "Cilium",
+        "networking",
+        "observability",
+        "security",
+        "eBPF",
+        "CNI"
+      ],
+      "description": "",
+      "channel": "1.20"
     },
     {
       "package": "cloud-native-postgresql",
@@ -4065,6 +4094,22 @@
       "channel": "candidate"
     },
     {
+      "package": "cloud-native-postgresql",
+      "name": "cloud-native-postgresql",
+      "version": "1.31.0-rc2",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "cloudnativepg",
+        "cloudnative-pg",
+        "cnp"
+      ],
+      "description": "EDB Postgres for Kubernetes is an operator designed to manage highly available PostgreSQL databases with a primary/standby architecture on any supported Kubernetes cluster.",
+      "channel": "candidate"
+    },
+    {
       "package": "cloudcasa-operator",
       "name": "cloudcasa-operator",
       "version": "4.1.0",
@@ -4589,6 +4634,22 @@
       "channel": "candidate"
     },
     {
+      "package": "cloudnative-pg",
+      "name": "cloudnative-pg",
+      "version": "1.31.0-rc2",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "cloudnativepg",
+        "cloudnative-pg",
+        "cnpg"
+      ],
+      "description": "CloudNativePG is an open source operator designed to manage highly available PostgreSQL databases with a primary/standby architecture on any supported Kubernetes cluster.",
+      "channel": "candidate"
+    },
+    {
       "package": "cockroachdb-certified",
       "name": "cockroachdb-certified",
       "version": "2.18.7",
@@ -4622,16 +4683,6 @@
       "package": "confluent-for-kubernetes",
       "name": "confluent-for-kubernetes",
       "version": "3.0.6",
-      "keywords": [
-        "Confluent",
-        "Kafka",
-        "Kubernetes",
-        "Private Cloud",
-        "Cloud-Native",
-        "Event Streaming",
-        "Data in Motion"
-      ],
-      "description": "",
       "channel": "3.0"
     },
     {
@@ -4660,16 +4711,6 @@
       "package": "confluent-for-kubernetes",
       "name": "confluent-for-kubernetes",
       "version": "3.1.4",
-      "keywords": [
-        "Confluent",
-        "Kafka",
-        "Kubernetes",
-        "Private Cloud",
-        "Cloud-Native",
-        "Event Streaming",
-        "Data in Motion"
-      ],
-      "description": "",
       "channel": "3.1"
     },
     {
@@ -4698,16 +4739,6 @@
       "package": "confluent-for-kubernetes",
       "name": "confluent-for-kubernetes",
       "version": "3.2.4",
-      "keywords": [
-        "Confluent",
-        "Kafka",
-        "Kubernetes",
-        "Private Cloud",
-        "Cloud-Native",
-        "Event Streaming",
-        "Data in Motion"
-      ],
-      "description": "",
       "channel": "3.2"
     },
     {
@@ -4736,16 +4767,6 @@
       "package": "confluent-for-kubernetes",
       "name": "confluent-for-kubernetes",
       "version": "3.3.1",
-      "keywords": [
-        "Confluent",
-        "Kafka",
-        "Kubernetes",
-        "Private Cloud",
-        "Cloud-Native",
-        "Event Streaming",
-        "Data in Motion"
-      ],
-      "description": "",
       "channel": "3.3"
     },
     {
@@ -4768,16 +4789,6 @@
       "package": "confluent-for-kubernetes",
       "name": "confluent-for-kubernetes",
       "version": "3.4.0",
-      "keywords": [
-        "Confluent",
-        "Kafka",
-        "Kubernetes",
-        "Private Cloud",
-        "Cloud-Native",
-        "Event Streaming",
-        "Data in Motion"
-      ],
-      "description": "",
       "channel": "3.4"
     },
     {
@@ -5292,14 +5303,6 @@
       "package": "cp-fko",
       "name": "cp-fko",
       "version": "1.13.0-cp5",
-      "keywords": [
-        "Confluent",
-        "Flink",
-        "Kubernetes",
-        "Operator",
-        "FKO"
-      ],
-      "description": "Flink Kubernetes Operator manages the complete deployment lifecycle of Apache Flink applications.",
       "channel": "stable-v1.13"
     },
     {
@@ -5332,14 +5335,6 @@
       "package": "cp-fko",
       "name": "cp-fko",
       "version": "1.14.0-cp4",
-      "keywords": [
-        "Confluent",
-        "Flink",
-        "Kubernetes",
-        "Operator",
-        "FKO"
-      ],
-      "description": "Flink Kubernetes Operator manages the complete deployment lifecycle of Apache Flink applications.",
       "channel": "stable-v1.14"
     },
     {
@@ -5366,14 +5361,6 @@
       "package": "cp-fko",
       "name": "cp-fko",
       "version": "1.15.0-cp4",
-      "keywords": [
-        "Confluent",
-        "Flink",
-        "Kubernetes",
-        "Operator",
-        "FKO"
-      ],
-      "description": "Flink Kubernetes Operator manages the complete deployment lifecycle of Apache Flink applications.",
       "channel": "stable-v1.15"
     },
     {
@@ -5394,14 +5381,6 @@
       "package": "cp-fko",
       "name": "cp-fko",
       "version": "1.16.1-cp1",
-      "keywords": [
-        "Confluent",
-        "Flink",
-        "Kubernetes",
-        "Operator",
-        "FKO"
-      ],
-      "description": "Flink Kubernetes Operator manages the complete deployment lifecycle of Apache Flink applications.",
       "channel": "stable"
     },
     {
@@ -6076,13 +6055,6 @@
       "package": "datadog-operator-certified",
       "name": "datadog-operator-certified",
       "version": "1.31.2",
-      "keywords": [
-        "Datadog",
-        "Monitoring",
-        "Logs",
-        "Tracing"
-      ],
-      "description": "Datadog provides a modern monitoring and analytics platform. Gather metrics, logs and traces for full observability of your Kubernetes cluster with Datadog Operator.\\n\\n**WARNING**: Starting from version `1.21.0`, the Datadog Operator DatadogAgent controller only watches by default the namespace where it is installed. This means your `DatadogAgent` custom resource must be created in the same namespace as the Operator. This can be changed by removing the `DD_AGENT_WATCH_NAMESPACE` environment variable from the Datadog Operator deployment inside the ClusterServiceVersion YAML.",
       "channel": "stable"
     },
     {
@@ -6777,20 +6749,6 @@
     {
       "package": "digitalai-release-operator",
       "name": "digitalai-release-operator",
-      "version": "26.3.1",
-      "keywords": [
-        "digitalai-release-operator",
-        "digitalai",
-        "digital.ai",
-        "release",
-        "devops"
-      ],
-      "description": "Digital.ai Release empowers developer teams to seamlessly release and deploy software on a large scale across hybrid environments, all while ensuring that compliance and security requirements are effectively in place.",
-      "channel": "beta"
-    },
-    {
-      "package": "digitalai-release-operator",
-      "name": "digitalai-release-operator",
       "version": "26.3.1-1",
       "keywords": [
         "digitalai-release-operator",
@@ -6801,6 +6759,20 @@
       ],
       "description": "Digital.ai Release empowers developer teams to seamlessly release and deploy software on a large scale across hybrid environments, all while ensuring that compliance and security requirements are effectively in place.",
       "channel": "stable-v26.3"
+    },
+    {
+      "package": "digitalai-release-operator",
+      "name": "digitalai-release-operator",
+      "version": "26.3.3",
+      "keywords": [
+        "digitalai-release-operator",
+        "digitalai",
+        "digital.ai",
+        "release",
+        "devops"
+      ],
+      "description": "Digital.ai Release empowers developer teams to seamlessly release and deploy software on a large scale across hybrid environments, all while ensuring that compliance and security requirements are effectively in place.",
+      "channel": "beta"
     },
     {
       "package": "docling-operator",
@@ -7542,6 +7514,12 @@
       "package": "elasticsearch-eck-operator-certified",
       "name": "elasticsearch-eck-operator-certified",
       "version": "3.5.0",
+      "channel": "stable"
+    },
+    {
+      "package": "elasticsearch-eck-operator-certified",
+      "name": "elasticsearch-eck-operator-certified",
+      "version": "3.6.0",
       "keywords": [
         "elasticsearch",
         "kibana",
@@ -8017,11 +7995,6 @@
       "package": "falcon-operator",
       "name": "falcon-operator",
       "version": "1.16.0",
-      "keywords": [
-        "security",
-        "runtime-protection"
-      ],
-      "description": "Falcon Operator installs CrowdStrike Falcon Sensors on the cluster",
       "channel": "certified-1.0"
     },
     {
@@ -8120,21 +8093,18 @@
       "package": "fujitsu-enterprise-postgres-operator",
       "name": "fujitsu-enterprise-postgres-operator",
       "version": "8.3.5",
-      "keywords": [
-        "postgres",
-        "postgresql",
-        "database",
-        "sql",
-        "Fujitsu",
-        "fep"
-      ],
-      "description": "OpenShift Operator for Fujitsu Enterprise Postgres",
       "channel": "stable"
     },
     {
       "package": "fujitsu-enterprise-postgres-operator",
       "name": "fujitsu-enterprise-postgres-operator",
       "version": "8.3.6",
+      "channel": "stable"
+    },
+    {
+      "package": "fujitsu-enterprise-postgres-operator",
+      "name": "fujitsu-enterprise-postgres-operator",
+      "version": "8.3.7",
       "keywords": [
         "postgres",
         "postgresql",
@@ -8149,7 +8119,7 @@
     {
       "package": "fujitsu-enterprise-postgres-operator",
       "name": "fujitsu-enterprise-postgres-operator",
-      "version": "8.3.7",
+      "version": "8.3.8",
       "keywords": [
         "postgres",
         "postgresql",
@@ -8264,98 +8234,42 @@
       "package": "gitlab-operator-kubernetes",
       "name": "gitlab-operator-kubernetes",
       "version": "3.5.3",
-      "keywords": [
-        "GitLab",
-        "DevOps",
-        "CI/CD",
-        "DAST",
-        "SAST"
-      ],
-      "description": "The GitLab operator is responsible for managing the full lifecycle of GitLab instances in your Kubernetes or Openshift container platforms.",
       "channel": "stable"
     },
     {
       "package": "gitlab-operator-kubernetes",
       "name": "gitlab-operator-kubernetes",
       "version": "3.5.4",
-      "keywords": [
-        "GitLab",
-        "DevOps",
-        "CI/CD",
-        "DAST",
-        "SAST"
-      ],
-      "description": "The GitLab operator is responsible for managing the full lifecycle of GitLab instances in your Kubernetes or Openshift container platforms.",
       "channel": "stable"
     },
     {
       "package": "gitlab-operator-kubernetes",
       "name": "gitlab-operator-kubernetes",
       "version": "3.5.5",
-      "keywords": [
-        "GitLab",
-        "DevOps",
-        "CI/CD",
-        "DAST",
-        "SAST"
-      ],
-      "description": "The GitLab operator is responsible for managing the full lifecycle of GitLab instances in your Kubernetes or Openshift container platforms.",
       "channel": "stable"
     },
     {
       "package": "gitlab-operator-kubernetes",
       "name": "gitlab-operator-kubernetes",
       "version": "3.5.6",
-      "keywords": [
-        "GitLab",
-        "DevOps",
-        "CI/CD",
-        "DAST",
-        "SAST"
-      ],
-      "description": "The GitLab operator is responsible for managing the full lifecycle of GitLab instances in your Kubernetes or Openshift container platforms.",
       "channel": "stable"
     },
     {
       "package": "gitlab-operator-kubernetes",
       "name": "gitlab-operator-kubernetes",
       "version": "3.6.0",
-      "keywords": [
-        "GitLab",
-        "DevOps",
-        "CI/CD",
-        "DAST",
-        "SAST"
-      ],
-      "description": "The GitLab operator is responsible for managing the full lifecycle of GitLab instances in your Kubernetes or Openshift container platforms.",
       "channel": "stable"
     },
     {
       "package": "gitlab-operator-kubernetes",
       "name": "gitlab-operator-kubernetes",
       "version": "3.6.1",
-      "keywords": [
-        "GitLab",
-        "DevOps",
-        "CI/CD",
-        "DAST",
-        "SAST"
-      ],
-      "description": "The GitLab operator is responsible for managing the full lifecycle of GitLab instances in your Kubernetes or Openshift container platforms.",
       "channel": "stable"
     },
     {
       "package": "gitlab-operator-kubernetes",
       "name": "gitlab-operator-kubernetes",
       "version": "3.6.2",
-      "keywords": [
-        "GitLab",
-        "DevOps",
-        "CI/CD",
-        "DAST",
-        "SAST"
-      ],
-      "description": "The GitLab operator is responsible for managing the full lifecycle of GitLab instances in your Kubernetes or Openshift container platforms.",
       "channel": "stable"
     },
     {
@@ -9410,11 +9324,6 @@
       "package": "ibm-app-mod-accelerator",
       "name": "ibm-app-mod-accelerator",
       "version": "5.1.0",
-      "keywords": [
-        "transformation",
-        "modernization"
-      ],
-      "description": "IBM Application Modernization Accelerator helps you plan, prioritize, and package your on-premise workloads for modernization on the cloud.",
       "channel": "v5.1"
     },
     {
@@ -9509,7 +9418,7 @@
     {
       "package": "ibm-data-reporter-operator",
       "name": "ibm-data-reporter-operator",
-      "version": "2.24.11",
+      "version": "2.25.0",
       "keywords": [
         "red hat marketplace",
         "operators"
@@ -9520,7 +9429,7 @@
     {
       "package": "ibm-metrics-operator",
       "name": "ibm-metrics-operator",
-      "version": "2.24.11",
+      "version": "2.25.0",
       "keywords": [
         "red hat marketplace",
         "operators",
@@ -9564,15 +9473,6 @@
       "package": "infinibox-operator-certified",
       "name": "infinibox-operator-certified",
       "version": "2.30.0",
-      "keywords": [
-        "csi",
-        "nas",
-        "san",
-        "storage",
-        "infinidat",
-        "infinibox"
-      ],
-      "description": "",
       "channel": "alpha"
     },
     {
@@ -9751,21 +9651,6 @@
       "package": "infoscale-dr-manager",
       "name": "infoscale-dr-manager",
       "version": "9.2.1",
-      "keywords": [
-        "Infoscale",
-        "Storage foundation",
-        "Data storage",
-        "Storage",
-        "Data",
-        "SDS",
-        "Software",
-        "Defined Storage",
-        "Clustered storage",
-        "CFS",
-        "DR",
-        "Disaster Recovery"
-      ],
-      "description": "InfoScale\u2122 DR Manager manages the Disaster Recovery operations of InfoScale\u2122 for container environment",
       "channel": "fast"
     },
     {
@@ -9935,16 +9820,6 @@
       "package": "infoscale-licensing-operator",
       "name": "infoscale-licensing-operator",
       "version": "9.2.1",
-      "keywords": [
-        "InfoScale",
-        "Licensing",
-        "VLIC",
-        "Storage",
-        "Data Storage",
-        "SDS",
-        "Software Defined Storage"
-      ],
-      "description": "InfoScale\u2122 Licensing Operator manages the lifecycle of the Licensing for InfoScale\u2122 cluster",
       "channel": "fast"
     },
     {
@@ -10127,18 +10002,6 @@
       "package": "infoscale-sds-operator",
       "name": "infoscale-sds-operator",
       "version": "9.2.1",
-      "keywords": [
-        "Infoscale",
-        "Storage foundation",
-        "Data storage",
-        "Storage",
-        "Data",
-        "SDS",
-        "Software Defined Storage",
-        "Clustered storage",
-        "CFS"
-      ],
-      "description": "InfoScale\u2122 SDS Operator manages the lifecycle of the InfoScale\u2122 cluster",
       "channel": "fast"
     },
     {
@@ -10779,6 +10642,27 @@
       "channel": "stable"
     },
     {
+      "package": "iomete-operator",
+      "name": "iomete-operator",
+      "version": "1.0.0",
+      "channel": "stable"
+    },
+    {
+      "package": "iomete-operator",
+      "name": "iomete-operator",
+      "version": "1.0.1",
+      "keywords": [
+        "iomete",
+        "lakehouse",
+        "spark",
+        "iceberg",
+        "on-prem",
+        "big data"
+      ],
+      "description": "Installs and manages the IOMETE data lakehouse platform on Kubernetes and OpenShift.",
+      "channel": "stable"
+    },
+    {
       "package": "ipm-controller",
       "name": "ipm-controller",
       "version": "25.11.0",
@@ -10802,14 +10686,6 @@
       "package": "ipm-controller",
       "name": "ipm-controller",
       "version": "26.5.0",
-      "keywords": [
-        "intel",
-        "infrastructure",
-        "power",
-        "manager",
-        "management"
-      ],
-      "description": "IPM Controller manages resources via REST API interactions.",
       "channel": "stable"
     },
     {
@@ -12155,15 +12031,6 @@
       "package": "kove-operator",
       "name": "kove-operator",
       "version": "3.2.0",
-      "keywords": [
-        "Kove",
-        "Pooled Memory",
-        "Memory Pool",
-        "Memory Target",
-        "External Memory",
-        "Memory"
-      ],
-      "description": "Configure containers with Kove\u00ae pooled memory",
       "channel": "stable"
     },
     {
@@ -12748,26 +12615,12 @@
       "package": "kubedb-installer",
       "name": "kubedb-installer",
       "version": "2026.6.19",
-      "keywords": [
-        "kubedb",
-        "dbaas",
-        "openshift",
-        "kubernetes"
-      ],
-      "description": "Database-as-a-Service (DBaaS) Anywhere with Any Storage",
       "channel": "stable"
     },
     {
       "package": "kubedb-installer",
       "name": "kubedb-installer",
       "version": "2026.7.10",
-      "keywords": [
-        "kubedb",
-        "dbaas",
-        "openshift",
-        "kubernetes"
-      ],
-      "description": "Database-as-a-Service (DBaaS) Anywhere with Any Storage",
       "channel": "stable"
     },
     {
@@ -13316,12 +13169,12 @@
         "monitoring"
       ],
       "description": "",
-      "channel": "beta"
+      "channel": "stable"
     },
     {
       "package": "mediation-openstack-operator",
       "name": "mediation-openstack-operator",
-      "version": "8.21.50-beta.1",
+      "version": "8.22.0-beta.1",
       "keywords": [
         "monitoring"
       ],
@@ -14077,18 +13930,18 @@
       "package": "mongodb-kubernetes",
       "name": "mongodb-kubernetes",
       "version": "1.15.0",
-      "keywords": [
-        "mongodb",
-        "databases",
-        "nosql"
-      ],
-      "description": "The MongoDB Controllers for Kubernetes enable easy deploys of MongoDB into Kubernetes clusters, using our management, monitoring and backup platforms, Ops Manager and Cloud Manager.",
       "channel": "stable"
     },
     {
       "package": "mongodb-kubernetes",
       "name": "mongodb-kubernetes",
       "version": "1.16.0",
+      "channel": "stable"
+    },
+    {
+      "package": "mongodb-kubernetes",
+      "name": "mongodb-kubernetes",
+      "version": "1.17.0",
       "keywords": [
         "mongodb",
         "databases",
@@ -14309,20 +14162,6 @@
       "package": "netscaler-operator",
       "name": "netscaler-operator",
       "version": "3.6.0",
-      "keywords": [
-        "GatewayAPI",
-        "Gateway",
-        "Ingress",
-        "NetScaler",
-        "ADC",
-        "Kubernetes",
-        "OpenShift",
-        "Citrix",
-        "Controller",
-        "Observability",
-        "Metrices"
-      ],
-      "description": "This is an operator to install Cloud Native portfolio provided by NetScaler",
       "channel": "stable"
     },
     {
@@ -14529,12 +14368,6 @@
       "package": "neuvector-certified-operator",
       "name": "neuvector-certified-operator",
       "version": "1.5.9",
-      "keywords": [
-        "Monitoring",
-        "Networking",
-        "Security"
-      ],
-      "description": "NeuVector delivers the only cloud-native Kubernetes security platform with uncompromising end-to-end protection from DevOps vulnerability protection to automated run-time security, and featuring a true Layer 7 container firewall.",
       "channel": "beta"
     },
     {
@@ -14703,51 +14536,30 @@
       "package": "nginx-ingress-operator",
       "name": "nginx-ingress-operator",
       "version": "3.8.0",
-      "keywords": [
-        "nginx",
-        "ingress-controller",
-        "ingress",
-        "controller",
-        "kubernetes",
-        "openshift"
-      ],
-      "description": "The NGINX Ingress Operator is a Kubernetes/OpenShift component which deploys and manages one or more NGINX/NGINX Plus Ingress Controllers",
       "channel": "alpha"
     },
     {
       "package": "nginx-ingress-operator",
       "name": "nginx-ingress-operator",
       "version": "3.8.1",
-      "keywords": [
-        "nginx",
-        "ingress-controller",
-        "ingress",
-        "controller",
-        "kubernetes",
-        "openshift"
-      ],
-      "description": "The NGINX Ingress Operator is a Kubernetes/OpenShift component which deploys and manages one or more NGINX/NGINX Plus Ingress Controllers",
       "channel": "alpha"
     },
     {
       "package": "nginx-ingress-operator",
       "name": "nginx-ingress-operator",
       "version": "3.9.0",
-      "keywords": [
-        "nginx",
-        "ingress-controller",
-        "ingress",
-        "controller",
-        "kubernetes",
-        "openshift"
-      ],
-      "description": "The NGINX Ingress Operator is a Kubernetes/OpenShift component which deploys and manages one or more NGINX/NGINX Plus Ingress Controllers",
       "channel": "alpha"
     },
     {
       "package": "nginx-ingress-operator",
       "name": "nginx-ingress-operator",
       "version": "3.9.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "nginx-ingress-operator",
+      "name": "nginx-ingress-operator",
+      "version": "3.9.2",
       "keywords": [
         "nginx",
         "ingress-controller",
@@ -15520,6 +15332,12 @@
       "package": "percona-postgresql-operator-certified",
       "name": "percona-postgresql-operator-certified",
       "version": "3.1.0",
+      "channel": "stable"
+    },
+    {
+      "package": "percona-postgresql-operator-certified",
+      "name": "percona-postgresql-operator-certified",
+      "version": "3.1.1",
       "keywords": [
         "postgres",
         "postgresql",
@@ -17300,15 +17118,6 @@
       "package": "runtime-fabric-operator",
       "name": "runtime-fabric-operator",
       "version": "3.0.38401",
-      "keywords": [
-        "operator",
-        "agent",
-        "rtf",
-        "runtime",
-        "fabric",
-        "mulesoft"
-      ],
-      "description": "Runtime Fabric Operator Application from Mulesoft",
       "channel": "alpha"
     },
     {
@@ -18763,6 +18572,32 @@
       "channel": "stable-v1"
     },
     {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
+      "version": "1.36.8",
+      "keywords": [
+        "vertical scaling",
+        "horizontal scaling",
+        "node optimization",
+        "application runtime"
+      ],
+      "description": "ScaleOps is the industry-first Kubernetes Optimization Platform that automatically adjusts Compute Resources to changes in real-time, streamlining a new Kubernetes experience for engineering teams.\\n\\nScaleOps eliminates 80% of Kubernetes cloud spending, frees engineers from repeated ongoing configurations, and proactively ensures SLAs are always achieved.\\n\\nInstallation takes only 2 minutes, and value is provided immediately. Starting from read-only recommendations to continuous and automatic pod optimization during runtime with zero disruption.\\n\\nBattle-tested on some of the most critical production clusters in full automation mode. Trusted by industry leaders, such as Wiz, Outbrain, SentinelOne, Outreach, Cato Networks, and many others!\\n\\nContact [us](mailto:team@scaleops.com) to start your free trial today",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
+      "version": "1.36.9",
+      "keywords": [
+        "vertical scaling",
+        "horizontal scaling",
+        "node optimization",
+        "application runtime"
+      ],
+      "description": "ScaleOps is the industry-first Kubernetes Optimization Platform that automatically adjusts Compute Resources to changes in real-time, streamlining a new Kubernetes experience for engineering teams.\\n\\nScaleOps eliminates 80% of Kubernetes cloud spending, frees engineers from repeated ongoing configurations, and proactively ensures SLAs are always achieved.\\n\\nInstallation takes only 2 minutes, and value is provided immediately. Starting from read-only recommendations to continuous and automatic pod optimization during runtime with zero disruption.\\n\\nBattle-tested on some of the most critical production clusters in full automation mode. Trusted by industry leaders, such as Wiz, Outbrain, SentinelOne, Outreach, Cato Networks, and many others!\\n\\nContact [us](mailto:team@scaleops.com) to start your free trial today",
+      "channel": "stable-v1"
+    },
+    {
       "package": "scylladb-operator",
       "name": "scylladb-operator",
       "version": "1.20.0",
@@ -18894,78 +18729,36 @@
       "package": "simplyblock-operator",
       "name": "simplyblock-operator",
       "version": "26.4.0-beta4",
-      "keywords": [
-        "simplyblock",
-        "storage",
-        "nvme",
-        "nvme-tcp",
-        "nvme-rdma",
-        "software-defined storage",
-        "openshift",
-        "hyper-converged",
-        "disaggregated"
-      ],
-      "description": "The Simplyblock Operator helps with installation, operation, and management",
       "channel": "alpha"
     },
     {
       "package": "simplyblock-operator",
       "name": "simplyblock-operator",
       "version": "26.4.0-beta5",
-      "keywords": [
-        "simplyblock",
-        "storage",
-        "nvme",
-        "nvme-tcp",
-        "nvme-rdma",
-        "software-defined storage",
-        "openshift",
-        "hyper-converged",
-        "disaggregated"
-      ],
-      "description": "The Simplyblock Operator helps with installation, operation, and management",
       "channel": "alpha"
     },
     {
       "package": "simplyblock-operator",
       "name": "simplyblock-operator",
       "version": "26.4.0-beta6",
-      "keywords": [
-        "simplyblock",
-        "storage",
-        "nvme",
-        "nvme-tcp",
-        "nvme-rdma",
-        "software-defined storage",
-        "openshift",
-        "hyper-converged",
-        "disaggregated"
-      ],
-      "description": "The Simplyblock Operator helps with installation, operation, and management",
       "channel": "alpha"
     },
     {
       "package": "simplyblock-operator",
       "name": "simplyblock-operator",
       "version": "26.4.0-beta6.1",
-      "keywords": [
-        "simplyblock",
-        "storage",
-        "nvme",
-        "nvme-tcp",
-        "nvme-rdma",
-        "software-defined storage",
-        "openshift",
-        "hyper-converged",
-        "disaggregated"
-      ],
-      "description": "The Simplyblock Operator helps with installation, operation, and management",
       "channel": "alpha"
     },
     {
       "package": "simplyblock-operator",
       "name": "simplyblock-operator",
       "version": "26.4.0-beta6.2",
+      "channel": "alpha"
+    },
+    {
+      "package": "simplyblock-operator",
+      "name": "simplyblock-operator",
+      "version": "26.4.0-beta7",
       "keywords": [
         "simplyblock",
         "storage",
@@ -19959,7 +19752,7 @@
     {
       "package": "tawon-operator",
       "name": "tawon-operator",
-      "version": "3.2.0-rc1",
+      "version": "3.1.2-rc1",
       "keywords": [
         "monitoring",
         "networking",
@@ -19967,64 +19760,48 @@
         "ebpf"
       ],
       "description": "Tawon is a cloud-native observability fabric for deeply instrumenting microservice-based applications.",
+      "channel": "candidate-v3.1"
+    },
+    {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
+      "version": "3.2.0-rc1",
       "channel": "candidate-v3"
     },
     {
       "package": "tawon-operator",
       "name": "tawon-operator",
       "version": "3.2.0-rc3",
-      "keywords": [
-        "monitoring",
-        "networking",
-        "metrics",
-        "ebpf"
-      ],
-      "description": "Tawon is a cloud-native observability fabric for deeply instrumenting microservice-based applications.",
       "channel": "candidate-v3"
     },
     {
       "package": "tawon-operator",
       "name": "tawon-operator",
       "version": "3.2.0-rc5",
-      "keywords": [
-        "monitoring",
-        "networking",
-        "metrics",
-        "ebpf"
-      ],
-      "description": "Tawon is a cloud-native observability fabric for deeply instrumenting microservice-based applications.",
       "channel": "candidate-v3"
     },
     {
       "package": "tawon-operator",
       "name": "tawon-operator",
       "version": "3.2.0-rc6",
-      "keywords": [
-        "monitoring",
-        "networking",
-        "metrics",
-        "ebpf"
-      ],
-      "description": "Tawon is a cloud-native observability fabric for deeply instrumenting microservice-based applications.",
       "channel": "candidate-v3"
     },
     {
       "package": "tawon-operator",
       "name": "tawon-operator",
       "version": "3.2.0-rc7",
-      "keywords": [
-        "monitoring",
-        "networking",
-        "metrics",
-        "ebpf"
-      ],
-      "description": "Tawon is a cloud-native observability fabric for deeply instrumenting microservice-based applications.",
       "channel": "candidate-v3"
     },
     {
       "package": "tawon-operator",
       "name": "tawon-operator",
       "version": "3.2.0-rc8",
+      "channel": "candidate-v3"
+    },
+    {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
+      "version": "3.2.0-rc9",
       "keywords": [
         "monitoring",
         "networking",
@@ -20788,22 +20565,22 @@
     {
       "package": "uma-admin-operator",
       "name": "uma-admin-operator",
-      "version": "2026.11.0-15",
-      "keywords": [
-        "uma-admin-operator"
-      ],
-      "description": "The DX Operational Observability Universal Monitoring Agent Admin For Multi-tenancy installs the UMA Admin deployment on a cluster. This deployment is required for the Cluster Administrator to view the DX APM cluster performance metrics. This UMA Admin capability provides the Cluster Administrator with complete cluster monitoring visibility. Installing the UMA Admin deployment requires admin privileges and the Application Administrator install the UMA Team capability.",
-      "channel": "beta"
-    },
-    {
-      "package": "uma-admin-operator",
-      "name": "uma-admin-operator",
       "version": "2026.11.3-25",
       "keywords": [
         "uma-admin-operator"
       ],
       "description": "The DX Operational Observability Universal Monitoring Agent Admin For Multi-tenancy installs the UMA Admin deployment on a cluster. This deployment is required for the Cluster Administrator to view the DX APM cluster performance metrics. This UMA Admin capability provides the Cluster Administrator with complete cluster monitoring visibility. Installing the UMA Admin deployment requires admin privileges and the Application Administrator install the UMA Team capability.",
       "channel": "2026.11"
+    },
+    {
+      "package": "uma-admin-operator",
+      "name": "uma-admin-operator",
+      "version": "2026.12.0-7",
+      "keywords": [
+        "uma-admin-operator"
+      ],
+      "description": "The DX Operational Observability Universal Monitoring Agent Admin For Multi-tenancy installs the UMA Admin deployment on a cluster. This deployment is required for the Cluster Administrator to view the DX APM cluster performance metrics. This UMA Admin capability provides the Cluster Administrator with complete cluster monitoring visibility. Installing the UMA Admin deployment requires admin privileges and the Application Administrator install the UMA Team capability.",
+      "channel": "beta"
     },
     {
       "package": "uma-admin-operator",
@@ -20888,22 +20665,22 @@
     {
       "package": "uma-operator",
       "name": "uma-operator",
-      "version": "2026.11.0-15",
-      "keywords": [
-        "uma-operator"
-      ],
-      "description": "The Universal Monitoring Agent for Openshift (UMA for Openshift) acts as single deployment that automatically discovers and monitors cloud and container infrastructures and containerized application processes.",
-      "channel": "beta"
-    },
-    {
-      "package": "uma-operator",
-      "name": "uma-operator",
       "version": "2026.11.3-25",
       "keywords": [
         "uma-operator"
       ],
       "description": "The Universal Monitoring Agent for Openshift (UMA for Openshift) acts as single deployment that automatically discovers and monitors cloud and container infrastructures and containerized application processes.",
       "channel": "2026.11"
+    },
+    {
+      "package": "uma-operator",
+      "name": "uma-operator",
+      "version": "2026.12.0-7",
+      "keywords": [
+        "uma-operator"
+      ],
+      "description": "The Universal Monitoring Agent for Openshift (UMA for Openshift) acts as single deployment that automatically discovers and monitors cloud and container infrastructures and containerized application processes.",
+      "channel": "beta"
     },
     {
       "package": "uma-operator",
@@ -20988,22 +20765,22 @@
     {
       "package": "uma-team-operator",
       "name": "uma-team-operator",
-      "version": "2026.11.0-15",
-      "keywords": [
-        "uma-team-operator"
-      ],
-      "description": "DX Operational Observability Universal Monitoring Agent Team For Multi-tenancy acts as single deployment that automatically discovers and monitors cloud and container infrastructures and containerized application processes given namespaces.",
-      "channel": "beta"
-    },
-    {
-      "package": "uma-team-operator",
-      "name": "uma-team-operator",
       "version": "2026.11.3-25",
       "keywords": [
         "uma-team-operator"
       ],
       "description": "DX Operational Observability Universal Monitoring Agent Team For Multi-tenancy acts as single deployment that automatically discovers and monitors cloud and container infrastructures and containerized application processes given namespaces.",
       "channel": "2026.11"
+    },
+    {
+      "package": "uma-team-operator",
+      "name": "uma-team-operator",
+      "version": "2026.12.0-7",
+      "keywords": [
+        "uma-team-operator"
+      ],
+      "description": "DX Operational Observability Universal Monitoring Agent Team For Multi-tenancy acts as single deployment that automatically discovers and monitors cloud and container infrastructures and containerized application processes given namespaces.",
+      "channel": "beta"
     },
     {
       "package": "uma-team-operator",
@@ -21079,7 +20856,7 @@
     {
       "package": "vast-csi-operator",
       "name": "vast-csi-operator",
-      "version": "2.7.4",
+      "version": "2.7.5",
       "keywords": [
         "VAST",
         "VASTData",
@@ -21227,12 +21004,6 @@
       "package": "vault-secrets-operator",
       "name": "vault-secrets-operator",
       "version": "1.6.2",
-      "keywords": [
-        "vault",
-        "security",
-        "secrets"
-      ],
-      "description": "The Vault Secrets Operator (VSO) allows Pods to consume Vault secrets natively from Kubernetes Secrets.",
       "channel": "stable"
     },
     {
@@ -21365,36 +21136,18 @@
       "package": "vfunction-server-operator",
       "name": "vfunction-server-operator",
       "version": "5.0.2198",
-      "keywords": [
-        "vfunction",
-        "analyzing",
-        "services"
-      ],
-      "description": "vFunction is a cutting-edge code analysis, machine learning, and automation to boost your Java modernization projects.",
       "channel": "stable"
     },
     {
       "package": "vfunction-server-operator",
       "name": "vfunction-server-operator",
       "version": "5.1.2223",
-      "keywords": [
-        "vfunction",
-        "analyzing",
-        "services"
-      ],
-      "description": "vFunction is a cutting-edge code analysis, machine learning, and automation to boost your Java modernization projects.",
       "channel": "stable"
     },
     {
       "package": "vfunction-server-operator",
       "name": "vfunction-server-operator",
       "version": "5.1.2236",
-      "keywords": [
-        "vfunction",
-        "analyzing",
-        "services"
-      ],
-      "description": "vFunction is a cutting-edge code analysis, machine learning, and automation to boost your Java modernization projects.",
       "channel": "stable"
     },
     {
@@ -22104,32 +21857,12 @@
       "package": "ztouch-os-operator",
       "name": "ztouch-os-operator",
       "version": "1.0.1",
-      "keywords": [
-        "ztouch",
-        "gpu",
-        "ran",
-        "o-ran",
-        "cbrs",
-        "orchestration",
-        "ansible"
-      ],
-      "description": "Deploys and manages zTouch.OS, a GPU and RAN workload orchestration platform for OpenShift.",
       "channel": "stable"
     },
     {
       "package": "ztouch-os-operator",
       "name": "ztouch-os-operator",
       "version": "1.0.2",
-      "keywords": [
-        "ztouch",
-        "gpu",
-        "ran",
-        "o-ran",
-        "cbrs",
-        "orchestration",
-        "ansible"
-      ],
-      "description": "Deploys and manages zTouch.OS, a GPU and RAN workload orchestration platform for OpenShift.",
       "channel": "stable"
     },
     {
@@ -22149,7 +21882,7 @@
       "channel": "stable"
     }
   ],
-  "count": 1881,
+  "count": 1899,
   "source": "opm",
-  "timestamp": "2026-12-04T08:17:55.042129"
+  "timestamp": "2026-12-10T08:22:23.771094"
 }

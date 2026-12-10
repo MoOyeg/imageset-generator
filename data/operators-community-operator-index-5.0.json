@@ -5044,6 +5044,12 @@
       "package": "ack-ec2-controller",
       "name": "ack-ec2-controller",
       "version": "1.25.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ec2-controller",
+      "name": "ack-ec2-controller",
+      "version": "1.26.0",
       "keywords": [
         "ec2",
         "aws",
@@ -6669,6 +6675,12 @@
       "package": "ack-eks-controller",
       "name": "ack-eks-controller",
       "version": "1.28.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-eks-controller",
+      "name": "ack-eks-controller",
+      "version": "1.28.1",
       "keywords": [
         "eks",
         "aws",
@@ -8791,6 +8803,12 @@
       "package": "ack-iam-controller",
       "name": "ack-iam-controller",
       "version": "1.13.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-iam-controller",
+      "name": "ack-iam-controller",
+      "version": "1.13.1",
       "keywords": [
         "iam",
         "aws",
@@ -17165,6 +17183,19 @@
     {
       "package": "ack-wafv2-controller",
       "name": "ack-wafv2-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "wafv2",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS WAFV2 controller is a service controller for managing WAFV2 resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-wafv2-controller",
+      "name": "ack-wafv2-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -17274,13 +17305,6 @@
       "package": "ack-wafv2-controller",
       "name": "ack-wafv2-controller",
       "version": "1.9.0",
-      "keywords": [
-        "wafv2",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS WAFV2 controller is a service controller for managing WAFV2 resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -17472,6 +17496,66 @@
         "vm-migration"
       ],
       "description": "Migrate VMs from Nutanix AHV (Prism Central) to OpenShift Virtualization",
+      "channel": "alpha"
+    },
+    {
+      "package": "aibom-operator",
+      "name": "aibom-operator",
+      "version": "1.2.2",
+      "keywords": [
+        "aibom",
+        "sbom",
+        "ai",
+        "ml",
+        "provenance",
+        "supply chain"
+      ],
+      "description": "A signed bill of materials for every AI workload run.",
+      "channel": "alpha"
+    },
+    {
+      "package": "aibom-operator",
+      "name": "aibom-operator",
+      "version": "1.2.3",
+      "keywords": [
+        "aibom",
+        "sbom",
+        "ai",
+        "ml",
+        "provenance",
+        "supply chain"
+      ],
+      "description": "A signed bill of materials for every AI workload run.",
+      "channel": "alpha"
+    },
+    {
+      "package": "aibom-operator",
+      "name": "aibom-operator",
+      "version": "1.2.4",
+      "keywords": [
+        "aibom",
+        "sbom",
+        "ai",
+        "ml",
+        "provenance",
+        "supply chain"
+      ],
+      "description": "A signed bill of materials for every AI workload run.",
+      "channel": "alpha"
+    },
+    {
+      "package": "aibom-operator",
+      "name": "aibom-operator",
+      "version": "1.4.1",
+      "keywords": [
+        "aibom",
+        "sbom",
+        "ai",
+        "ml",
+        "provenance",
+        "supply chain"
+      ],
+      "description": "A signed bill of materials for every AI workload run.",
       "channel": "alpha"
     },
     {
@@ -19043,6 +19127,146 @@
       "channel": "stable"
     },
     {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "0.0.1",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "",
+      "channel": "Fast"
+    },
+    {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "0.0.2",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "AWS Neuron operator is resposible for deploying AWS Neuron kernel drivers, device plugin and customed scheduler",
+      "channel": "Fast"
+    },
+    {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "0.0.3",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "AWS Neuron operator is resposible for deploying AWS Neuron kernel drivers, device plugin and customed scheduler",
+      "channel": "Fast"
+    },
+    {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "0.0.5",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "",
+      "channel": "Fast"
+    },
+    {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "0.1.2",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "",
+      "channel": "Fast"
+    },
+    {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "1.0.0",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "",
+      "channel": "Fast"
+    },
+    {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "1.1.1",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "",
+      "channel": "Fast"
+    },
+    {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "1.1.2",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "",
+      "channel": "Fast"
+    },
+    {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "1.1.3",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "",
+      "channel": "Fast"
+    },
+    {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "1.1.4",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "",
+      "channel": "Fast"
+    },
+    {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "1.1.5",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "",
+      "channel": "Fast"
+    },
+    {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "1.2.0",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "",
+      "channel": "Fast"
+    },
+    {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "1.3.0",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "",
+      "channel": "Fast"
+    },
+    {
+      "package": "aws-neuron-operator",
+      "name": "aws-neuron-operator",
+      "version": "1.3.1",
+      "keywords": [
+        "aws-neuron-operator"
+      ],
+      "description": "",
+      "channel": "Fast"
+    },
+    {
       "package": "awss3-operator-registry",
       "name": "awss3-operator-registry",
       "version": "1.0.1",
@@ -20159,6 +20383,12 @@
       "package": "clickhouse",
       "name": "clickhouse",
       "version": "0.27.4",
+      "channel": "latest"
+    },
+    {
+      "package": "clickhouse",
+      "name": "clickhouse",
+      "version": "0.28.0",
       "keywords": [
         "clickhouse",
         "database",
@@ -21887,6 +22117,66 @@
       "package": "ea-hub",
       "name": "ea-hub",
       "version": "1.6.12",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.14",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.15",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.16",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.17",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.18",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.20",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.21",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.22",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.23",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.24",
       "keywords": [
         "ea-hub",
         "enterprise architecture",
@@ -23227,6 +23517,12 @@
       "package": "fence-agents-remediation",
       "name": "fence-agents-remediation",
       "version": "0.8.0",
+      "channel": "stable"
+    },
+    {
+      "package": "fence-agents-remediation",
+      "name": "fence-agents-remediation",
+      "version": "0.8.1",
       "keywords": [
         "medik8s",
         "fencing",
@@ -24003,6 +24299,12 @@
     {
       "package": "grafana-operator",
       "name": "grafana-operator",
+      "version": "5.25.1",
+      "channel": "v5"
+    },
+    {
+      "package": "grafana-operator",
+      "name": "grafana-operator",
       "version": "5.26.0",
       "keywords": [
         "Grafana",
@@ -24355,6 +24657,12 @@
       "package": "hostzero-keycloak-operator",
       "name": "hostzero-keycloak-operator",
       "version": "0.14.0",
+      "channel": "stable"
+    },
+    {
+      "package": "hostzero-keycloak-operator",
+      "name": "hostzero-keycloak-operator",
+      "version": "0.15.0",
       "keywords": [
         "keycloak",
         "identity",
@@ -24482,6 +24790,762 @@
         "Cloud"
       ],
       "description": "The IBM Cloud Operator provides a Kubernetes CRD-Based API to manage the lifecycle of IBM public cloud services.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.2.0",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.2.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.2.1",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.2.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.2.2",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.2.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.2.3",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.2.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.2.4",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.2.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.2.5",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.2.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.3.0",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.3.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.3.1",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.3.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.3.2",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.3.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.3.3",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.3.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.3.4",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.3.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.3.5",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.3.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.3.6",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.3.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.3.7",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.3.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.3.8",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.3.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.0",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.1",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.10",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.11",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.12",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.13",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.14",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.15",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.16",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.17",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.18",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.2",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.3",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.4",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.5",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.6",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.7",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.8",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.4.9",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "2.4.x"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.0",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.1",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.10",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.11",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.12",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.13",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.14",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.15",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.16",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.17",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.18",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.19",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.2",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.3",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.4",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.5",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.6",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.7",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.8",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.9",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
       "channel": "stable"
     },
     {
@@ -26686,6 +27750,921 @@
       "channel": "stable"
     },
     {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.0.11",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "stable-v0.0"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.0.12",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "stable-v0.0"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.0.13",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "stable-v0.0"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.0.14",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "stable-v0.0"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.0.15-rc.1",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.0"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.0.15-rc.3",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.0"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.0.15-rc.7",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.0"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.0.4",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Konflux is a Cloud native software factory focused on software supply chain security.",
+      "channel": "stable-v0.0"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.0.5",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "## Welcome to Konflux\\n\\nKonflux is a **cloud-native software factory** focused on software supply chain security. It provides an enterprise-grade platform for building, testing, and releasing software with built-in security and compliance features.\\n\\n## Key Features\\n\\n- **Automated Container Builds**: Build container images from source code using Tekton pipelines with minimal configuration\\n- **Integration Testing**: Run comprehensive tests and validations before releasing your software\\n- **Managed Releases**: Streamlined release workflows with approval gates and automated promotions\\n- **Supply Chain Security**: Built-in SLSA compliance, artifact signing, and attestation generation\\n- **Policy Enforcement**: Conforma policies ensure your software meets security and compliance requirements\\n- **Web UI**: Intuitive interface for managing applications, viewing pipelines, and monitoring builds\\n\\n## Installation\\n\\nAfter installing the Konflux Operator, create a `Konflux` custom resource to deploy the platform.\\n\\n### Example: Minimal Konflux CR\\n\\n```yaml\\napiVersion: konflux.konflux-ci.dev/v1alpha1\\nkind: Konflux\\nmetadata:\\n  name: konflux\\n  namespace: konflux\\nspec: {}\\n```\\n\\n## Default Configuration\\n\\nWhen deployed with an empty spec:\\n\\n- **Ingress**: Automatically configured using the cluster's default ingress domain\\n- **Authentication**: OpenShift OAuth login is enabled by default on OpenShift clusters\\n\\nFor detailed configuration options, refer to the [documentation](https://konflux-ci.dev/konflux-ci).\\n",
+      "channel": "stable-v0.0"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.0.6",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "stable-v0.0"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.0.8",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "stable-v0.0"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.0.9",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "stable-v0.0"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.0-rc.5",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.1-rc.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.10",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "stable-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.11",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "stable-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.12",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "stable-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.13",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.13-rc.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.2",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.2-rc.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.3",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.3-rc.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.4",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.4-rc.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.5",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.5-rc.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.6-rc.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.7",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "stable-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.8",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.8-rc.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.9",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.1.9-rc.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.1"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.0-rc.1",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.0-rc.2",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.0-rc.3",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.1",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.1-rc.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.2",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.2-rc.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.2-rc.1",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.2-rc.10",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.2-rc.16",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.2-rc.2",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.2-rc.4",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.2-rc.5",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.2-rc.6",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.2-rc.7",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.2-rc.9",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.3-rc.0",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.3-rc.10",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.3-rc.11",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.3-rc.2",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.3-rc.3",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.3-rc.4",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.3-rc.5",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.3-rc.6",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.3-rc.7",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
+      "version": "0.2.3-rc.8",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
       "package": "konveyor-operator",
       "name": "konveyor-operator",
       "version": "0.1.0",
@@ -27331,6 +29310,44 @@
       "channel": "stable"
     },
     {
+      "package": "kubebrowser",
+      "name": "kubebrowser",
+      "version": "0.0.1",
+      "keywords": [
+        "operator"
+      ],
+      "description": "Provides integrated web browsing functionality",
+      "channel": "alpha"
+    },
+    {
+      "package": "kubebrowser",
+      "name": "kubebrowser",
+      "version": "0.0.2",
+      "keywords": [
+        "browser",
+        "web browser",
+        "kubebrowser",
+        "chromium",
+        "testing"
+      ],
+      "description": "Provides integrated web browsing functionality",
+      "channel": "alpha"
+    },
+    {
+      "package": "kubebrowser",
+      "name": "kubebrowser",
+      "version": "0.1.1",
+      "keywords": [
+        "browser",
+        "web browser",
+        "kubebrowser",
+        "chromium",
+        "testing"
+      ],
+      "description": "Provides integrated web browsing functionality",
+      "channel": "alpha"
+    },
+    {
       "package": "kubernetes-imagepuller-operator",
       "name": "kubernetes-imagepuller-operator",
       "version": "1.0.0",
@@ -27412,6 +29429,46 @@
       "channel": "alpha"
     },
     {
+      "package": "layer7-operator",
+      "name": "layer7-operator",
+      "version": "1.2.0",
+      "keywords": [
+        "layer7-operator"
+      ],
+      "description": "The Layer7 Operator covers all aspects of deploying, maintaining and upgrading Layer7 API Gateways in Kubernetes.",
+      "channel": "preview"
+    },
+    {
+      "package": "layer7-operator",
+      "name": "layer7-operator",
+      "version": "1.2.1",
+      "keywords": [
+        "layer7-operator"
+      ],
+      "description": "The Layer7 Operator covers all aspects of deploying, maintaining and upgrading Layer7 API Gateways in Kubernetes.",
+      "channel": "preview"
+    },
+    {
+      "package": "layer7-operator",
+      "name": "layer7-operator",
+      "version": "1.2.2",
+      "keywords": [
+        "layer7-operator"
+      ],
+      "description": "The Layer7 Operator covers all aspects of deploying, maintaining and upgrading Layer7 API Gateways in Kubernetes.",
+      "channel": "preview"
+    },
+    {
+      "package": "layer7-operator",
+      "name": "layer7-operator",
+      "version": "1.3.0",
+      "keywords": [
+        "layer7-operator"
+      ],
+      "description": "The Layer7 Operator covers all aspects of deploying, maintaining and upgrading Layer7 API Gateways in Kubernetes.",
+      "channel": "preview"
+    },
+    {
       "package": "lbconfig-operator",
       "name": "lbconfig-operator",
       "version": "0.2.0",
@@ -27475,6 +29532,446 @@
         "s3"
       ],
       "description": "Library for the dynamic provisioning of object store buckets to be used by object store providers.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "0.14.1",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb"
+      ],
+      "description": "Open-source web-based SQL IDE for sixteen engines - PostgreSQL, MySQL, Oracle, SQL Server, SQLite, DuckDB, MongoDB, Redis, Couchbase, ClickHouse, Apache Druid, Elasticsearch, OpenSearch, Apache Trino, Apache Cassandra and libSQL - with AI-powered query assistance.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "0.15.0",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb"
+      ],
+      "description": "Open-source web-based SQL IDE for sixteen engines - PostgreSQL, MySQL, Oracle, SQL Server, SQLite, DuckDB, MongoDB, Redis, Couchbase, ClickHouse, Apache Druid, Elasticsearch, OpenSearch, Apache Trino, Apache Cassandra and libSQL - with AI-powered query assistance.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "0.16.0",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb"
+      ],
+      "description": "Open-source web-based SQL IDE for sixteen engines - PostgreSQL, MySQL, Oracle, SQL Server, SQLite, DuckDB, MongoDB, Redis, Couchbase, ClickHouse, Apache Druid, Elasticsearch, OpenSearch, Apache Trino, Apache Cassandra and libSQL - with AI-powered query assistance.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "0.16.1",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb"
+      ],
+      "description": "Open-source web-based SQL IDE for sixteen engines - PostgreSQL, MySQL, Oracle, SQL Server, SQLite, DuckDB, MongoDB, Redis, Couchbase, ClickHouse, Apache Druid, Elasticsearch, OpenSearch, Apache Trino, Apache Cassandra and libSQL - with AI-powered query assistance.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "0.17.0",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb",
+        "prometheus",
+        "promql",
+        "kafka"
+      ],
+      "description": "Open-source web-based SQL IDE for eighteen engines - PostgreSQL, MySQL, Oracle, SQL Server, SQLite, DuckDB, MongoDB, Redis, Couchbase, ClickHouse, Apache Druid, Elasticsearch, OpenSearch, Apache Trino, Apache Cassandra, libSQL, Prometheus and Apache Kafka - with AI-powered query assistance.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "0.18.0",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "db2",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb",
+        "prometheus",
+        "promql",
+        "kafka",
+        "etcd",
+        "neo4j",
+        "cypher",
+        "milvus",
+        "qdrant",
+        "influxdb",
+        "influxql",
+        "influxdb3",
+        "oxia"
+      ],
+      "description": "Open-source web-based SQL IDE for twenty-six engines - PostgreSQL, MySQL, Oracle, Db2 LUW, SQL Server, SQLite, DuckDB, MongoDB, Redis, Couchbase, ClickHouse, Apache Druid, Elasticsearch, OpenSearch, Trino, Apache Cassandra, libSQL, Prometheus, Apache Kafka, etcd, Neo4j, Milvus, Qdrant, InfluxDB, InfluxDB 3 and Oxia - with AI-powered query assistance.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "0.18.1",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "db2",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb",
+        "prometheus",
+        "promql",
+        "kafka",
+        "etcd",
+        "neo4j",
+        "cypher",
+        "milvus",
+        "qdrant",
+        "influxdb",
+        "influxql",
+        "influxdb3",
+        "oxia",
+        "databend"
+      ],
+      "description": "Open-source web-based SQL IDE for twenty-seven engines - PostgreSQL, MySQL, Oracle, Db2 LUW, SQL Server, SQLite, DuckDB, MongoDB, Redis, Couchbase, ClickHouse, Apache Druid, Elasticsearch, OpenSearch, Trino, Apache Cassandra, libSQL, Prometheus, Apache Kafka, etcd, Neo4j, Milvus, Qdrant, InfluxDB, InfluxDB 3, Oxia and Databend - with AI-powered query assistance.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "0.9.59",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "sql-server",
+        "sqlite"
+      ],
+      "description": "Open-source web-based SQL IDE for PostgreSQL, MySQL, Oracle, SQL Server, SQLite, MongoDB and Redis, with AI-powered query assistance.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "1.0.0",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "db2",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb",
+        "prometheus",
+        "promql",
+        "kafka",
+        "etcd",
+        "neo4j",
+        "cypher",
+        "milvus",
+        "qdrant",
+        "influxdb",
+        "influxql",
+        "influxdb3",
+        "oxia",
+        "databend",
+        "kubernetes"
+      ],
+      "description": "Open-source web-based SQL IDE for forty-one engines - PostgreSQL, MySQL, Oracle, Db2 LUW, SQL Server, SQLite, DuckDB, MongoDB, Redis, Couchbase, Firestore, ClickHouse, Apache Druid, Elasticsearch, OpenSearch, Trino, BigQuery, Snowflake, Apache Spark, Apache Cassandra, libSQL, Prometheus, Apache Kafka, MQTT, RabbitMQ, etcd, Neo4j, Milvus, Qdrant, InfluxDB, InfluxDB 3, Oxia, Databend, S3-compatible object storage, Kubernetes, OPC UA, MTConnect, Modbus, NETCONF, SNMP and Sparkplug B - with AI-powered query assistance.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "1.1.0",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "db2",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb",
+        "prometheus",
+        "promql",
+        "kafka",
+        "etcd",
+        "neo4j",
+        "cypher",
+        "milvus",
+        "qdrant",
+        "influxdb",
+        "influxql",
+        "influxdb3",
+        "oxia",
+        "databend",
+        "kubernetes"
+      ],
+      "description": "Open-source web-based SQL IDE for forty-one engines - PostgreSQL, MySQL, Oracle, Db2 LUW, SQL Server, SQLite, DuckDB, MongoDB, Redis, Couchbase, Firestore, ClickHouse, Apache Druid, Elasticsearch, OpenSearch, Trino, BigQuery, Snowflake, Apache Spark, Apache Cassandra, libSQL, Prometheus, Apache Kafka, MQTT, RabbitMQ, etcd, Neo4j, Milvus, Qdrant, InfluxDB, InfluxDB 3, Oxia, Databend, S3-compatible object storage, Kubernetes, OPC UA, MTConnect, Modbus, NETCONF, SNMP and Sparkplug B - with AI-powered query assistance.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "1.2.0",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "db2",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb",
+        "prometheus",
+        "promql",
+        "kafka",
+        "etcd",
+        "neo4j",
+        "cypher",
+        "milvus",
+        "qdrant",
+        "influxdb",
+        "influxql",
+        "influxdb3",
+        "oxia",
+        "databend",
+        "kubernetes"
+      ],
+      "description": "Open-source web-based SQL IDE for forty-two engines - PostgreSQL, MySQL, Oracle, Db2 LUW, SQL Server, SQLite, DuckDB, MongoDB, Redis, Couchbase, Firestore, ClickHouse, Apache Druid, Elasticsearch, OpenSearch, Trino, BigQuery, Snowflake, Apache Spark, Apache Cassandra, libSQL, Prometheus, Apache Kafka, MQTT, RabbitMQ, etcd, Neo4j, Milvus, Qdrant, Weaviate, InfluxDB, InfluxDB 3, Oxia, Databend, S3-compatible object storage, Kubernetes, OPC UA, MTConnect, Modbus, NETCONF, SNMP and Sparkplug B - with AI-powered query assistance.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "1.3.0",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "db2",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb",
+        "prometheus",
+        "promql",
+        "kafka",
+        "etcd",
+        "neo4j",
+        "cypher",
+        "milvus",
+        "qdrant",
+        "influxdb",
+        "influxql",
+        "influxdb3",
+        "oxia",
+        "databend",
+        "kubernetes"
+      ],
+      "description": "Open-source web-based SQL IDE for forty-two engines - PostgreSQL, MySQL, Oracle, Db2 LUW, SQL Server, SQLite, DuckDB, MongoDB, Redis, Couchbase, Firestore, ClickHouse, Apache Druid, Elasticsearch, OpenSearch, Trino, BigQuery, Snowflake, Apache Spark, Apache Cassandra, libSQL, Prometheus, Apache Kafka, MQTT, RabbitMQ, etcd, Neo4j, Milvus, Qdrant, Weaviate, InfluxDB, InfluxDB 3, Oxia, Databend, S3-compatible object storage, Kubernetes, OPC UA, MTConnect, Modbus, NETCONF, SNMP and Sparkplug B - with AI-powered query assistance.",
       "channel": "alpha"
     },
     {
@@ -27756,6 +30253,12 @@
       "package": "machine-deletion-remediation",
       "name": "machine-deletion-remediation",
       "version": "0.7.0",
+      "channel": "stable"
+    },
+    {
+      "package": "machine-deletion-remediation",
+      "name": "machine-deletion-remediation",
+      "version": "0.7.1",
       "keywords": [
         "medik8s",
         "machine",
@@ -29361,6 +31864,17 @@
     {
       "package": "nfs-provisioner-operator",
       "name": "nfs-provisioner-operator",
+      "version": "0.0.10",
+      "keywords": [
+        "nfs",
+        "storage"
+      ],
+      "description": "Create and manage NFS Server and Provisioner",
+      "channel": "alpha"
+    },
+    {
+      "package": "nfs-provisioner-operator",
+      "name": "nfs-provisioner-operator",
       "version": "0.0.8",
       "keywords": [
         "nfs",
@@ -29433,6 +31947,12 @@
       "package": "node-healthcheck-operator",
       "name": "node-healthcheck-operator",
       "version": "0.12.0",
+      "channel": "stable"
+    },
+    {
+      "package": "node-healthcheck-operator",
+      "name": "node-healthcheck-operator",
+      "version": "0.12.1",
       "keywords": [
         "NHC",
         "Self Node Remediation",
@@ -29561,6 +32081,12 @@
       "package": "node-maintenance-operator",
       "name": "node-maintenance-operator",
       "version": "0.21.0",
+      "channel": "stable"
+    },
+    {
+      "package": "node-maintenance-operator",
+      "name": "node-maintenance-operator",
+      "version": "0.21.1",
       "keywords": [
         "medik8s",
         "Node-maintenance",
@@ -30016,6 +32542,48 @@
       ],
       "description": "Creates and maintains OpenEBS Control Plane deployments",
       "channel": "alpha"
+    },
+    {
+      "package": "openshift-integration-operator",
+      "name": "openshift-integration-operator",
+      "version": "0.7.0",
+      "keywords": [
+        "integration",
+        "camel",
+        "apache-camel",
+        "sonataflow",
+        "kaoto",
+        "workflow",
+        "gitops",
+        "openshift",
+        "tekton",
+        "argocd",
+        "mcp",
+        "opentelemetry"
+      ],
+      "description": "The missing lifecycle layer for Apache Camel on OpenShift \u2014 design visually with Kaoto, deploy with GitOps (Tekton + ArgoCD), observe in real time with OpenTelemetry. Open-source Kubernetes-native alternative to n8n for integration workflows.",
+      "channel": "candidate-v0"
+    },
+    {
+      "package": "openshift-integration-operator",
+      "name": "openshift-integration-operator",
+      "version": "0.8.2",
+      "keywords": [
+        "integration",
+        "camel",
+        "apache-camel",
+        "sonataflow",
+        "kaoto",
+        "workflow",
+        "gitops",
+        "openshift",
+        "tekton",
+        "argocd",
+        "mcp",
+        "opentelemetry"
+      ],
+      "description": "The missing lifecycle layer for Apache Camel on OpenShift \u2014 design visually with Kaoto, deploy with GitOps (Tekton + ArgoCD), observe in real time with OpenTelemetry. Enterprise-grade, Kubernetes-native integration lifecycle for platform teams.",
+      "channel": "candidate-v0"
     },
     {
       "package": "openshift-node-upgrade-mutex-operator",
@@ -30594,19 +33162,6 @@
       "package": "patterns-operator",
       "name": "patterns-operator",
       "version": "0.0.83",
-      "keywords": [
-        "Validated",
-        "Pattern",
-        "Blueprint",
-        "Architecture"
-      ],
-      "description": "An operator to deploy and manage architecture patterns from https://validatedpatterns.io. \\nThis operator collects some Analytics like cluster version, cloud type, etc. To disable this\\nadd \"ANALYTICS: false\" to the environment variables in the subscription.",
-      "channel": "fast"
-    },
-    {
-      "package": "patterns-operator",
-      "name": "patterns-operator",
-      "version": "0.0.84",
       "keywords": [
         "Validated",
         "Pattern",
@@ -31342,6 +33897,48 @@
       "channel": "alpha"
     },
     {
+      "package": "rsct-operator",
+      "name": "rsct-operator",
+      "version": "0.0.1-alpha2",
+      "keywords": [
+        "rsct",
+        "powervs",
+        "ibm",
+        "rmc",
+        "power"
+      ],
+      "description": "Deploys the RSCT DaemonSet on all ppc64le architecture nodes of Kubernetes and OpenShift clusters.",
+      "channel": "alpha"
+    },
+    {
+      "package": "rsct-operator",
+      "name": "rsct-operator",
+      "version": "0.0.1-alpha3",
+      "keywords": [
+        "rsct",
+        "powervs",
+        "ibm",
+        "rmc",
+        "power"
+      ],
+      "description": "Deploys the RSCT DaemonSet on all ppc64le architecture nodes of Kubernetes and OpenShift clusters.",
+      "channel": "alpha"
+    },
+    {
+      "package": "rsct-operator",
+      "name": "rsct-operator",
+      "version": "0.0.1-alpha4",
+      "keywords": [
+        "rsct",
+        "powervs",
+        "ibm",
+        "rmc",
+        "power"
+      ],
+      "description": "Deploys the RSCT DaemonSet on all ppc64le architecture nodes of Kubernetes and OpenShift clusters.",
+      "channel": "alpha"
+    },
+    {
       "package": "ruptura-operator",
       "name": "ruptura-operator",
       "version": "1.2.2",
@@ -31397,6 +33994,438 @@
       "name": "ruptura-operator",
       "version": "1.4.8",
       "channel": "alpha"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "0.1.0",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "Experimental operator for installing Istio service mesh",
+      "channel": "candidates"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "0.1.0-rc.1",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "Experimental operator for installing Istio service mesh",
+      "channel": "candidates"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.0.0",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "Experimental operator for installing Istio service mesh",
+      "channel": "stable-1.0"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.25.0",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "Experimental operator for installing Istio service mesh",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.25.1",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "Experimental operator for installing Istio service mesh",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.25.2",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "Experimental operator for installing Istio service mesh",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.26.0",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.26.1",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.26.2",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.26.3",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.27.0",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.27.1",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.27.2",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.27.3",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.28.0",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.28.1",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.28.2",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.28.3",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.29.0",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.29.1",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.29.2",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.30.0",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.30.3",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.30.4",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.31.0",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "1.31-nightly"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.31.0-nightly-2026-09-17",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "1.31-nightly"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.31.0-nightly-2026-09-21",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "1.31-nightly"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.31.0-nightly-2026-09-23",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "1.31-nightly"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.31.0-nightly-2026-09-24",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "1.31-nightly"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.31.0-nightly-2026-09-27",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "1.31-nightly"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.31.0-nightly-2026-09-28",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "1.31-nightly"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.31.0-nightly-2026-09-30",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "1.31-nightly"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.31.1",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.31.2",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.31.3",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.31.4",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
     },
     {
       "package": "sap-commerce-operator",
@@ -31566,6 +34595,12 @@
       "package": "self-node-remediation",
       "name": "self-node-remediation",
       "version": "0.13.0",
+      "channel": "stable"
+    },
+    {
+      "package": "self-node-remediation",
+      "name": "self-node-remediation",
+      "version": "0.13.1",
       "keywords": [
         "fencing",
         "remediation",
@@ -32201,6 +35236,12 @@
       "package": "storage-based-remediation",
       "name": "storage-based-remediation",
       "version": "0.3.0",
+      "channel": "stable"
+    },
+    {
+      "package": "storage-based-remediation",
+      "name": "storage-based-remediation",
+      "version": "0.3.1",
       "keywords": [
         "sbr",
         "storage",
@@ -33221,6 +36262,48 @@
       "channel": "stable"
     },
     {
+      "package": "tls-compliance-operator",
+      "name": "tls-compliance-operator",
+      "version": "1.2.1",
+      "keywords": [
+        "TLS",
+        "security",
+        "compliance",
+        "certificates",
+        "post-quantum"
+      ],
+      "description": "Continuously discovers TLS endpoints and reports their protocol, certificate, and compliance status.",
+      "channel": "stable"
+    },
+    {
+      "package": "tls-compliance-operator",
+      "name": "tls-compliance-operator",
+      "version": "1.2.2",
+      "keywords": [
+        "TLS",
+        "security",
+        "compliance",
+        "certificates",
+        "post-quantum"
+      ],
+      "description": "Continuously discovers TLS endpoints and reports their protocol, certificate, and compliance status.",
+      "channel": "stable"
+    },
+    {
+      "package": "tls-compliance-operator",
+      "name": "tls-compliance-operator",
+      "version": "1.2.3",
+      "keywords": [
+        "TLS",
+        "security",
+        "compliance",
+        "certificates",
+        "post-quantum"
+      ],
+      "description": "Continuously discovers TLS endpoints and reports their protocol, certificate, and compliance status.",
+      "channel": "stable"
+    },
+    {
       "package": "trident-operator",
       "name": "trident-operator",
       "version": "26.2.0",
@@ -34015,6 +37098,462 @@
       "channel": "v2-stable"
     },
     {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.52.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilites for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.53.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilites for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.54.1",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilites for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.55.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.56.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.57.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.58.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.58.1",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.59.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.59.1",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.59.2",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.60.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.60.1",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.60.2",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.61.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.61.1",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.61.2",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.62.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.63.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.64.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.64.1",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.65.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.66.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.66.1",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.67.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.68.1",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.68.2",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.68.3",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.68.4",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.68.5",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "stable"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.70.1",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.73.1",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.74.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.74.1",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.75.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.75.1",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.75.2",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
+      "package": "victoriametrics-operator",
+      "name": "victoriametrics-operator",
+      "version": "0.76.0",
+      "keywords": [
+        "monitoring",
+        "prometheus",
+        "victoriametrics"
+      ],
+      "description": "Provides monitoring capabilities for kubernetes clusters and applications",
+      "channel": "beta"
+    },
+    {
       "package": "volume-expander-operator",
       "name": "volume-expander-operator",
       "version": "0.1.0",
@@ -34364,7 +37903,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 5135,
+  "count": 5392,
   "source": "opm",
-  "timestamp": "2026-12-04T08:22:53.830992"
+  "timestamp": "2026-12-10T08:27:11.274424"
 }

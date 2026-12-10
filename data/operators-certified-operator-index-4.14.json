@@ -943,6 +943,12 @@
       "channel": "alpha"
     },
     {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.3.0",
+      "channel": "alpha"
+    },
+    {
       "package": "bookkeeper-operator",
       "name": "bookkeeper-operator",
       "version": "0.17.10",
@@ -1865,6 +1871,12 @@
       "name": "clife",
       "version": "1.19.9-cee.1",
       "channel": "1.19"
+    },
+    {
+      "package": "clife",
+      "name": "clife",
+      "version": "1.20.5-cee.1",
+      "channel": "1.20"
     },
     {
       "package": "cloud-native-postgresql",
@@ -3519,14 +3531,14 @@
     {
       "package": "digitalai-release-operator",
       "name": "digitalai-release-operator",
-      "version": "26.3.1",
-      "channel": "beta"
+      "version": "26.3.1-1",
+      "channel": "stable-v26.3"
     },
     {
       "package": "digitalai-release-operator",
       "name": "digitalai-release-operator",
-      "version": "26.3.1-1",
-      "channel": "stable-v26.3"
+      "version": "26.3.3",
+      "channel": "beta"
     },
     {
       "package": "docling-operator",
@@ -3874,6 +3886,12 @@
       "package": "elasticsearch-eck-operator-certified",
       "name": "elasticsearch-eck-operator-certified",
       "version": "3.5.0",
+      "channel": "stable"
+    },
+    {
+      "package": "elasticsearch-eck-operator-certified",
+      "name": "elasticsearch-eck-operator-certified",
+      "version": "3.6.0",
       "channel": "stable"
     },
     {
@@ -4791,7 +4809,7 @@
     {
       "package": "ibm-data-reporter-operator",
       "name": "ibm-data-reporter-operator",
-      "version": "2.24.11",
+      "version": "2.25.0",
       "channel": "beta"
     },
     {
@@ -4827,7 +4845,7 @@
     {
       "package": "ibm-metrics-operator",
       "name": "ibm-metrics-operator",
-      "version": "2.24.11",
+      "version": "2.25.0",
       "channel": "beta"
     },
     {
@@ -6940,12 +6958,12 @@
       "package": "mediation-openstack-operator",
       "name": "mediation-openstack-operator",
       "version": "8.21.50",
-      "channel": "beta"
+      "channel": "stable"
     },
     {
       "package": "mediation-openstack-operator",
       "name": "mediation-openstack-operator",
-      "version": "8.21.50-beta.1",
+      "version": "8.22.0-beta.1",
       "channel": "beta"
     },
     {
@@ -7539,6 +7557,12 @@
     {
       "package": "mongodb-kubernetes",
       "name": "mongodb-kubernetes",
+      "version": "1.17.0",
+      "channel": "stable"
+    },
+    {
+      "package": "mongodb-kubernetes",
+      "name": "mongodb-kubernetes",
       "version": "1.2.0",
       "channel": "stable"
     },
@@ -8044,6 +8068,12 @@
       "package": "nginx-ingress-operator",
       "name": "nginx-ingress-operator",
       "version": "3.9.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "nginx-ingress-operator",
+      "name": "nginx-ingress-operator",
+      "version": "3.9.2",
       "channel": "alpha"
     },
     {
@@ -9955,6 +9985,18 @@
       "channel": "stable-v1"
     },
     {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
+      "version": "1.36.8",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
+      "version": "1.36.9",
+      "channel": "stable-v1"
+    },
+    {
       "package": "silicom-sts-operator",
       "name": "silicom-sts-operator",
       "version": "0.0.8",
@@ -10636,12 +10678,12 @@
       "package": "t8c-certified",
       "name": "t8c-certified",
       "version": "42.119.0",
-      "channel": "beta"
+      "channel": "stable"
     },
     {
       "package": "t8c-certified",
       "name": "t8c-certified",
-      "version": "42.119.0-beta.1",
+      "version": "42.120.0-beta.1",
       "channel": "beta"
     },
     {
@@ -10977,6 +11019,12 @@
     {
       "package": "tawon-operator",
       "name": "tawon-operator",
+      "version": "3.1.2-rc1",
+      "channel": "candidate-v3.1"
+    },
+    {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
       "version": "3.2.0-rc1",
       "channel": "candidate-v3"
     },
@@ -11008,6 +11056,12 @@
       "package": "tawon-operator",
       "name": "tawon-operator",
       "version": "3.2.0-rc8",
+      "channel": "candidate-v3"
+    },
+    {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
+      "version": "3.2.0-rc9",
       "channel": "candidate-v3"
     },
     {
@@ -11409,14 +11463,14 @@
     {
       "package": "uma-admin-operator",
       "name": "uma-admin-operator",
-      "version": "2026.11.0-15",
-      "channel": "beta"
+      "version": "2026.11.3-25",
+      "channel": "2026.11"
     },
     {
       "package": "uma-admin-operator",
       "name": "uma-admin-operator",
-      "version": "2026.11.3-25",
-      "channel": "2026.11"
+      "version": "2026.12.0-7",
+      "channel": "beta"
     },
     {
       "package": "uma-admin-operator",
@@ -11577,14 +11631,14 @@
     {
       "package": "uma-operator",
       "name": "uma-operator",
-      "version": "2026.11.0-15",
-      "channel": "beta"
+      "version": "2026.11.3-25",
+      "channel": "2026.11"
     },
     {
       "package": "uma-operator",
       "name": "uma-operator",
-      "version": "2026.11.3-25",
-      "channel": "2026.11"
+      "version": "2026.12.0-7",
+      "channel": "beta"
     },
     {
       "package": "uma-operator",
@@ -11745,14 +11799,14 @@
     {
       "package": "uma-team-operator",
       "name": "uma-team-operator",
-      "version": "2026.11.0-15",
-      "channel": "beta"
+      "version": "2026.11.3-25",
+      "channel": "2026.11"
     },
     {
       "package": "uma-team-operator",
       "name": "uma-team-operator",
-      "version": "2026.11.3-25",
-      "channel": "2026.11"
+      "version": "2026.12.0-7",
+      "channel": "beta"
     },
     {
       "package": "uma-team-operator",
@@ -12331,7 +12385,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 2055,
+  "count": 2064,
   "source": "opm",
-  "timestamp": "2026-12-04T08:01:29.268274"
+  "timestamp": "2026-12-10T08:06:26.566892"
 }

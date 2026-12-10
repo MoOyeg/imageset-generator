@@ -1,5 +1,25 @@
 {
   "dependencies": {
+    "alloydb-omni-operator-certified": {
+      "requires_packages": [],
+      "requires_gvks": [
+        {
+          "group": "cert-manager.io",
+          "kind": "Certificate",
+          "version": "v1"
+        },
+        {
+          "group": "cert-manager.io",
+          "kind": "ClusterIssuer",
+          "version": "v1"
+        },
+        {
+          "group": "cert-manager.io",
+          "kind": "Issuer",
+          "version": "v1"
+        }
+      ]
+    },
     "edb-plugin-for-cnpg": {
       "requires_packages": [
         {
@@ -8,6 +28,16 @@
         }
       ],
       "requires_gvks": []
+    },
+    "ibm-data-reporter-operator": {
+      "requires_packages": [],
+      "requires_gvks": [
+        {
+          "group": "marketplace.redhat.com",
+          "kind": "MarketplaceConfig",
+          "version": "v1alpha1"
+        }
+      ]
     },
     "infoscale-sds-operator": {
       "requires_packages": [
@@ -183,6 +213,96 @@
     ],
     "microgateway.airlock.com/v1alpha1/RateLimitPolicy": [
       "airlock-microgateway"
+    ],
+    "alloydbomni.dbadmin.goog/v1/Backup": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/BackupPlan": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/DBCluster": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/DBClusterHealth": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/DBInstance": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/Failover": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/ImageCatalog": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/ObservabilityConfig": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/PgBouncer": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/Replication": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/Restore": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/Sidecar": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/Switchover": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/TdeConfig": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.dbadmin.goog/v1/UserDefinedAuthentication": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/BackupRepository": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/CreateStandbyJob": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/DeleteStandbyJob": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/Failover": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/Instance": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/InstanceBackup": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/InstanceBackupPlan": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/InstanceHealth": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/InstanceObservabilityConfig": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/InstanceRestore": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/InstanceSwitchover": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/InstanceUserDefinedAuthentication": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/LROJob": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/ReplicationConfig": [
+      "alloydb-omni-operator-certified"
+    ],
+    "alloydbomni.internal.dbadmin.goog/v1/Sidecar": [
+      "alloydb-omni-operator-certified"
     ],
     "amd.com/v1alpha1/DeviceConfig": [
       "amd-gpu-operator"
@@ -500,6 +620,15 @@
     "dynatrace.com/v1beta3/DynaKube": [
       "dynatrace-operator"
     ],
+    "config.eda.nokia.com/v1/ConnectControllerConfig": [
+      "eda-k8s-operator"
+    ],
+    "connect.eda.nokia.com/v1/ConnectNetworkAttachmentStatus": [
+      "eda-k8s-operator"
+    ],
+    "connect.eda.nokia.com/v1/ConnectNetworkDefinition": [
+      "eda-k8s-operator"
+    ],
     "cnpg.enterprisedb.io/v1/TransparentDataEncryption": [
       "edb-plugin-for-cnpg"
     ],
@@ -761,6 +890,24 @@
     "ibm.com/v1/IBMApplicationGateway": [
       "ibm-application-gateway-operator"
     ],
+    "marketplace.redhat.com/v1alpha1/DataReporterConfig": [
+      "ibm-data-reporter-operator"
+    ],
+    "marketplace.redhat.com/v1alpha1/MarketplaceConfig": [
+      "ibm-metrics-operator"
+    ],
+    "marketplace.redhat.com/v1alpha1/MeterBase": [
+      "ibm-metrics-operator"
+    ],
+    "marketplace.redhat.com/v1alpha1/MeterDefinition": [
+      "ibm-metrics-operator"
+    ],
+    "marketplace.redhat.com/v1beta1/MeterDefinition": [
+      "ibm-metrics-operator"
+    ],
+    "marketplace.redhat.com/v1alpha1/MeterReport": [
+      "ibm-metrics-operator"
+    ],
     "ibm.com/v1/IBMSecurityVerifyAccess": [
       "ibm-security-verify-access-operator"
     ],
@@ -829,6 +976,9 @@
     ],
     "trustedservices.intel.com/v1/TdxQuoteGenerationService": [
       "intel-tdx-dcap-operator"
+    ],
+    "charts.iomete.com/v1/IometeDataPlaneEnterprise": [
+      "iomete-operator"
     ],
     "triliovault.trilio.io/v1/TrilioVaultManager": [
       "k8s-triliovault"
@@ -1089,6 +1239,9 @@
       "mongodb-kubernetes"
     ],
     "mongodb.com/v1/ClusterMongoDBRole": [
+      "mongodb-kubernetes"
+    ],
+    "ai.mongodb.com/v1/VoyageRouter": [
       "mongodb-kubernetes"
     ],
     "dependencies.tenantoperator.stakater.com/v1alpha1/Dex": [
@@ -1442,6 +1595,9 @@
     "storage.simplyblock.io/v1alpha2/S3Bucket": [
       "simplyblock-operator"
     ],
+    "storage.simplyblock.io/v1alpha2/VolumeGroupReplicationOps": [
+      "simplyblock-operator"
+    ],
     "sriovfec.intel.com/v1/SriovFecClusterConfig": [
       "sriov-fec"
     ],
@@ -1459,6 +1615,78 @@
     ],
     "sriovvrb.intel.com/v1/SriovVrbNodeConfig": [
       "sriov-fec"
+    ],
+    "airflow.stackable.tech/v1alpha1/AirflowCluster": [
+      "stackable-airflow-operator"
+    ],
+    "authentication.stackable.tech/v1alpha1/AuthenticationClass": [
+      "stackable-commons-operator"
+    ],
+    "s3.stackable.tech/v1alpha1/S3Bucket": [
+      "stackable-commons-operator"
+    ],
+    "s3.stackable.tech/v1alpha1/S3Connection": [
+      "stackable-commons-operator"
+    ],
+    "druid.stackable.tech/v1alpha1/DruidCluster": [
+      "stackable-druid-operator"
+    ],
+    "hbase.stackable.tech/v1alpha1/HbaseCluster": [
+      "stackable-hbase-operator"
+    ],
+    "hdfs.stackable.tech/v1alpha1/HdfsCluster": [
+      "stackable-hdfs-operator"
+    ],
+    "hive.stackable.tech/v1alpha1/HiveCluster": [
+      "stackable-hive-operator"
+    ],
+    "kafka.stackable.tech/v1alpha1/KafkaCluster": [
+      "stackable-kafka-operator"
+    ],
+    "listeners.stackable.tech/v1alpha1/Listener": [
+      "stackable-listener-operator"
+    ],
+    "listeners.stackable.tech/v1alpha1/ListenerClass": [
+      "stackable-listener-operator"
+    ],
+    "listeners.stackable.tech/v1alpha1/PodListeners": [
+      "stackable-listener-operator"
+    ],
+    "nifi.stackable.tech/v1alpha1/NifiCluster": [
+      "stackable-nifi-operator"
+    ],
+    "opa.stackable.tech/v1alpha1/OpaCluster": [
+      "stackable-opa-operator"
+    ],
+    "opensearch.stackable.tech/v1alpha1/OpenSearchCluster": [
+      "stackable-opensearch-operator"
+    ],
+    "spark.stackable.tech/v1alpha1/SparkApplication": [
+      "stackable-spark-operator"
+    ],
+    "spark.stackable.tech/v1alpha1/SparkConnectServer": [
+      "stackable-spark-operator"
+    ],
+    "spark.stackable.tech/v1alpha1/SparkHistoryServer": [
+      "stackable-spark-operator"
+    ],
+    "superset.stackable.tech/v1alpha1/DruidConnection": [
+      "stackable-superset-operator"
+    ],
+    "superset.stackable.tech/v1alpha1/SupersetCluster": [
+      "stackable-superset-operator"
+    ],
+    "trino.stackable.tech/v1alpha1/TrinoCatalog": [
+      "stackable-trino-operator"
+    ],
+    "trino.stackable.tech/v1alpha1/TrinoCluster": [
+      "stackable-trino-operator"
+    ],
+    "zookeeper.stackable.tech/v1alpha1/ZookeeperCluster": [
+      "stackable-zookeeper-operator"
+    ],
+    "zookeeper.stackable.tech/v1alpha1/ZookeeperZnode": [
+      "stackable-zookeeper-operator"
     ],
     "card.synaxg.app.com/v1/SG3Reset": [
       "synaxg-operator"
@@ -1670,6 +1898,87 @@
     "installer.venafi.com/v1alpha1/VenafiInstall": [
       "vcp-operator"
     ],
+    "operator.victoriametrics.com/v1/VLAgent": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VLCluster": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VLSingle": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VLogs": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMAgent": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMAlert": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMAlertmanager": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMAlertmanagerConfig": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VMAnomaly": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMAuth": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMCluster": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1alpha1/VMDistributed": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMNodeScrape": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMPodScrape": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMProbe": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMRule": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMScrapeConfig": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMServiceScrape": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMSingle": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMStaticScrape": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMUser": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VTCluster": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VTSingle": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VMAnomalyConfig": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1alpha1/VLDistributed": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VTAgent": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VMEstimator": [
+      "victoriametrics-operator"
+    ],
     "wavek8s.com/v1alpha1/Wave": [
       "wave"
     ],
@@ -1743,5 +2052,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-12-04T08:22:38.347694"
+  "timestamp": "2026-12-10T08:26:55.819555"
 }

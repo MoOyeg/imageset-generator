@@ -747,13 +747,6 @@
       "package": "aqua-operator-certified",
       "name": "aqua-operator-certified",
       "version": "2022.4.941",
-      "keywords": [
-        "aqua-security",
-        "scanning",
-        "security",
-        "runtime-security"
-      ],
-      "description": "The Aqua Security Operator runs within a Openshift cluster and provides a means to deploy and manage Aqua Security cluster and components.",
       "channel": "2022.4"
     },
     {
@@ -1666,6 +1659,22 @@
       "channel": "alpha"
     },
     {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.3.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
       "package": "cfm-operator",
       "name": "cfm-operator",
       "version": "2.11.0-b57",
@@ -2172,7 +2181,7 @@
     {
       "package": "commvault-operator",
       "name": "commvault-operator",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "keywords": [
         "commvault",
         "data-protection",
@@ -2375,14 +2384,6 @@
       "package": "cp-fko",
       "name": "cp-fko",
       "version": "1.13.0-cp5",
-      "keywords": [
-        "Confluent",
-        "Flink",
-        "Kubernetes",
-        "Operator",
-        "FKO"
-      ],
-      "description": "Flink Kubernetes Operator manages the complete deployment lifecycle of Apache Flink applications.",
       "channel": "stable-v1.13"
     },
     {
@@ -2415,14 +2416,6 @@
       "package": "cp-fko",
       "name": "cp-fko",
       "version": "1.14.0-cp4",
-      "keywords": [
-        "Confluent",
-        "Flink",
-        "Kubernetes",
-        "Operator",
-        "FKO"
-      ],
-      "description": "Flink Kubernetes Operator manages the complete deployment lifecycle of Apache Flink applications.",
       "channel": "stable-v1.14"
     },
     {
@@ -2449,14 +2442,6 @@
       "package": "cp-fko",
       "name": "cp-fko",
       "version": "1.15.0-cp4",
-      "keywords": [
-        "Confluent",
-        "Flink",
-        "Kubernetes",
-        "Operator",
-        "FKO"
-      ],
-      "description": "Flink Kubernetes Operator manages the complete deployment lifecycle of Apache Flink applications.",
       "channel": "stable-v1.15"
     },
     {
@@ -2477,14 +2462,6 @@
       "package": "cp-fko",
       "name": "cp-fko",
       "version": "1.16.1-cp1",
-      "keywords": [
-        "Confluent",
-        "Flink",
-        "Kubernetes",
-        "Operator",
-        "FKO"
-      ],
-      "description": "Flink Kubernetes Operator manages the complete deployment lifecycle of Apache Flink applications.",
       "channel": "stable"
     },
     {
@@ -2694,13 +2671,6 @@
       "package": "datadog-operator-certified",
       "name": "datadog-operator-certified",
       "version": "1.31.2",
-      "keywords": [
-        "Datadog",
-        "Monitoring",
-        "Logs",
-        "Tracing"
-      ],
-      "description": "Datadog provides a modern monitoring and analytics platform. Gather metrics, logs and traces for full observability of your Kubernetes cluster with Datadog Operator.\\n\\n**WARNING**: Starting from version `1.21.0`, the Datadog Operator DatadogAgent controller only watches by default the namespace where it is installed. This means your `DatadogAgent` custom resource must be created in the same namespace as the Operator. This can be changed by removing the `DD_AGENT_WATCH_NAMESPACE` environment variable from the Datadog Operator deployment inside the ClusterServiceVersion YAML.",
       "channel": "stable"
     },
     {
@@ -3259,6 +3229,12 @@
       "package": "elasticsearch-eck-operator-certified",
       "name": "elasticsearch-eck-operator-certified",
       "version": "3.5.0",
+      "channel": "stable"
+    },
+    {
+      "package": "elasticsearch-eck-operator-certified",
+      "name": "elasticsearch-eck-operator-certified",
+      "version": "3.6.0",
       "keywords": [
         "elasticsearch",
         "kibana",
@@ -3371,11 +3347,6 @@
       "package": "falcon-operator",
       "name": "falcon-operator",
       "version": "1.16.0",
-      "keywords": [
-        "security",
-        "runtime-protection"
-      ],
-      "description": "Falcon Operator installs CrowdStrike Falcon Sensors on the cluster",
       "channel": "certified-1.0"
     },
     {
@@ -3655,6 +3626,29 @@
       "channel": "stable"
     },
     {
+      "package": "ibm-data-reporter-operator",
+      "name": "ibm-data-reporter-operator",
+      "version": "2.25.0",
+      "keywords": [
+        "red hat marketplace",
+        "operators"
+      ],
+      "description": "The IBM Data Reporter Operator accepts events and transforms them into reports submitted to the Data Service of the IBM Metrics Operator.",
+      "channel": "beta"
+    },
+    {
+      "package": "ibm-metrics-operator",
+      "name": "ibm-metrics-operator",
+      "version": "2.25.0",
+      "keywords": [
+        "red hat marketplace",
+        "operators",
+        "buy"
+      ],
+      "description": "The IBM Metrics Operator provides workload metering and reporting for IBM and Red Hat Marketplace customers.",
+      "channel": "beta"
+    },
+    {
       "package": "ibm-security-verify-access-operator",
       "name": "ibm-security-verify-access-operator",
       "version": "25.4.0",
@@ -3861,21 +3855,6 @@
       "package": "infoscale-dr-manager",
       "name": "infoscale-dr-manager",
       "version": "9.2.1",
-      "keywords": [
-        "Infoscale",
-        "Storage foundation",
-        "Data storage",
-        "Storage",
-        "Data",
-        "SDS",
-        "Software",
-        "Defined Storage",
-        "Clustered storage",
-        "CFS",
-        "DR",
-        "Disaster Recovery"
-      ],
-      "description": "InfoScale\u2122 DR Manager manages the Disaster Recovery operations of InfoScale\u2122 for container environment",
       "channel": "fast"
     },
     {
@@ -4045,16 +4024,6 @@
       "package": "infoscale-licensing-operator",
       "name": "infoscale-licensing-operator",
       "version": "9.2.1",
-      "keywords": [
-        "InfoScale",
-        "Licensing",
-        "VLIC",
-        "Storage",
-        "Data Storage",
-        "SDS",
-        "Software Defined Storage"
-      ],
-      "description": "InfoScale\u2122 Licensing Operator manages the lifecycle of the Licensing for InfoScale\u2122 cluster",
       "channel": "fast"
     },
     {
@@ -4237,18 +4206,6 @@
       "package": "infoscale-sds-operator",
       "name": "infoscale-sds-operator",
       "version": "9.2.1",
-      "keywords": [
-        "Infoscale",
-        "Storage foundation",
-        "Data storage",
-        "Storage",
-        "Data",
-        "SDS",
-        "Software Defined Storage",
-        "Clustered storage",
-        "CFS"
-      ],
-      "description": "InfoScale\u2122 SDS Operator manages the lifecycle of the InfoScale\u2122 cluster",
       "channel": "fast"
     },
     {
@@ -4860,6 +4817,27 @@
         "dcap"
       ],
       "description": "",
+      "channel": "stable"
+    },
+    {
+      "package": "iomete-operator",
+      "name": "iomete-operator",
+      "version": "1.0.0",
+      "channel": "stable"
+    },
+    {
+      "package": "iomete-operator",
+      "name": "iomete-operator",
+      "version": "1.0.1",
+      "keywords": [
+        "iomete",
+        "lakehouse",
+        "spark",
+        "iceberg",
+        "on-prem",
+        "big data"
+      ],
+      "description": "Installs and manages the IOMETE data lakehouse platform on Kubernetes and OpenShift.",
       "channel": "stable"
     },
     {
@@ -6197,18 +6175,18 @@
       "package": "mongodb-kubernetes",
       "name": "mongodb-kubernetes",
       "version": "1.15.0",
-      "keywords": [
-        "mongodb",
-        "databases",
-        "nosql"
-      ],
-      "description": "The MongoDB Controllers for Kubernetes enable easy deploys of MongoDB into Kubernetes clusters, using our management, monitoring and backup platforms, Ops Manager and Cloud Manager.",
       "channel": "stable"
     },
     {
       "package": "mongodb-kubernetes",
       "name": "mongodb-kubernetes",
       "version": "1.16.0",
+      "channel": "stable"
+    },
+    {
+      "package": "mongodb-kubernetes",
+      "name": "mongodb-kubernetes",
+      "version": "1.17.0",
       "keywords": [
         "mongodb",
         "databases",
@@ -6429,20 +6407,6 @@
       "package": "netscaler-operator",
       "name": "netscaler-operator",
       "version": "3.6.0",
-      "keywords": [
-        "GatewayAPI",
-        "Gateway",
-        "Ingress",
-        "NetScaler",
-        "ADC",
-        "Kubernetes",
-        "OpenShift",
-        "Citrix",
-        "Controller",
-        "Observability",
-        "Metrices"
-      ],
-      "description": "This is an operator to install Cloud Native portfolio provided by NetScaler",
       "channel": "stable"
     },
     {
@@ -6649,12 +6613,6 @@
       "package": "neuvector-certified-operator",
       "name": "neuvector-certified-operator",
       "version": "1.5.9",
-      "keywords": [
-        "Monitoring",
-        "Networking",
-        "Security"
-      ],
-      "description": "NeuVector delivers the only cloud-native Kubernetes security platform with uncompromising end-to-end protection from DevOps vulnerability protection to automated run-time security, and featuring a true Layer 7 container firewall.",
       "channel": "beta"
     },
     {
@@ -6823,51 +6781,30 @@
       "package": "nginx-ingress-operator",
       "name": "nginx-ingress-operator",
       "version": "3.8.0",
-      "keywords": [
-        "nginx",
-        "ingress-controller",
-        "ingress",
-        "controller",
-        "kubernetes",
-        "openshift"
-      ],
-      "description": "The NGINX Ingress Operator is a Kubernetes/OpenShift component which deploys and manages one or more NGINX/NGINX Plus Ingress Controllers",
       "channel": "alpha"
     },
     {
       "package": "nginx-ingress-operator",
       "name": "nginx-ingress-operator",
       "version": "3.8.1",
-      "keywords": [
-        "nginx",
-        "ingress-controller",
-        "ingress",
-        "controller",
-        "kubernetes",
-        "openshift"
-      ],
-      "description": "The NGINX Ingress Operator is a Kubernetes/OpenShift component which deploys and manages one or more NGINX/NGINX Plus Ingress Controllers",
       "channel": "alpha"
     },
     {
       "package": "nginx-ingress-operator",
       "name": "nginx-ingress-operator",
       "version": "3.9.0",
-      "keywords": [
-        "nginx",
-        "ingress-controller",
-        "ingress",
-        "controller",
-        "kubernetes",
-        "openshift"
-      ],
-      "description": "The NGINX Ingress Operator is a Kubernetes/OpenShift component which deploys and manages one or more NGINX/NGINX Plus Ingress Controllers",
       "channel": "alpha"
     },
     {
       "package": "nginx-ingress-operator",
       "name": "nginx-ingress-operator",
       "version": "3.9.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "nginx-ingress-operator",
+      "name": "nginx-ingress-operator",
+      "version": "3.9.2",
       "keywords": [
         "nginx",
         "ingress-controller",
@@ -7399,78 +7336,36 @@
       "package": "simplyblock-operator",
       "name": "simplyblock-operator",
       "version": "26.4.0-beta4",
-      "keywords": [
-        "simplyblock",
-        "storage",
-        "nvme",
-        "nvme-tcp",
-        "nvme-rdma",
-        "software-defined storage",
-        "openshift",
-        "hyper-converged",
-        "disaggregated"
-      ],
-      "description": "The Simplyblock Operator helps with installation, operation, and management",
       "channel": "alpha"
     },
     {
       "package": "simplyblock-operator",
       "name": "simplyblock-operator",
       "version": "26.4.0-beta5",
-      "keywords": [
-        "simplyblock",
-        "storage",
-        "nvme",
-        "nvme-tcp",
-        "nvme-rdma",
-        "software-defined storage",
-        "openshift",
-        "hyper-converged",
-        "disaggregated"
-      ],
-      "description": "The Simplyblock Operator helps with installation, operation, and management",
       "channel": "alpha"
     },
     {
       "package": "simplyblock-operator",
       "name": "simplyblock-operator",
       "version": "26.4.0-beta6",
-      "keywords": [
-        "simplyblock",
-        "storage",
-        "nvme",
-        "nvme-tcp",
-        "nvme-rdma",
-        "software-defined storage",
-        "openshift",
-        "hyper-converged",
-        "disaggregated"
-      ],
-      "description": "The Simplyblock Operator helps with installation, operation, and management",
       "channel": "alpha"
     },
     {
       "package": "simplyblock-operator",
       "name": "simplyblock-operator",
       "version": "26.4.0-beta6.1",
-      "keywords": [
-        "simplyblock",
-        "storage",
-        "nvme",
-        "nvme-tcp",
-        "nvme-rdma",
-        "software-defined storage",
-        "openshift",
-        "hyper-converged",
-        "disaggregated"
-      ],
-      "description": "The Simplyblock Operator helps with installation, operation, and management",
       "channel": "alpha"
     },
     {
       "package": "simplyblock-operator",
       "name": "simplyblock-operator",
       "version": "26.4.0-beta6.2",
+      "channel": "alpha"
+    },
+    {
+      "package": "simplyblock-operator",
+      "name": "simplyblock-operator",
+      "version": "26.4.0-beta7",
       "keywords": [
         "simplyblock",
         "storage",
@@ -8095,7 +7990,7 @@
     {
       "package": "vast-csi-operator",
       "name": "vast-csi-operator",
-      "version": "2.7.4",
+      "version": "2.7.5",
       "keywords": [
         "VAST",
         "VASTData",
@@ -8243,12 +8138,6 @@
       "package": "vault-secrets-operator",
       "name": "vault-secrets-operator",
       "version": "1.6.2",
-      "keywords": [
-        "vault",
-        "security",
-        "secrets"
-      ],
-      "description": "The Vault Secrets Operator (VSO) allows Pods to consume Vault secrets natively from Kubernetes Secrets.",
       "channel": "stable"
     },
     {
@@ -8583,32 +8472,12 @@
       "package": "ztouch-os-operator",
       "name": "ztouch-os-operator",
       "version": "1.0.1",
-      "keywords": [
-        "ztouch",
-        "gpu",
-        "ran",
-        "o-ran",
-        "cbrs",
-        "orchestration",
-        "ansible"
-      ],
-      "description": "Deploys and manages zTouch.OS, a GPU and RAN workload orchestration platform for OpenShift.",
       "channel": "stable"
     },
     {
       "package": "ztouch-os-operator",
       "name": "ztouch-os-operator",
       "version": "1.0.2",
-      "keywords": [
-        "ztouch",
-        "gpu",
-        "ran",
-        "o-ran",
-        "cbrs",
-        "orchestration",
-        "ansible"
-      ],
-      "description": "Deploys and manages zTouch.OS, a GPU and RAN workload orchestration platform for OpenShift.",
       "channel": "stable"
     },
     {
@@ -8628,7 +8497,7 @@
       "channel": "stable"
     }
   ],
-  "count": 899,
+  "count": 908,
   "source": "opm",
-  "timestamp": "2026-12-04T08:21:42.751935"
+  "timestamp": "2026-12-10T08:26:02.157190"
 }

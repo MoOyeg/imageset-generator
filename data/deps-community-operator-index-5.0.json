@@ -1178,6 +1178,15 @@
     "migration.lightwell.co.jp/v1alpha1/AHVMigration": [
       "ahv-to-ove-operator"
     ],
+    "aibom.io/v1/AIBOM": [
+      "aibom-operator"
+    ],
+    "aibom.io/v1/AIBOMTelemetry": [
+      "aibom-operator"
+    ],
+    "aibom.io/v1alpha1/AIBOMWorkloadNamespace": [
+      "aibom-operator"
+    ],
     "workflow.apache.org/v1alpha1/AirFlow": [
       "airflow-helm-operator"
     ],
@@ -1409,6 +1418,12 @@
     ],
     "aws-efs.managed.openshift.io/v1alpha1/SharedVolume": [
       "aws-efs-operator"
+    ],
+    "k8s.aws/v1alpha1/DeviceConfig": [
+      "aws-neuron-operator"
+    ],
+    "k8s.aws/v1beta1/DeviceConfig": [
+      "aws-neuron-operator"
     ],
     "azure.microsoft.com/v1alpha1/APIMgmtAPI": [
       "azure-service-operator"
@@ -1756,6 +1771,15 @@
       "clickhouse"
     ],
     "clickhouse.altinity.com/v1/ClickHouseOperatorConfiguration": [
+      "clickhouse"
+    ],
+    "clickhouse.altinity.com/v1/ClickHouseBackup": [
+      "clickhouse"
+    ],
+    "clickhouse.altinity.com/v1/ClickHouseBackupSchedule": [
+      "clickhouse"
+    ],
+    "clickhouse.altinity.com/v1/ClickHouseRestore": [
       "clickhouse"
     ],
     "clickhouse.com/v1alpha1/ClickHouseCluster": [
@@ -2680,6 +2704,24 @@
     "ibmcloud.ibm.com/v1beta1/Service": [
       "ibmcloud-operator"
     ],
+    "infinispan.org/v2alpha1/Backup": [
+      "infinispan"
+    ],
+    "infinispan.org/v2alpha1/Batch": [
+      "infinispan"
+    ],
+    "infinispan.org/v2alpha1/Cache": [
+      "infinispan"
+    ],
+    "infinispan.org/v1/Infinispan": [
+      "infinispan"
+    ],
+    "infinispan.org/v2alpha1/Restore": [
+      "infinispan"
+    ],
+    "infinispan.org/v2alpha1/Schema": [
+      "infinispan"
+    ],
     "apis.integrityshield.io/v1/IntegrityShield": [
       "integrity-shield-operator"
     ],
@@ -2851,6 +2893,54 @@
     "kollect.dev/v1alpha1/KollectTarget": [
       "kollect"
     ],
+    "konflux.konflux-ci.dev/v1alpha1/Konflux": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxApplicationAPI": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxBuildService": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxCertManager": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxDefaultTenant": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxEnterpriseContract": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxImageController": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxInfo": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxIntegrationService": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxInternalRegistry": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxNamespaceLister": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxRBAC": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxReleaseService": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxUI": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxSegmentBridge": [
+      "konflux-operator"
+    ],
+    "konflux.konflux-ci.dev/v1alpha1/KonfluxCLI": [
+      "konflux-operator"
+    ],
     "tackle.konveyor.io/v1alpha1/Addon": [
       "konveyor-operator"
     ],
@@ -2911,14 +3001,38 @@
     "korrel8r.openshift.io/v1alpha1/Korrel8r": [
       "korrel8r"
     ],
+    "core.kubebrowser.io/v1alpha1/Browser": [
+      "kubebrowser"
+    ],
+    "core.kubebrowser.io/v1alpha1/BrowserSystem": [
+      "kubebrowser"
+    ],
     "che.eclipse.org/v1alpha1/KubernetesImagePuller": [
       "kubernetes-imagepuller-operator"
     ],
     "pets.bestie.com/v1/Bestie": [
       "l5-operator"
     ],
+    "security.brcmlabs.com/v1/Gateway": [
+      "layer7-operator"
+    ],
+    "security.brcmlabs.com/v1alpha1/L7Api": [
+      "layer7-operator"
+    ],
+    "security.brcmlabs.com/v1alpha1/L7Portal": [
+      "layer7-operator"
+    ],
+    "security.brcmlabs.com/v1alpha1/L7StateStore": [
+      "layer7-operator"
+    ],
+    "security.brcmlabs.com/v1/Repository": [
+      "layer7-operator"
+    ],
     "lb.lbconfig.carlosedp.com/v1/ExternalLoadBalancer": [
       "lbconfig-operator"
+    ],
+    "studio.libredb.org/v1alpha1/LibreDBStudio": [
+      "libredb-studio-operator"
     ],
     "limitador.kuadrant.io/v1alpha1/Limitador": [
       "limitador-operator"
@@ -3370,6 +3484,9 @@
     "openebs.io/v1alpha1/OpenEBSInstallTemplate": [
       "openebs"
     ],
+    "platform.io/v1alpha1/IntegrationFlow": [
+      "openshift-integration-operator"
+    ],
     "openshift-optional.skrzypek.io/v1alpha1/MutexRule": [
       "openshift-node-upgrade-mutex-operator"
     ],
@@ -3589,8 +3706,140 @@
     "ripsaw.cloudbulldozer.io/v1alpha1/Benchmark": [
       "ripsaw"
     ],
+    "rsct.ibm.com/v1alpha1/RSCT": [
+      "rsct-operator"
+    ],
     "ruptura.io/v1alpha1/RupturaInstance": [
       "ruptura-operator"
+    ],
+    "extensions.istio.io/v1alpha1/WasmPlugin": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1/DestinationRule": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1alpha3/DestinationRule": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1beta1/DestinationRule": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1alpha3/EnvoyFilter": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1/Gateway": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1alpha3/Gateway": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1beta1/Gateway": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1beta1/ProxyConfig": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1/ServiceEntry": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1alpha3/ServiceEntry": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1beta1/ServiceEntry": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1/Sidecar": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1alpha3/Sidecar": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1beta1/Sidecar": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1/VirtualService": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1alpha3/VirtualService": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1beta1/VirtualService": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1/WorkloadEntry": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1alpha3/WorkloadEntry": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1beta1/WorkloadEntry": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1/WorkloadGroup": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1alpha3/WorkloadGroup": [
+      "sailoperator"
+    ],
+    "networking.istio.io/v1beta1/WorkloadGroup": [
+      "sailoperator"
+    ],
+    "sailoperator.io/v1alpha1/Istio": [
+      "sailoperator"
+    ],
+    "sailoperator.io/v1alpha1/IstioCNI": [
+      "sailoperator"
+    ],
+    "sailoperator.io/v1alpha1/IstioRevision": [
+      "sailoperator"
+    ],
+    "sailoperator.io/v1alpha1/RemoteIstio": [
+      "sailoperator"
+    ],
+    "security.istio.io/v1/AuthorizationPolicy": [
+      "sailoperator"
+    ],
+    "security.istio.io/v1beta1/AuthorizationPolicy": [
+      "sailoperator"
+    ],
+    "security.istio.io/v1/PeerAuthentication": [
+      "sailoperator"
+    ],
+    "security.istio.io/v1beta1/PeerAuthentication": [
+      "sailoperator"
+    ],
+    "security.istio.io/v1/RequestAuthentication": [
+      "sailoperator"
+    ],
+    "security.istio.io/v1beta1/RequestAuthentication": [
+      "sailoperator"
+    ],
+    "telemetry.istio.io/v1/Telemetry": [
+      "sailoperator"
+    ],
+    "telemetry.istio.io/v1alpha1/Telemetry": [
+      "sailoperator"
+    ],
+    "sailoperator.io/v1/Istio": [
+      "sailoperator"
+    ],
+    "sailoperator.io/v1/IstioCNI": [
+      "sailoperator"
+    ],
+    "sailoperator.io/v1/IstioRevision": [
+      "sailoperator"
+    ],
+    "sailoperator.io/v1/IstioRevisionTag": [
+      "sailoperator"
+    ],
+    "sailoperator.io/v1alpha1/ZTunnel": [
+      "sailoperator"
+    ],
+    "sailoperator.io/v1/ZTunnel": [
+      "sailoperator"
+    ],
+    "extensions.istio.io/v1alpha1/TrafficExtension": [
+      "sailoperator"
     ],
     "hybris.hybris.org/v1alpha1/HybrisApp": [
       "sap-commerce-operator"
@@ -4273,6 +4522,87 @@
     "vertica.com/v1/VerticaRestorePointsQuery": [
       "verticadb-operator"
     ],
+    "operator.victoriametrics.com/v1beta1/VLogs": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMAgent": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMAlert": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMAlertmanager": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMAlertmanagerConfig": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMAuth": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMCluster": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMNodeScrape": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMPodScrape": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMProbe": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMRule": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMScrapeConfig": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMServiceScrape": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMSingle": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMStaticScrape": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1beta1/VMUser": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VLCluster": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VLSingle": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VMAnomaly": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VLAgent": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VTCluster": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VTSingle": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1alpha1/VMDistributed": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VMAnomalyConfig": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1alpha1/VLDistributed": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VTAgent": [
+      "victoriametrics-operator"
+    ],
+    "operator.victoriametrics.com/v1/VMEstimator": [
+      "victoriametrics-operator"
+    ],
     "apps.wandb.com/v1/WeightsAndBiases": [
       "wandb-operator"
     ],
@@ -4286,5 +4616,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-12-04T08:22:54.562110"
+  "timestamp": "2026-12-10T08:27:12.095837"
 }

@@ -707,6 +707,9 @@
     "hco.kubevirt.io/v1/HyperConverged": [
       "kubevirt-hyperconverged"
     ],
+    "operator.openshift.io/v1/LeaderWorkerSetOperator": [
+      "leader-worker-set"
+    ],
     "sonataflow.org/v1alpha08/SonataFlow": [
       "logic-operator",
       "logic-operator-rhel8"
@@ -1302,6 +1305,36 @@
     "servicebinding.io/v1beta1/ServiceBinding": [
       "rh-service-binding-operator"
     ],
+    "extensions.kuadrant.io/v1alpha1/OIDCPolicy": [
+      "rhcl-operator"
+    ],
+    "extensions.kuadrant.io/v1alpha1/PlanPolicy": [
+      "rhcl-operator"
+    ],
+    "extensions.kuadrant.io/v1alpha1/TelemetryPolicy": [
+      "rhcl-operator"
+    ],
+    "kuadrant.io/v1/AuthPolicy": [
+      "rhcl-operator"
+    ],
+    "kuadrant.io/v1/DNSPolicy": [
+      "rhcl-operator"
+    ],
+    "kuadrant.io/v1beta1/Kuadrant": [
+      "rhcl-operator"
+    ],
+    "kuadrant.io/v1alpha1/KuadrantControlPlane": [
+      "rhcl-operator"
+    ],
+    "kuadrant.io/v1/RateLimitPolicy": [
+      "rhcl-operator"
+    ],
+    "kuadrant.io/v1/TLSPolicy": [
+      "rhcl-operator"
+    ],
+    "kuadrant.io/v1alpha1/TokenRateLimitPolicy": [
+      "rhcl-operator"
+    ],
     "keycloak.org/v1alpha1/Keycloak": [
       "rhsso-operator"
     ],
@@ -1648,5 +1681,5 @@
       "volsync-product"
     ]
   },
-  "timestamp": "2026-12-04T08:21:29.796171"
+  "timestamp": "2026-12-10T08:25:49.213238"
 }

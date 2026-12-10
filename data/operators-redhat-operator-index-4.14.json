@@ -255,6 +255,12 @@
     {
       "package": "advanced-cluster-management",
       "name": "advanced-cluster-management",
+      "version": "2.11.14",
+      "channel": "release-2.11"
+    },
+    {
+      "package": "advanced-cluster-management",
+      "name": "advanced-cluster-management",
       "version": "2.11.2",
       "channel": "release-2.11"
     },
@@ -1167,6 +1173,12 @@
     {
       "package": "amq-broker-rhel9",
       "name": "amq-broker-rhel9",
+      "version": "7.13.7-opr-1",
+      "channel": "7.13.x"
+    },
+    {
+      "package": "amq-broker-rhel9",
+      "name": "amq-broker-rhel9",
       "version": "7.14.0-opr-1",
       "channel": "7.14.x"
     },
@@ -1234,6 +1246,12 @@
       "package": "amq-broker-rhel9",
       "name": "amq-broker-rhel9",
       "version": "7.14.1-opr-1+0.1794427551.p",
+      "channel": "7.14.x"
+    },
+    {
+      "package": "amq-broker-rhel9",
+      "name": "amq-broker-rhel9",
+      "version": "7.14.2-opr-1",
       "channel": "7.14.x"
     },
     {
@@ -3681,6 +3699,18 @@
     {
       "package": "ansible-automation-platform-operator",
       "name": "ansible-automation-platform-operator",
+      "version": "2.6.0+0.1796204866",
+      "channel": "stable-2.6-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.6.0+0.1796204974",
+      "channel": "stable-2.6"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
       "version": "2.7.0+0.1779173639",
       "channel": "stable-2.7"
     },
@@ -3881,6 +3911,30 @@
       "name": "ansible-automation-platform-operator",
       "version": "2.7.0+0.1794591166",
       "channel": "stable-2.7-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1796209106",
+      "channel": "stable-2.7"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1796209118",
+      "channel": "stable-2.7-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1796272171",
+      "channel": "stable-2.7-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1796272882",
+      "channel": "stable-2.7"
     },
     {
       "package": "ansible-cloud-addons-operator",
@@ -4565,6 +4619,12 @@
       "name": "automation-orchestrator-operator",
       "version": "2026.8.1796129084",
       "channel": "stable"
+    },
+    {
+      "package": "automation-orchestrator-operator",
+      "name": "automation-orchestrator-operator",
+      "version": "2026.8.1796351428",
+      "channel": "early-access"
     },
     {
       "package": "automation-orchestrator-operator",
@@ -6340,6 +6400,12 @@
       "package": "cluster-observability-operator",
       "name": "cluster-observability-operator",
       "version": "1.5.5",
+      "channel": "fast"
+    },
+    {
+      "package": "cluster-observability-operator",
+      "name": "cluster-observability-operator",
+      "version": "1.5.6",
       "channel": "fast"
     },
     {
@@ -10102,6 +10168,12 @@
       "package": "external-dns-operator",
       "name": "external-dns-operator",
       "version": "1.3.12",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "external-dns-operator",
+      "name": "external-dns-operator",
+      "version": "1.3.13",
       "channel": "stable-v1"
     },
     {
@@ -14245,6 +14317,12 @@
       "channel": "stable"
     },
     {
+      "package": "logic-operator",
+      "name": "logic-operator",
+      "version": "1.39.3",
+      "channel": "stable"
+    },
+    {
       "package": "logic-operator-rhel8",
       "name": "logic-operator-rhel8",
       "version": "1.33.0",
@@ -16516,6 +16594,12 @@
       "package": "multicluster-engine",
       "name": "multicluster-engine",
       "version": "2.6.15",
+      "channel": "stable-2.6"
+    },
+    {
+      "package": "multicluster-engine",
+      "name": "multicluster-engine",
+      "version": "2.6.16",
       "channel": "stable-2.6"
     },
     {
@@ -25617,6 +25701,12 @@
     {
       "package": "rhacs-operator",
       "name": "rhacs-operator",
+      "version": "4.10.12",
+      "channel": "rhacs-4.10"
+    },
+    {
+      "package": "rhacs-operator",
+      "name": "rhacs-operator",
       "version": "4.10.2",
       "channel": "rhacs-4.10"
     },
@@ -25708,6 +25798,12 @@
       "package": "rhacs-operator",
       "name": "rhacs-operator",
       "version": "4.11.7",
+      "channel": "rhacs-4.11"
+    },
+    {
+      "package": "rhacs-operator",
+      "name": "rhacs-operator",
+      "version": "4.11.8",
       "channel": "rhacs-4.11"
     },
     {
@@ -31171,7 +31267,7 @@
       "channel": "preview"
     }
   ],
-  "count": 5195,
+  "count": 5211,
   "source": "opm",
-  "timestamp": "2026-12-04T08:00:29.737391"
+  "timestamp": "2026-12-10T08:05:32.121086"
 }

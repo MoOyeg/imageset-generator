@@ -551,6 +551,9 @@
     "intersight.cisco.com/v1/CiscoIntersight": [
       "cisco-intersight"
     ],
+    "intersight.cisco.com/v1alpha1/UcsFirmwareUpgrade": [
+      "cisco-intersight"
+    ],
     "isovalent.com/v1alpha1/RegistryCredential": [
       "clife"
     ],
@@ -1362,6 +1365,9 @@
     "trustedservices.intel.com/v1/TdxQuoteGenerationService": [
       "intel-tdx-dcap-operator"
     ],
+    "charts.iomete.com/v1/IometeDataPlaneEnterprise": [
+      "iomete-operator"
+    ],
     "ipm.intel.com/v1/CPUPowerProv": [
       "ipm-controller"
     ],
@@ -1673,6 +1679,9 @@
       "mongodb-kubernetes"
     ],
     "mongodb.com/v1/ClusterMongoDBRole": [
+      "mongodb-kubernetes"
+    ],
+    "ai.mongodb.com/v1/VoyageRouter": [
       "mongodb-kubernetes"
     ],
     "dependencies.tenantoperator.stakater.com/v1alpha1/Dex": [
@@ -2270,6 +2279,9 @@
       "simplyblock-operator"
     ],
     "storage.simplyblock.io/v1alpha2/S3Bucket": [
+      "simplyblock-operator"
+    ],
+    "storage.simplyblock.io/v1alpha2/VolumeGroupReplicationOps": [
       "simplyblock-operator"
     ],
     "bookkeeper.streamnative.io/v1alpha1/BookKeeperCluster": [
@@ -3044,5 +3056,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-12-04T08:17:56.227957"
+  "timestamp": "2026-12-10T08:22:24.966191"
 }

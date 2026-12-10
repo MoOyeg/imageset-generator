@@ -5062,6 +5062,12 @@
       "package": "ack-ec2-controller",
       "name": "ack-ec2-controller",
       "version": "1.25.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ec2-controller",
+      "name": "ack-ec2-controller",
+      "version": "1.26.0",
       "keywords": [
         "ec2",
         "aws",
@@ -6687,6 +6693,12 @@
       "package": "ack-eks-controller",
       "name": "ack-eks-controller",
       "version": "1.28.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-eks-controller",
+      "name": "ack-eks-controller",
+      "version": "1.28.1",
       "keywords": [
         "eks",
         "aws",
@@ -8809,6 +8821,12 @@
       "package": "ack-iam-controller",
       "name": "ack-iam-controller",
       "version": "1.13.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-iam-controller",
+      "name": "ack-iam-controller",
+      "version": "1.13.1",
       "keywords": [
         "iam",
         "aws",
@@ -17201,6 +17219,19 @@
     {
       "package": "ack-wafv2-controller",
       "name": "ack-wafv2-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "wafv2",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS WAFV2 controller is a service controller for managing WAFV2 resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-wafv2-controller",
+      "name": "ack-wafv2-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -17310,13 +17341,6 @@
       "package": "ack-wafv2-controller",
       "name": "ack-wafv2-controller",
       "version": "1.9.0",
-      "keywords": [
-        "wafv2",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS WAFV2 controller is a service controller for managing WAFV2 resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -17575,6 +17599,21 @@
       "package": "aibom-operator",
       "name": "aibom-operator",
       "version": "1.4.1",
+      "keywords": [
+        "aibom",
+        "sbom",
+        "ai",
+        "ml",
+        "provenance",
+        "supply chain"
+      ],
+      "description": "A signed bill of materials for every AI workload run.",
+      "channel": "alpha"
+    },
+    {
+      "package": "aibom-operator",
+      "name": "aibom-operator",
+      "version": "1.4.2",
       "keywords": [
         "aibom",
         "sbom",
@@ -20783,6 +20822,12 @@
       "package": "clickhouse",
       "name": "clickhouse",
       "version": "0.27.4",
+      "channel": "latest"
+    },
+    {
+      "package": "clickhouse",
+      "name": "clickhouse",
+      "version": "0.28.0",
       "keywords": [
         "clickhouse",
         "database",
@@ -22428,34 +22473,6 @@
       "channel": "stable-v0"
     },
     {
-      "package": "dotvirt-operator",
-      "name": "dotvirt-operator",
-      "version": "0.2.5",
-      "keywords": [
-        "kubevirt",
-        "gitops",
-        "argocd",
-        "virtualization",
-        "openshift"
-      ],
-      "description": "Installs dotvirt, a GitOps web console for KubeVirt with a point-and-click workflow familiar to virtualization admins, plus its platform/tenant tier.",
-      "channel": "stable-v0"
-    },
-    {
-      "package": "dotvirt-operator",
-      "name": "dotvirt-operator",
-      "version": "0.2.6",
-      "keywords": [
-        "kubevirt",
-        "gitops",
-        "argocd",
-        "virtualization",
-        "openshift"
-      ],
-      "description": "Installs dotvirt, a GitOps web console for KubeVirt with a point-and-click workflow familiar to virtualization admins, plus its platform/tenant tier.",
-      "channel": "stable-v0"
-    },
-    {
       "package": "dx-delivery-operator",
       "name": "dx-delivery-operator",
       "version": "0.17.0",
@@ -22674,6 +22691,66 @@
       "package": "ea-hub",
       "name": "ea-hub",
       "version": "1.6.12",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.14",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.15",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.16",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.17",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.18",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.20",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.21",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.22",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.23",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.24",
       "keywords": [
         "ea-hub",
         "enterprise architecture",
@@ -24100,6 +24177,12 @@
       "package": "fence-agents-remediation",
       "name": "fence-agents-remediation",
       "version": "0.8.0",
+      "channel": "stable"
+    },
+    {
+      "package": "fence-agents-remediation",
+      "name": "fence-agents-remediation",
+      "version": "0.8.1",
       "keywords": [
         "medik8s",
         "fencing",
@@ -24568,6 +24651,12 @@
       "package": "flux-operator",
       "name": "flux-operator",
       "version": "0.64.0",
+      "channel": "stable"
+    },
+    {
+      "package": "flux-operator",
+      "name": "flux-operator",
+      "version": "0.64.1",
       "keywords": [
         "flux",
         "fluxcd",
@@ -24834,6 +24923,12 @@
       "package": "gitlab-operator-kubernetes",
       "name": "gitlab-operator-kubernetes",
       "version": "3.6.3",
+      "channel": "stable"
+    },
+    {
+      "package": "gitlab-operator-kubernetes",
+      "name": "gitlab-operator-kubernetes",
+      "version": "3.6.4",
       "keywords": [
         "GitLab",
         "DevOps",
@@ -25136,6 +25231,12 @@
       "package": "grafana-operator",
       "name": "grafana-operator",
       "version": "5.25.0",
+      "channel": "v5"
+    },
+    {
+      "package": "grafana-operator",
+      "name": "grafana-operator",
+      "version": "5.25.1",
       "channel": "v5"
     },
     {
@@ -26975,6 +27076,12 @@
       "package": "hostzero-keycloak-operator",
       "name": "hostzero-keycloak-operator",
       "version": "0.14.0",
+      "channel": "stable"
+    },
+    {
+      "package": "hostzero-keycloak-operator",
+      "name": "hostzero-keycloak-operator",
+      "version": "0.15.0",
       "keywords": [
         "keycloak",
         "identity",
@@ -31165,6 +31272,21 @@
     {
       "package": "konflux-operator",
       "name": "konflux-operator",
+      "version": "0.2.3-rc.12",
+      "keywords": [
+        "build",
+        "release",
+        "secure-supply-chain",
+        "pipeline",
+        "scc",
+        "factory"
+      ],
+      "description": "Cloud native software factory focused on software supply chain security",
+      "channel": "candidate-v0.2"
+    },
+    {
+      "package": "konflux-operator",
+      "name": "konflux-operator",
       "version": "0.2.3-rc.2",
       "keywords": [
         "build",
@@ -33390,6 +33512,12 @@
       "package": "machine-deletion-remediation",
       "name": "machine-deletion-remediation",
       "version": "0.7.0",
+      "channel": "stable"
+    },
+    {
+      "package": "machine-deletion-remediation",
+      "name": "machine-deletion-remediation",
+      "version": "0.7.1",
       "keywords": [
         "medik8s",
         "machine",
@@ -35145,6 +35273,17 @@
     {
       "package": "nfs-provisioner-operator",
       "name": "nfs-provisioner-operator",
+      "version": "0.0.10",
+      "keywords": [
+        "nfs",
+        "storage"
+      ],
+      "description": "Create and manage NFS Server and Provisioner",
+      "channel": "alpha"
+    },
+    {
+      "package": "nfs-provisioner-operator",
+      "name": "nfs-provisioner-operator",
       "version": "0.0.8",
       "keywords": [
         "nfs",
@@ -35217,6 +35356,12 @@
       "package": "node-healthcheck-operator",
       "name": "node-healthcheck-operator",
       "version": "0.12.0",
+      "channel": "stable"
+    },
+    {
+      "package": "node-healthcheck-operator",
+      "name": "node-healthcheck-operator",
+      "version": "0.12.1",
       "keywords": [
         "NHC",
         "Self Node Remediation",
@@ -35345,6 +35490,12 @@
       "package": "node-maintenance-operator",
       "name": "node-maintenance-operator",
       "version": "0.21.0",
+      "channel": "stable"
+    },
+    {
+      "package": "node-maintenance-operator",
+      "name": "node-maintenance-operator",
+      "version": "0.21.1",
       "keywords": [
         "medik8s",
         "Node-maintenance",
@@ -38675,19 +38826,6 @@
     {
       "package": "patterns-operator",
       "name": "patterns-operator",
-      "version": "0.0.84",
-      "keywords": [
-        "Validated",
-        "Pattern",
-        "Blueprint",
-        "Architecture"
-      ],
-      "description": "An operator to deploy and manage architecture patterns from https://validatedpatterns.io. \\nThis operator collects some Analytics like cluster version, cloud type, etc. To disable this\\nadd \"ANALYTICS: false\" to the environment variables in the subscription.",
-      "channel": "fast"
-    },
-    {
-      "package": "patterns-operator",
-      "name": "patterns-operator",
       "version": "0.0.9",
       "keywords": [
         "Validated",
@@ -38801,6 +38939,12 @@
       "package": "percona-postgresql-operator",
       "name": "percona-postgresql-operator",
       "version": "3.1.0",
+      "channel": "stable"
+    },
+    {
+      "package": "percona-postgresql-operator",
+      "name": "percona-postgresql-operator",
+      "version": "3.1.1",
       "keywords": [
         "postgres",
         "postgresql",
@@ -39223,6 +39367,18 @@
       "package": "project-quay",
       "name": "project-quay",
       "version": "3.10.27",
+      "keywords": [
+        "open source",
+        "containers",
+        "registry"
+      ],
+      "description": "Opinionated deployment of Quay on Kubernetes.",
+      "channel": "stable-3.10"
+    },
+    {
+      "package": "project-quay",
+      "name": "project-quay",
+      "version": "3.10.28",
       "keywords": [
         "open source",
         "containers",
@@ -39954,6 +40110,30 @@
     {
       "package": "project-quay",
       "name": "project-quay",
+      "version": "3.14.10",
+      "keywords": [
+        "open source",
+        "containers",
+        "registry"
+      ],
+      "description": "Opinionated deployment of Quay on Kubernetes.",
+      "channel": "stable-3.14"
+    },
+    {
+      "package": "project-quay",
+      "name": "project-quay",
+      "version": "3.14.11",
+      "keywords": [
+        "open source",
+        "containers",
+        "registry"
+      ],
+      "description": "Opinionated deployment of Quay on Kubernetes.",
+      "channel": "stable-3.14"
+    },
+    {
+      "package": "project-quay",
+      "name": "project-quay",
       "version": "3.14.2",
       "keywords": [
         "open source",
@@ -40242,6 +40422,30 @@
     {
       "package": "project-quay",
       "name": "project-quay",
+      "version": "3.16.7",
+      "keywords": [
+        "open source",
+        "containers",
+        "registry"
+      ],
+      "description": "Opinionated deployment of Quay on Kubernetes.",
+      "channel": "stable-3.16"
+    },
+    {
+      "package": "project-quay",
+      "name": "project-quay",
+      "version": "3.16.8",
+      "keywords": [
+        "open source",
+        "containers",
+        "registry"
+      ],
+      "description": "Opinionated deployment of Quay on Kubernetes.",
+      "channel": "stable-3.16"
+    },
+    {
+      "package": "project-quay",
+      "name": "project-quay",
       "version": "3.17.0",
       "keywords": [
         "open source",
@@ -40326,6 +40530,18 @@
     {
       "package": "project-quay",
       "name": "project-quay",
+      "version": "3.17.7",
+      "keywords": [
+        "open source",
+        "containers",
+        "registry"
+      ],
+      "description": "Opinionated deployment of Quay on Kubernetes.",
+      "channel": "stable-3.17"
+    },
+    {
+      "package": "project-quay",
+      "name": "project-quay",
       "version": "3.18.1",
       "keywords": [
         "open source",
@@ -40339,6 +40555,18 @@
       "package": "project-quay",
       "name": "project-quay",
       "version": "3.18.2",
+      "keywords": [
+        "open source",
+        "containers",
+        "registry"
+      ],
+      "description": "Opinionated deployment of Quay on Kubernetes.",
+      "channel": "stable-3.18"
+    },
+    {
+      "package": "project-quay",
+      "name": "project-quay",
+      "version": "3.18.3",
       "keywords": [
         "open source",
         "containers",
@@ -40904,6 +41132,18 @@
       "package": "project-quay",
       "name": "project-quay",
       "version": "3.9.27",
+      "keywords": [
+        "open source",
+        "containers",
+        "registry"
+      ],
+      "description": "Opinionated deployment of Quay on Kubernetes.",
+      "channel": "stable-3.9"
+    },
+    {
+      "package": "project-quay",
+      "name": "project-quay",
+      "version": "3.9.28",
       "keywords": [
         "open source",
         "containers",
@@ -42724,6 +42964,12 @@
       "package": "self-node-remediation",
       "name": "self-node-remediation",
       "version": "0.13.0",
+      "channel": "stable"
+    },
+    {
+      "package": "self-node-remediation",
+      "name": "self-node-remediation",
+      "version": "0.13.1",
       "keywords": [
         "fencing",
         "remediation",
@@ -43698,6 +43944,12 @@
       "package": "storage-based-remediation",
       "name": "storage-based-remediation",
       "version": "0.3.0",
+      "channel": "stable"
+    },
+    {
+      "package": "storage-based-remediation",
+      "name": "storage-based-remediation",
+      "version": "0.3.1",
       "keywords": [
         "sbr",
         "storage",
@@ -44713,6 +44965,48 @@
       "package": "tls-compliance-operator",
       "name": "tls-compliance-operator",
       "version": "1.2.0",
+      "keywords": [
+        "TLS",
+        "security",
+        "compliance",
+        "certificates",
+        "post-quantum"
+      ],
+      "description": "Continuously discovers TLS endpoints and reports their protocol, certificate, and compliance status.",
+      "channel": "stable"
+    },
+    {
+      "package": "tls-compliance-operator",
+      "name": "tls-compliance-operator",
+      "version": "1.2.1",
+      "keywords": [
+        "TLS",
+        "security",
+        "compliance",
+        "certificates",
+        "post-quantum"
+      ],
+      "description": "Continuously discovers TLS endpoints and reports their protocol, certificate, and compliance status.",
+      "channel": "stable"
+    },
+    {
+      "package": "tls-compliance-operator",
+      "name": "tls-compliance-operator",
+      "version": "1.2.2",
+      "keywords": [
+        "TLS",
+        "security",
+        "compliance",
+        "certificates",
+        "post-quantum"
+      ],
+      "description": "Continuously discovers TLS endpoints and reports their protocol, certificate, and compliance status.",
+      "channel": "stable"
+    },
+    {
+      "package": "tls-compliance-operator",
+      "name": "tls-compliance-operator",
+      "version": "1.2.3",
       "keywords": [
         "TLS",
         "security",
@@ -46323,7 +46617,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 6008,
+  "count": 6045,
   "source": "opm",
-  "timestamp": "2026-12-04T08:21:08.154612"
+  "timestamp": "2026-12-10T08:25:29.023469"
 }

@@ -31,16 +31,6 @@
       ],
       "requires_gvks": []
     },
-    "node-healthcheck-operator": {
-      "requires_packages": [],
-      "requires_gvks": [
-        {
-          "group": "self-node-remediation.medik8s.io",
-          "kind": "SelfNodeRemediation",
-          "version": "v1alpha1"
-        }
-      ]
-    },
     "ocs-client-operator": {
       "requires_packages": [
         {
@@ -2531,5 +2521,5 @@
       "watcher-operator"
     ]
   },
-  "timestamp": "2026-12-04T08:14:17.515297"
+  "timestamp": "2026-12-10T08:19:04.080720"
 }
