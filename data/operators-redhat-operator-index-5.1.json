@@ -4795,6 +4795,40 @@
       "channel": "stable-2.7"
     },
     {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1797000820",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.7"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1797000836",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.7-cluster-scoped"
+    },
+    {
       "package": "ansible-cloud-addons-operator",
       "name": "ansible-cloud-addons-operator",
       "version": "2.5.0+0.1727240231",
@@ -9855,6 +9889,20 @@
     {
       "package": "datagrid",
       "name": "datagrid",
+      "version": "8.6.11",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Red Hat Data Grid clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "datagrid",
+      "name": "datagrid",
       "version": "8.6.2",
       "keywords": [
         "infinispan",
@@ -11087,6 +11135,19 @@
       "package": "eap",
       "name": "eap",
       "version": "3.2.28",
+      "keywords": [
+        "eap",
+        "java",
+        "open source",
+        "application runtime"
+      ],
+      "description": "Operator that creates and manages Java applications running on JBoss EAP.",
+      "channel": "stable"
+    },
+    {
+      "package": "eap",
+      "name": "eap",
+      "version": "3.2.29",
       "keywords": [
         "eap",
         "java",
@@ -12423,6 +12484,20 @@
     {
       "package": "logic-operator",
       "name": "logic-operator",
+      "version": "1.37.7",
+      "keywords": [
+        "sonataflow",
+        "cncf",
+        "serverless",
+        "serverlessworkflow",
+        "workflows"
+      ],
+      "description": "OpenShift Serverless Logic Kubernetes Operator for deploying workflow applications based on the CNCF Serverless Workflow specification",
+      "channel": "stable-1.37"
+    },
+    {
+      "package": "logic-operator",
+      "name": "logic-operator",
       "version": "1.38.0",
       "keywords": [
         "sonataflow",
@@ -12480,6 +12555,20 @@
       "package": "logic-operator",
       "name": "logic-operator",
       "version": "1.38.4",
+      "keywords": [
+        "sonataflow",
+        "cncf",
+        "serverless",
+        "serverlessworkflow",
+        "workflows"
+      ],
+      "description": "OpenShift Serverless Logic Kubernetes Operator for deploying workflow applications based on the CNCF Serverless Workflow specification",
+      "channel": "stable-1.38"
+    },
+    {
+      "package": "logic-operator",
+      "name": "logic-operator",
+      "version": "1.38.5",
       "keywords": [
         "sonataflow",
         "cncf",
@@ -13753,6 +13842,71 @@
       "channel": "alpha"
     },
     {
+      "package": "openshift-builds-operator",
+      "name": "openshift-builds-operator",
+      "version": "1.10.0",
+      "keywords": [
+        "build",
+        "shipwright",
+        "tekton",
+        "cicd"
+      ],
+      "description": "Builds for Red Hat OpenShift is a framework for building container images on Kubernetes.",
+      "channel": "builds-1.10"
+    },
+    {
+      "package": "openshift-builds-operator",
+      "name": "openshift-builds-operator",
+      "version": "1.9.0",
+      "keywords": [
+        "build",
+        "shipwright",
+        "tekton",
+        "cicd"
+      ],
+      "description": "Builds for Red Hat OpenShift is a framework for building container images on Kubernetes.",
+      "channel": "builds-1.9"
+    },
+    {
+      "package": "openshift-builds-operator",
+      "name": "openshift-builds-operator",
+      "version": "1.9.1",
+      "keywords": [
+        "build",
+        "shipwright",
+        "tekton",
+        "cicd"
+      ],
+      "description": "Builds for Red Hat OpenShift is a framework for building container images on Kubernetes.",
+      "channel": "builds-1.9"
+    },
+    {
+      "package": "openshift-builds-operator",
+      "name": "openshift-builds-operator",
+      "version": "1.9.2",
+      "keywords": [
+        "build",
+        "shipwright",
+        "tekton",
+        "cicd"
+      ],
+      "description": "Builds for Red Hat OpenShift is a framework for building container images on Kubernetes.",
+      "channel": "builds-1.9"
+    },
+    {
+      "package": "openshift-builds-operator",
+      "name": "openshift-builds-operator",
+      "version": "1.9.3",
+      "keywords": [
+        "build",
+        "shipwright",
+        "tekton",
+        "cicd"
+      ],
+      "description": "Builds for Red Hat OpenShift is a framework for building container images on Kubernetes.",
+      "channel": "builds-1.9"
+    },
+    {
       "package": "openshift-cert-manager-operator",
       "name": "openshift-cert-manager-operator",
       "version": "1.21.0",
@@ -13769,6 +13923,234 @@
       ],
       "description": "",
       "channel": "stable-v1"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.10.1-267",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.11.2-311",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.11.2-322",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.12.1-394",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.13.1-427",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.14.1-454",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.14.1-467",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.15.1-4",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.15.1-6",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.17.2-1",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.17.2-2",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.18.1-1",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.18.1-2",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.19.0-1",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.19.0-2",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.19.0-3",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.19.0-4",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.20.2-1",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.20.2-2",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
     },
     {
       "package": "openshift-external-secrets-operator",
@@ -15506,6 +15888,18 @@
       "package": "rhsso-operator",
       "name": "rhsso-operator",
       "version": "7.6.14-opr-001",
+      "keywords": [
+        "Keycloak",
+        "Identity",
+        "Access"
+      ],
+      "description": "An Operator for installing and managing Red Hat Single Sign-On",
+      "channel": "stable"
+    },
+    {
+      "package": "rhsso-operator",
+      "name": "rhsso-operator",
+      "version": "7.6.15-opr-001",
       "keywords": [
         "Keycloak",
         "Identity",
@@ -18617,7 +19011,7 @@
       "channel": "fast"
     }
   ],
-  "count": 1245,
+  "count": 1276,
   "source": "opm",
-  "timestamp": "2026-12-10T08:27:27.811592"
+  "timestamp": "2026-12-16T08:27:09.278446"
 }

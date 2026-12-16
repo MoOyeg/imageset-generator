@@ -749,6 +749,9 @@
     "fsx.services.k8s.aws/v1alpha1/Volume": [
       "ack-fsx-controller"
     ],
+    "fsx.services.k8s.aws/v1alpha1/Snapshot": [
+      "ack-fsx-controller"
+    ],
     "glue.services.k8s.aws/v1alpha1/Job": [
       "ack-glue-controller"
     ],
@@ -2614,6 +2617,9 @@
     "keycloak.hostzero.com/v1beta1/KeycloakUserCredential": [
       "hostzero-keycloak-operator"
     ],
+    "keycloak.hostzero.com/v1beta1/KeycloakRealmLocalization": [
+      "hostzero-keycloak-operator"
+    ],
     "hyperfoil.io/v1alpha2/Hyperfoil": [
       "hyperfoil-bundle"
     ],
@@ -4220,5 +4226,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-12-10T08:26:18.172769"
+  "timestamp": "2026-12-16T08:25:55.744395"
 }

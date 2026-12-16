@@ -743,6 +743,9 @@
     "externaldns.olm.openshift.io/v1beta1/ExternalDNS": [
       "external-dns-operator"
     ],
+    "secrets-management.openshift.io/v1alpha1/SecretsManagementConfig": [
+      "external-secrets-management-console-operator"
+    ],
     "fence-agents-remediation.medik8s.io/v1alpha1/FenceAgentsRemediation": [
       "fence-agents-remediation"
     ],
@@ -1418,6 +1421,9 @@
     "ramendr.openshift.io/v1alpha1/DRPolicy": [
       "odr-hub-operator"
     ],
+    "network.openperouter.io/v1alpha1/L2Trunk": [
+      "openperouter-operator"
+    ],
     "network.openperouter.io/v1alpha1/L2VNI": [
       "openperouter-operator"
     ],
@@ -1441,6 +1447,12 @@
     ],
     "network.openperouter.io/v1alpha1/Underlay": [
       "openperouter-operator"
+    ],
+    "operator.openshift.io/v1alpha1/OpenShiftBuild": [
+      "openshift-builds-operator"
+    ],
+    "operator.shipwright.io/v1alpha1/ShipwrightBuild": [
+      "openshift-builds-operator"
     ],
     "acme.cert-manager.io/v1/Challenge": [
       "openshift-cert-manager-operator"
@@ -2538,5 +2550,5 @@
       "volsync-product"
     ]
   },
-  "timestamp": "2026-12-10T08:26:40.749921"
+  "timestamp": "2026-12-16T08:26:19.574748"
 }

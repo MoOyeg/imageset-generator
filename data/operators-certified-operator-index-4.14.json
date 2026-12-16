@@ -423,7 +423,7 @@
     {
       "package": "app-insights-operator",
       "name": "app-insights-operator",
-      "version": "2.3.0",
+      "version": "2.4.1",
       "channel": "stable"
     },
     {
@@ -477,7 +477,7 @@
     {
       "package": "appsentinels-sslsniffer-operator",
       "name": "appsentinels-sslsniffer-operator",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "channel": "alpha"
     },
     {
@@ -946,6 +946,12 @@
       "package": "axera-operator",
       "name": "axera-operator",
       "version": "3.3.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.4.0",
       "channel": "alpha"
     },
     {
@@ -3343,6 +3349,12 @@
       "channel": "beta"
     },
     {
+      "package": "digitalai-deploy-operator",
+      "name": "digitalai-deploy-operator",
+      "version": "26.3.2-1",
+      "channel": "stable-v26.3"
+    },
+    {
       "package": "digitalai-release-operator",
       "name": "digitalai-release-operator",
       "version": "24.1.10",
@@ -3531,14 +3543,14 @@
     {
       "package": "digitalai-release-operator",
       "name": "digitalai-release-operator",
-      "version": "26.3.1-1",
-      "channel": "stable-v26.3"
+      "version": "26.3.3",
+      "channel": "beta"
     },
     {
       "package": "digitalai-release-operator",
       "name": "digitalai-release-operator",
-      "version": "26.3.3",
-      "channel": "beta"
+      "version": "26.3.3-1",
+      "channel": "stable-v26.3"
     },
     {
       "package": "docling-operator",
@@ -4222,6 +4234,18 @@
       "package": "gitlab-operator-kubernetes",
       "name": "gitlab-operator-kubernetes",
       "version": "3.6.3",
+      "channel": "stable"
+    },
+    {
+      "package": "gitlab-operator-kubernetes",
+      "name": "gitlab-operator-kubernetes",
+      "version": "3.6.4",
+      "channel": "stable"
+    },
+    {
+      "package": "gitlab-operator-kubernetes",
+      "name": "gitlab-operator-kubernetes",
+      "version": "3.6.5",
       "channel": "stable"
     },
     {
@@ -5547,6 +5571,12 @@
     {
       "package": "instana-agent-operator",
       "name": "instana-agent-operator",
+      "version": "2.2.24",
+      "channel": "stable"
+    },
+    {
+      "package": "instana-agent-operator",
+      "name": "instana-agent-operator",
       "version": "2.2.4",
       "channel": "stable"
     },
@@ -6826,12 +6856,12 @@
       "package": "kubeturbo-certified",
       "name": "kubeturbo-certified",
       "version": "8.21.50",
-      "channel": "beta"
+      "channel": "stable"
     },
     {
       "package": "kubeturbo-certified",
       "name": "kubeturbo-certified",
-      "version": "8.21.50-beta.1",
+      "version": "8.22.0-beta.1",
       "channel": "beta"
     },
     {
@@ -8163,6 +8193,12 @@
     {
       "package": "nvidia-maintenance-operator",
       "name": "nvidia-maintenance-operator",
+      "version": "26.10.1",
+      "channel": "stable"
+    },
+    {
+      "package": "nvidia-maintenance-operator",
+      "name": "nvidia-maintenance-operator",
       "version": "26.4.0",
       "channel": "stable"
     },
@@ -8247,7 +8283,7 @@
     {
       "package": "nxiq-operator-certified",
       "name": "nxiq-operator-certified",
-      "version": "1.204.5-1",
+      "version": "1.204.7-1",
       "channel": "stable"
     },
     {
@@ -8926,12 +8962,12 @@
       "package": "prometurbo-certified",
       "name": "prometurbo-certified",
       "version": "8.21.50",
-      "channel": "beta"
+      "channel": "stable"
     },
     {
       "package": "prometurbo-certified",
       "name": "prometurbo-certified",
-      "version": "8.21.50-beta.1",
+      "version": "8.22.0-beta.1",
       "channel": "beta"
     },
     {
@@ -9957,6 +9993,24 @@
     {
       "package": "scaleops-operator",
       "name": "scaleops-operator",
+      "version": "1.36.10",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
+      "version": "1.36.11",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
+      "version": "1.36.12",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
       "version": "1.36.2",
       "channel": "stable-v1"
     },
@@ -10090,6 +10144,18 @@
       "package": "sriov-fec",
       "name": "sriov-fec",
       "version": "2.12.2",
+      "channel": "stable"
+    },
+    {
+      "package": "sriov-fec",
+      "name": "sriov-fec",
+      "version": "2.13.0",
+      "channel": "stable"
+    },
+    {
+      "package": "sriov-fec",
+      "name": "sriov-fec",
+      "version": "2.13.1",
       "channel": "stable"
     },
     {
@@ -11025,6 +11091,12 @@
     {
       "package": "tawon-operator",
       "name": "tawon-operator",
+      "version": "3.2.0",
+      "channel": "candidate-v3"
+    },
+    {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
       "version": "3.2.0-rc1",
       "channel": "candidate-v3"
     },
@@ -11062,6 +11134,12 @@
       "package": "tawon-operator",
       "name": "tawon-operator",
       "version": "3.2.0-rc9",
+      "channel": "candidate-v3"
+    },
+    {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
+      "version": "3.2.1-rc.1",
       "channel": "candidate-v3"
     },
     {
@@ -12133,6 +12211,12 @@
       "channel": "stable"
     },
     {
+      "package": "vfunction-server-operator",
+      "name": "vfunction-server-operator",
+      "version": "5.1.2258",
+      "channel": "stable"
+    },
+    {
       "package": "victoriametrics-operator",
       "name": "victoriametrics-operator",
       "version": "0.68.2",
@@ -12271,6 +12355,12 @@
       "channel": "alpha"
     },
     {
+      "package": "visionone-containersecurity",
+      "name": "visionone-containersecurity",
+      "version": "3.5.9",
+      "channel": "alpha"
+    },
+    {
       "package": "wave",
       "name": "wave",
       "version": "3.5.0",
@@ -12385,7 +12475,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 2064,
+  "count": 2079,
   "source": "opm",
-  "timestamp": "2026-12-10T08:06:26.566892"
+  "timestamp": "2026-12-16T08:05:27.656545"
 }

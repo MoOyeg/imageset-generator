@@ -395,6 +395,15 @@
     "operator.aquasec.com/v1alpha1/AquaServer": [
       "aqua-operator-certified"
     ],
+    "ones.aviznetworks.com/v1alpha1/GPUAllocation": [
+      "aviz-operator"
+    ],
+    "ones.aviznetworks.com/v1alpha1/Tenant": [
+      "aviz-operator"
+    ],
+    "ones.aviznetworks.com/v1alpha1/VPCPeering": [
+      "aviz-operator"
+    ],
     "platform.axerasecurity.com/v1alpha1/Axera": [
       "axera-operator"
     ],
@@ -629,6 +638,57 @@
     ],
     "conjur.cyberark.com/v1/ConjurFollower": [
       "conjur-follower-operator"
+    ],
+    "couchbase.com/v2/CouchbaseAutoscaler": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseBackup": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseBackupRestore": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseBucket": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseCluster": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseCollection": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseCollectionGroup": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseEphemeralBucket": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseGroup": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseMemcachedBucket": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseMigrationReplication": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseReplication": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseRoleBinding": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseScope": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseScopeGroup": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseUser": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseEncryptionKey": [
+      "couchbase-enterprise-certified"
     ],
     "flink.apache.org/v1beta1/FlinkDeployment": [
       "cp-fko"
@@ -1059,10 +1119,10 @@
     "infra.hpe.com/v1alpha1/HPEServerProfileTemplate": [
       "hpeoneview-operator"
     ],
-    "csi.hitachi.com/v1/HSPC": [
+    "csi.hitachi.com/v1/GadPairAction": [
       "hspc-operator"
     ],
-    "csi.hitachi.com/v1/GadPairAction": [
+    "csi.hitachi.com/v1/HSPC": [
       "hspc-operator"
     ],
     "hulft.saison-technology.com/v1/Hulft": [
@@ -2088,6 +2148,51 @@
     "zookeeper.streamnative.io/v1alpha1/ZooKeeperCluster": [
       "sn-operator"
     ],
+    "backup.openeverest.io/v1alpha1/Backup": [
+      "solanica-platform"
+    ],
+    "backup.openeverest.io/v1alpha1/BackupClass": [
+      "solanica-platform"
+    ],
+    "backup.openeverest.io/v1alpha1/BackupImport": [
+      "solanica-platform"
+    ],
+    "backup.openeverest.io/v1alpha1/BackupStorage": [
+      "solanica-platform"
+    ],
+    "backup.openeverest.io/v1alpha1/BackupStorageClass": [
+      "solanica-platform"
+    ],
+    "backup.openeverest.io/v1alpha1/Restore": [
+      "solanica-platform"
+    ],
+    "core.openeverest.io/v1alpha1/ClusterInstancePreset": [
+      "solanica-platform"
+    ],
+    "core.openeverest.io/v1alpha1/Instance": [
+      "solanica-platform"
+    ],
+    "core.openeverest.io/v1alpha1/InstancePreset": [
+      "solanica-platform"
+    ],
+    "core.openeverest.io/v1alpha1/Provider": [
+      "solanica-platform"
+    ],
+    "extensions.openeverest.io/v1alpha1/InstalledExtension": [
+      "solanica-platform"
+    ],
+    "extensions.openeverest.io/v1alpha1/Plugin": [
+      "solanica-platform"
+    ],
+    "monitoring.openeverest.io/v1alpha1/MonitoringBinding": [
+      "solanica-platform"
+    ],
+    "monitoring.openeverest.io/v1alpha1/MonitoringClass": [
+      "solanica-platform"
+    ],
+    "monitoring.openeverest.io/v1alpha1/MonitoringDestination": [
+      "solanica-platform"
+    ],
     "enterprise.splunk.com/v4/ClusterManager": [
       "splunk-operator"
     ],
@@ -2734,5 +2839,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-12-10T08:25:08.975916"
+  "timestamp": "2026-12-16T08:24:49.839001"
 }

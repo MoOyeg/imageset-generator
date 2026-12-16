@@ -810,6 +810,9 @@
     "fsx.services.k8s.aws/v1alpha1/Volume": [
       "ack-fsx-controller"
     ],
+    "fsx.services.k8s.aws/v1alpha1/Snapshot": [
+      "ack-fsx-controller"
+    ],
     "glue.services.k8s.aws/v1alpha1/Job": [
       "ack-glue-controller"
     ],
@@ -1895,6 +1898,12 @@
     "clickhouse.com/v1alpha1/KeeperCluster": [
       "clickhouse-operator"
     ],
+    "clickhouse.com/v1alpha2/ClickHouseCluster": [
+      "clickhouse-operator"
+    ],
+    "clickhouse.com/v1alpha2/KeeperCluster": [
+      "clickhouse-operator"
+    ],
     "clustertemplate.openshift.io/v1alpha1/ClusterTemplate": [
       "cluster-aas-operator"
     ],
@@ -2955,6 +2964,9 @@
     "keycloak.hostzero.com/v1beta1/KeycloakUserCredential": [
       "hostzero-keycloak-operator"
     ],
+    "keycloak.hostzero.com/v1beta1/KeycloakRealmLocalization": [
+      "hostzero-keycloak-operator"
+    ],
     "hyperfoil.io/v1alpha2/Hyperfoil": [
       "hyperfoil-bundle"
     ],
@@ -3040,6 +3052,12 @@
       "jhipster-online-operator"
     ],
     "operator.jumpstarter.dev/v1alpha1/Jumpstarter": [
+      "jumpstarter-operator"
+    ],
+    "virtualtarget.jumpstarter.dev/v1alpha1/ExporterSet": [
+      "jumpstarter-operator"
+    ],
+    "virtualtarget.jumpstarter.dev/v1alpha1/VirtualTargetClass": [
       "jumpstarter-operator"
     ],
     "mlops.mlops.dev/v1alpha1/NotebookValidationJob": [
@@ -5425,5 +5443,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-12-10T08:25:30.260772"
+  "timestamp": "2026-12-16T08:25:08.139085"
 }

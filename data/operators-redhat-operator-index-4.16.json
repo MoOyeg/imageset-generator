@@ -2889,6 +2889,18 @@
     {
       "package": "ansible-automation-platform-operator",
       "name": "ansible-automation-platform-operator",
+      "version": "2.4.0+0.1796917445",
+      "channel": "stable-2.4"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.4.0+0.1796922635",
+      "channel": "stable-2.4-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
       "version": "2.5.0+0.1727240614",
       "channel": "stable-2.5"
     },
@@ -3400,6 +3412,18 @@
       "package": "ansible-automation-platform-operator",
       "name": "ansible-automation-platform-operator",
       "version": "2.5.0+0.1796073863",
+      "channel": "stable-2.5-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.5.0+0.1796915281",
+      "channel": "stable-2.5"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.5.0+0.1796915313",
       "channel": "stable-2.5-cluster-scoped"
     },
     {
@@ -4744,6 +4768,18 @@
       "package": "automation-orchestrator-operator",
       "name": "automation-orchestrator-operator",
       "version": "2026.8.1796351428",
+      "channel": "early-access"
+    },
+    {
+      "package": "automation-orchestrator-operator",
+      "name": "automation-orchestrator-operator",
+      "version": "2026.8.1796940708",
+      "channel": "stable"
+    },
+    {
+      "package": "automation-orchestrator-operator",
+      "name": "automation-orchestrator-operator",
+      "version": "2026.8.1797333181",
       "channel": "early-access"
     },
     {
@@ -8473,6 +8509,12 @@
       "channel": "stable"
     },
     {
+      "package": "costmanagement-metrics-operator",
+      "name": "costmanagement-metrics-operator",
+      "version": "4.5.2",
+      "channel": "stable"
+    },
+    {
       "package": "cryostat-operator",
       "name": "cryostat-operator",
       "version": "2.1.0",
@@ -9165,6 +9207,12 @@
     {
       "package": "datagrid",
       "name": "datagrid",
+      "version": "8.6.11",
+      "channel": "stable"
+    },
+    {
+      "package": "datagrid",
+      "name": "datagrid",
       "version": "8.6.2",
       "channel": "stable"
     },
@@ -9580,6 +9628,12 @@
       "package": "devspaces",
       "name": "devspaces",
       "version": "3.31.5",
+      "channel": "stable"
+    },
+    {
+      "package": "devspaces",
+      "name": "devspaces",
+      "version": "3.32.0",
       "channel": "stable"
     },
     {
@@ -10606,6 +10660,12 @@
       "package": "eap",
       "name": "eap",
       "version": "3.2.28",
+      "channel": "stable"
+    },
+    {
+      "package": "eap",
+      "name": "eap",
+      "version": "3.2.29",
       "channel": "stable"
     },
     {
@@ -14845,6 +14905,12 @@
       "channel": "4.16"
     },
     {
+      "package": "lifecycle-agent",
+      "name": "lifecycle-agent",
+      "version": "4.16.9",
+      "channel": "4.16"
+    },
+    {
       "package": "lightspeed-operator",
       "name": "lightspeed-operator",
       "version": "1.0.10",
@@ -15357,6 +15423,12 @@
     {
       "package": "logic-operator",
       "name": "logic-operator",
+      "version": "1.37.7",
+      "channel": "stable-1.37"
+    },
+    {
+      "package": "logic-operator",
+      "name": "logic-operator",
       "version": "1.38.0",
       "channel": "stable"
     },
@@ -15382,6 +15454,12 @@
       "package": "logic-operator",
       "name": "logic-operator",
       "version": "1.38.4",
+      "channel": "stable-1.38"
+    },
+    {
+      "package": "logic-operator",
+      "name": "logic-operator",
+      "version": "1.38.5",
       "channel": "stable-1.38"
     },
     {
@@ -17740,6 +17818,12 @@
       "package": "multiarch-tuning-operator",
       "name": "multiarch-tuning-operator",
       "version": "1.4.1",
+      "channel": "stable"
+    },
+    {
+      "package": "multiarch-tuning-operator",
+      "name": "multiarch-tuning-operator",
+      "version": "1.4.1+6ad7ae9",
       "channel": "stable"
     },
     {
@@ -22567,6 +22651,18 @@
       "channel": "stable"
     },
     {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.20.2-1",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.20.2-2",
+      "channel": "stable"
+    },
+    {
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
       "version": "1.10.0",
@@ -23037,6 +23133,12 @@
     {
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
+      "version": "1.20.14",
+      "channel": "gitops-1.20"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
       "version": "1.20.2",
       "channel": "gitops-1.20"
     },
@@ -23092,6 +23194,18 @@
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
       "version": "1.21.1",
+      "channel": "gitops-1.21"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
+      "version": "1.21.10",
+      "channel": "gitops-1.21"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
+      "version": "1.21.11",
       "channel": "gitops-1.21"
     },
     {
@@ -23176,6 +23290,18 @@
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
       "version": "1.22.5",
+      "channel": "gitops-1.22"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
+      "version": "1.22.6",
+      "channel": "gitops-1.22"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
+      "version": "1.22.7",
       "channel": "gitops-1.22"
     },
     {
@@ -24352,6 +24478,12 @@
       "package": "policy-controller-operator",
       "name": "policy-controller-operator",
       "version": "1.0.4",
+      "channel": "stable"
+    },
+    {
+      "package": "policy-controller-operator",
+      "name": "policy-controller-operator",
+      "version": "1.0.5",
       "channel": "stable"
     },
     {
@@ -28725,6 +28857,12 @@
     {
       "package": "rhacs-operator",
       "name": "rhacs-operator",
+      "version": "4.10.13",
+      "channel": "rhacs-4.10"
+    },
+    {
+      "package": "rhacs-operator",
+      "name": "rhacs-operator",
       "version": "4.10.2",
       "channel": "rhacs-4.10"
     },
@@ -28822,6 +28960,12 @@
       "package": "rhacs-operator",
       "name": "rhacs-operator",
       "version": "4.11.8",
+      "channel": "rhacs-4.11"
+    },
+    {
+      "package": "rhacs-operator",
+      "name": "rhacs-operator",
+      "version": "4.11.9",
       "channel": "rhacs-4.11"
     },
     {
@@ -29311,6 +29455,12 @@
       "channel": "rhacs-5.0"
     },
     {
+      "package": "rhacs-operator",
+      "name": "rhacs-operator",
+      "version": "5.0.2",
+      "channel": "rhacs-5.0"
+    },
+    {
       "package": "rhbk-operator",
       "name": "rhbk-operator",
       "version": "22.0.10-opr.1",
@@ -29673,6 +29823,12 @@
     {
       "package": "rhbk-operator",
       "name": "rhbk-operator",
+      "version": "26.4.19-opr.1",
+      "channel": "stable-v26"
+    },
+    {
+      "package": "rhbk-operator",
+      "name": "rhbk-operator",
       "version": "26.4.2-opr.1",
       "channel": "stable-v26"
     },
@@ -29710,6 +29866,12 @@
       "package": "rhbk-operator",
       "name": "rhbk-operator",
       "version": "26.4.9-opr.1",
+      "channel": "stable-v26"
+    },
+    {
+      "package": "rhbk-operator",
+      "name": "rhbk-operator",
+      "version": "26.6.10-opr.1",
       "channel": "stable-v26"
     },
     {
@@ -30387,6 +30549,12 @@
     {
       "package": "rhods-operator",
       "name": "rhods-operator",
+      "version": "2.25.14",
+      "channel": "alpha"
+    },
+    {
+      "package": "rhods-operator",
+      "name": "rhods-operator",
       "version": "2.25.2",
       "channel": "alpha"
     },
@@ -30880,6 +31048,12 @@
       "package": "rhsso-operator",
       "name": "rhsso-operator",
       "version": "7.6.14-opr-001",
+      "channel": "stable"
+    },
+    {
+      "package": "rhsso-operator",
+      "name": "rhsso-operator",
+      "version": "7.6.15-opr-001",
       "channel": "stable"
     },
     {
@@ -34299,6 +34473,12 @@
     {
       "package": "submariner",
       "name": "submariner",
+      "version": "0.24.3",
+      "channel": "stable-0.24"
+    },
+    {
+      "package": "submariner",
+      "name": "submariner",
       "version": "0.25.0",
       "channel": "stable-0.25"
     },
@@ -35545,7 +35725,7 @@
       "channel": "preview"
     }
   ],
-  "count": 5924,
+  "count": 5954,
   "source": "opm",
-  "timestamp": "2026-12-10T08:14:08.587992"
+  "timestamp": "2026-12-16T08:13:40.223939"
 }

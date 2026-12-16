@@ -266,6 +266,15 @@
     "operator.aquasec.com/v1alpha1/AquaServer": [
       "aqua-operator-certified"
     ],
+    "ones.aviznetworks.com/v1alpha1/GPUAllocation": [
+      "aviz-operator"
+    ],
+    "ones.aviznetworks.com/v1alpha1/Tenant": [
+      "aviz-operator"
+    ],
+    "ones.aviznetworks.com/v1alpha1/VPCPeering": [
+      "aviz-operator"
+    ],
     "platform.axerasecurity.com/v1alpha1/Axera": [
       "axera-operator"
     ],
@@ -1370,6 +1379,57 @@
     "storage.simplyblock.io/v1alpha2/VolumeGroupReplicationOps": [
       "simplyblock-operator"
     ],
+    "backup.openeverest.io/v1alpha1/Backup": [
+      "solanica-platform"
+    ],
+    "backup.openeverest.io/v1alpha1/BackupClass": [
+      "solanica-platform"
+    ],
+    "backup.openeverest.io/v1alpha1/BackupImport": [
+      "solanica-platform"
+    ],
+    "backup.openeverest.io/v1alpha1/BackupStorage": [
+      "solanica-platform"
+    ],
+    "backup.openeverest.io/v1alpha1/BackupStorageClass": [
+      "solanica-platform"
+    ],
+    "backup.openeverest.io/v1alpha1/Restore": [
+      "solanica-platform"
+    ],
+    "core.openeverest.io/v1alpha1/ClusterInstancePreset": [
+      "solanica-platform"
+    ],
+    "core.openeverest.io/v1alpha1/Instance": [
+      "solanica-platform"
+    ],
+    "core.openeverest.io/v1alpha1/InstancePreset": [
+      "solanica-platform"
+    ],
+    "core.openeverest.io/v1alpha1/Provider": [
+      "solanica-platform"
+    ],
+    "extensions.openeverest.io/v1alpha1/InstalledExtension": [
+      "solanica-platform"
+    ],
+    "extensions.openeverest.io/v1alpha1/Plugin": [
+      "solanica-platform"
+    ],
+    "monitoring.openeverest.io/v1alpha1/MonitoringBinding": [
+      "solanica-platform"
+    ],
+    "monitoring.openeverest.io/v1alpha1/MonitoringClass": [
+      "solanica-platform"
+    ],
+    "monitoring.openeverest.io/v1alpha1/MonitoringDestination": [
+      "solanica-platform"
+    ],
+    "spyre.ibm.com/v1alpha1/SpyreClusterPolicy": [
+      "spyre-operator"
+    ],
+    "spyre.ibm.com/v1alpha1/SpyreNodeState": [
+      "spyre-operator"
+    ],
     "sriovfec.intel.com/v1/SriovFecClusterConfig": [
       "sriov-fec"
     ],
@@ -1608,5 +1668,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-12-10T08:26:02.450684"
+  "timestamp": "2026-12-16T08:25:40.063564"
 }

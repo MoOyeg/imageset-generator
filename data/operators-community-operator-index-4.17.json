@@ -223,6 +223,12 @@
       "package": "ack-acm-controller",
       "name": "ack-acm-controller",
       "version": "1.12.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-acm-controller",
+      "name": "ack-acm-controller",
+      "version": "1.13.0",
       "keywords": [
         "acm",
         "aws",
@@ -523,6 +529,19 @@
     {
       "package": "ack-acmpca-controller",
       "name": "ack-acmpca-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "acmpca",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS ACM PCA controller is a service controller for managing ACM PCA resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-acmpca-controller",
+      "name": "ack-acmpca-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -608,13 +627,6 @@
       "package": "ack-acmpca-controller",
       "name": "ack-acmpca-controller",
       "version": "1.9.0",
-      "keywords": [
-        "acmpca",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS ACM PCA controller is a service controller for managing ACM PCA resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -699,6 +711,12 @@
       "package": "ack-apigateway-controller",
       "name": "ack-apigateway-controller",
       "version": "1.12.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-apigateway-controller",
+      "name": "ack-apigateway-controller",
+      "version": "1.13.0",
       "keywords": [
         "apigateway",
         "aws",
@@ -1083,6 +1101,19 @@
     {
       "package": "ack-apigatewayv2-controller",
       "name": "ack-apigatewayv2-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "apigatewayv2",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS API Gateway v2 controller is a service controller for managing API Gateway v2 resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-apigatewayv2-controller",
+      "name": "ack-apigatewayv2-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -1168,13 +1199,6 @@
       "package": "ack-apigatewayv2-controller",
       "name": "ack-apigatewayv2-controller",
       "version": "1.9.0",
-      "keywords": [
-        "apigatewayv2",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS API Gateway v2 controller is a service controller for managing API Gateway v2 resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -1433,6 +1457,12 @@
       "package": "ack-applicationautoscaling-controller",
       "name": "ack-applicationautoscaling-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-applicationautoscaling-controller",
+      "name": "ack-applicationautoscaling-controller",
+      "version": "1.11.0",
       "keywords": [
         "applicationautoscaling",
         "aws",
@@ -1656,6 +1686,12 @@
       "package": "ack-athena-controller",
       "name": "ack-athena-controller",
       "version": "1.11.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-athena-controller",
+      "name": "ack-athena-controller",
+      "version": "1.12.0",
       "keywords": [
         "athena",
         "aws",
@@ -2194,6 +2230,12 @@
       "package": "ack-bedrockagent-controller",
       "name": "ack-bedrockagent-controller",
       "version": "1.7.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-bedrockagent-controller",
+      "name": "ack-bedrockagent-controller",
+      "version": "1.8.0",
       "keywords": [
         "bedrockagent",
         "aws",
@@ -2321,6 +2363,12 @@
       "package": "ack-bedrockagentcorecontrol-controller",
       "name": "ack-bedrockagentcorecontrol-controller",
       "version": "1.21.2",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-bedrockagentcorecontrol-controller",
+      "name": "ack-bedrockagentcorecontrol-controller",
+      "version": "1.22.0",
       "keywords": [
         "bedrockagentcorecontrol",
         "aws",
@@ -2556,6 +2604,12 @@
       "package": "ack-cloudfront-controller",
       "name": "ack-cloudfront-controller",
       "version": "1.11.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-cloudfront-controller",
+      "name": "ack-cloudfront-controller",
+      "version": "1.12.0",
       "keywords": [
         "cloudfront",
         "aws",
@@ -3074,6 +3128,18 @@
       "package": "ack-cloudwatch-controller",
       "name": "ack-cloudwatch-controller",
       "version": "1.12.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-cloudwatch-controller",
+      "name": "ack-cloudwatch-controller",
+      "version": "1.13.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-cloudwatch-controller",
+      "name": "ack-cloudwatch-controller",
+      "version": "1.13.1",
       "keywords": [
         "cloudwatch",
         "aws",
@@ -3484,6 +3550,12 @@
       "package": "ack-codeartifact-controller",
       "name": "ack-codeartifact-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-codeartifact-controller",
+      "name": "ack-codeartifact-controller",
+      "version": "1.11.0",
       "keywords": [
         "codeartifact",
         "aws",
@@ -3756,6 +3828,12 @@
       "package": "ack-dms-controller",
       "name": "ack-dms-controller",
       "version": "0.5.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-dms-controller",
+      "name": "ack-dms-controller",
+      "version": "0.6.0",
       "keywords": [
         "dms",
         "aws",
@@ -3877,6 +3955,12 @@
       "package": "ack-documentdb-controller",
       "name": "ack-documentdb-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-documentdb-controller",
+      "name": "ack-documentdb-controller",
+      "version": "1.11.0",
       "keywords": [
         "documentdb",
         "aws",
@@ -5086,6 +5170,18 @@
       "package": "ack-ec2-controller",
       "name": "ack-ec2-controller",
       "version": "1.26.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ec2-controller",
+      "name": "ack-ec2-controller",
+      "version": "1.27.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ec2-controller",
+      "name": "ack-ec2-controller",
+      "version": "1.27.2",
       "keywords": [
         "ec2",
         "aws",
@@ -5615,6 +5711,12 @@
       "package": "ack-ecr-controller",
       "name": "ack-ecr-controller",
       "version": "1.12.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ecr-controller",
+      "name": "ack-ecr-controller",
+      "version": "1.13.0",
       "keywords": [
         "ecr",
         "aws",
@@ -5971,6 +6073,12 @@
       "package": "ack-ecs-controller",
       "name": "ack-ecs-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ecs-controller",
+      "name": "ack-ecs-controller",
+      "version": "1.11.0",
       "keywords": [
         "ecs",
         "aws",
@@ -6777,6 +6885,12 @@
       "package": "ack-eks-controller",
       "name": "ack-eks-controller",
       "version": "1.28.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-eks-controller",
+      "name": "ack-eks-controller",
+      "version": "1.29.0",
       "keywords": [
         "eks",
         "aws",
@@ -7282,6 +7396,12 @@
       "package": "ack-elasticache-controller",
       "name": "ack-elasticache-controller",
       "version": "1.13.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-elasticache-controller",
+      "name": "ack-elasticache-controller",
+      "version": "1.14.0",
       "keywords": [
         "elasticache",
         "aws",
@@ -7601,6 +7721,12 @@
       "package": "ack-elbv2-controller",
       "name": "ack-elbv2-controller",
       "version": "1.12.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-elbv2-controller",
+      "name": "ack-elbv2-controller",
+      "version": "1.13.0",
       "keywords": [
         "elbv2",
         "aws",
@@ -7746,6 +7872,12 @@
       "package": "ack-emr-controller",
       "name": "ack-emr-controller",
       "version": "0.5.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-emr-controller",
+      "name": "ack-emr-controller",
+      "version": "0.6.0",
       "keywords": [
         "emr",
         "aws",
@@ -7951,6 +8083,12 @@
       "package": "ack-emrcontainers-controller",
       "name": "ack-emrcontainers-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-emrcontainers-controller",
+      "name": "ack-emrcontainers-controller",
+      "version": "1.11.0",
       "keywords": [
         "emrcontainers",
         "aws",
@@ -8114,6 +8252,12 @@
       "package": "ack-emrserverless-controller",
       "name": "ack-emrserverless-controller",
       "version": "1.5.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-emrserverless-controller",
+      "name": "ack-emrserverless-controller",
+      "version": "1.6.0",
       "keywords": [
         "emrserverless",
         "aws",
@@ -8313,6 +8457,12 @@
       "package": "ack-eventbridge-controller",
       "name": "ack-eventbridge-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-eventbridge-controller",
+      "name": "ack-eventbridge-controller",
+      "version": "1.11.0",
       "keywords": [
         "eventbridge",
         "aws",
@@ -8433,6 +8583,19 @@
     {
       "package": "ack-firehose-controller",
       "name": "ack-firehose-controller",
+      "version": "0.10.0",
+      "keywords": [
+        "firehose",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS Firehose controller is a service controller for managing Firehose resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-firehose-controller",
+      "name": "ack-firehose-controller",
       "version": "0.2.0",
       "channel": "alpha"
     },
@@ -8518,13 +8681,6 @@
       "package": "ack-firehose-controller",
       "name": "ack-firehose-controller",
       "version": "0.8.1",
-      "keywords": [
-        "firehose",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS Firehose controller is a service controller for managing Firehose resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -8688,6 +8844,12 @@
       "package": "ack-glue-controller",
       "name": "ack-glue-controller",
       "version": "1.6.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-glue-controller",
+      "name": "ack-glue-controller",
+      "version": "1.7.0",
       "keywords": [
         "glue",
         "aws",
@@ -9716,6 +9878,19 @@
     {
       "package": "ack-keyspaces-controller",
       "name": "ack-keyspaces-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "keyspaces",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS Keyspaces controller is a service controller for managing Keyspaces resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-keyspaces-controller",
+      "name": "ack-keyspaces-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -9795,13 +9970,6 @@
       "package": "ack-keyspaces-controller",
       "name": "ack-keyspaces-controller",
       "version": "1.9.0",
-      "keywords": [
-        "keyspaces",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS Keyspaces controller is a service controller for managing Keyspaces resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -10084,6 +10252,12 @@
       "package": "ack-kinesis-controller",
       "name": "ack-kinesis-controller",
       "version": "1.8.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-kinesis-controller",
+      "name": "ack-kinesis-controller",
+      "version": "1.9.0",
       "keywords": [
         "kinesis",
         "aws",
@@ -10487,6 +10661,12 @@
       "package": "ack-kms-controller",
       "name": "ack-kms-controller",
       "version": "1.8.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-kms-controller",
+      "name": "ack-kms-controller",
+      "version": "1.9.0",
       "keywords": [
         "kms",
         "aws",
@@ -11747,6 +11927,12 @@
       "package": "ack-mwaaserverless-controller",
       "name": "ack-mwaaserverless-controller",
       "version": "0.4.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-mwaaserverless-controller",
+      "name": "ack-mwaaserverless-controller",
+      "version": "0.5.0",
       "keywords": [
         "mwaaserverless",
         "aws",
@@ -12350,6 +12536,12 @@
       "package": "ack-opensearchservice-controller",
       "name": "ack-opensearchservice-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-opensearchservice-controller",
+      "name": "ack-opensearchservice-controller",
+      "version": "1.11.0",
       "keywords": [
         "opensearchservice",
         "aws",
@@ -13344,6 +13536,12 @@
       "package": "ack-quicksight-controller",
       "name": "ack-quicksight-controller",
       "version": "1.4.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-quicksight-controller",
+      "name": "ack-quicksight-controller",
+      "version": "1.5.0",
       "keywords": [
         "quicksight",
         "aws",
@@ -15694,6 +15892,12 @@
       "package": "ack-s3vectors-controller",
       "name": "ack-s3vectors-controller",
       "version": "1.5.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-s3vectors-controller",
+      "name": "ack-s3vectors-controller",
+      "version": "1.6.0",
       "keywords": [
         "s3vectors",
         "aws",
@@ -15821,6 +16025,18 @@
       "package": "ack-sagemaker-controller",
       "name": "ack-sagemaker-controller",
       "version": "1.13.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-sagemaker-controller",
+      "name": "ack-sagemaker-controller",
+      "version": "1.14.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-sagemaker-controller",
+      "name": "ack-sagemaker-controller",
+      "version": "1.15.1",
       "keywords": [
         "sagemaker",
         "aws",
@@ -16501,6 +16717,12 @@
       "package": "ack-ses-controller",
       "name": "ack-ses-controller",
       "version": "1.8.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ses-controller",
+      "name": "ack-ses-controller",
+      "version": "1.9.0",
       "keywords": [
         "ses",
         "aws",
@@ -17542,6 +17764,12 @@
       "package": "ack-sqs-controller",
       "name": "ack-sqs-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-sqs-controller",
+      "name": "ack-sqs-controller",
+      "version": "1.11.0",
       "keywords": [
         "sqs",
         "aws",
@@ -17994,6 +18222,12 @@
       "package": "ack-wafv2-controller",
       "name": "ack-wafv2-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-wafv2-controller",
+      "name": "ack-wafv2-controller",
+      "version": "1.11.0",
       "keywords": [
         "wafv2",
         "aws",
@@ -21488,6 +21722,21 @@
       "keywords": [
         "clickhouse",
         "database"
+      ],
+      "description": "The Kubernetes Operator for ClickHouse\u00ae.",
+      "channel": "fast-v0"
+    },
+    {
+      "package": "clickhouse-operator",
+      "name": "clickhouse-operator",
+      "version": "0.0.9",
+      "keywords": [
+        "clickhouse",
+        "database",
+        "keeper",
+        "olap",
+        "analytics",
+        "sql"
       ],
       "description": "The Kubernetes Operator for ClickHouse\u00ae.",
       "channel": "fast-v0"
@@ -25761,6 +26010,12 @@
       "package": "flux-operator",
       "name": "flux-operator",
       "version": "0.64.1",
+      "channel": "stable"
+    },
+    {
+      "package": "flux-operator",
+      "name": "flux-operator",
+      "version": "0.65.0",
       "keywords": [
         "flux",
         "fluxcd",
@@ -26403,6 +26658,12 @@
       "package": "gitlab-operator-kubernetes",
       "name": "gitlab-operator-kubernetes",
       "version": "3.6.4",
+      "channel": "stable"
+    },
+    {
+      "package": "gitlab-operator-kubernetes",
+      "name": "gitlab-operator-kubernetes",
+      "version": "3.6.5",
       "keywords": [
         "GitLab",
         "DevOps",
@@ -28568,6 +28829,12 @@
       "package": "hostzero-keycloak-operator",
       "name": "hostzero-keycloak-operator",
       "version": "0.15.0",
+      "channel": "stable"
+    },
+    {
+      "package": "hostzero-keycloak-operator",
+      "name": "hostzero-keycloak-operator",
+      "version": "0.16.0",
       "keywords": [
         "keycloak",
         "identity",
@@ -29435,6 +29702,20 @@
       "package": "infinispan",
       "name": "infinispan",
       "version": "2.5.2",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Infinispan clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "infinispan",
+      "name": "infinispan",
+      "version": "2.5.20",
       "keywords": [
         "infinispan",
         "key value",
@@ -31046,6 +31327,12 @@
       "package": "keycloak-operator",
       "name": "keycloak-operator",
       "version": "26.8.2",
+      "channel": "fast"
+    },
+    {
+      "package": "keycloak-operator",
+      "name": "keycloak-operator",
+      "version": "26.8.3",
       "keywords": [
         "Keycloak",
         "Identity",
@@ -31891,6 +32178,19 @@
       "package": "koku-metrics-operator",
       "name": "koku-metrics-operator",
       "version": "4.5.0",
+      "keywords": [
+        "cost",
+        "management",
+        "usage",
+        "monitor"
+      ],
+      "description": "A Golang-based OpenShift Operator that generates and uploads OpenShift usage metrics to cost management.",
+      "channel": "alpha"
+    },
+    {
+      "package": "koku-metrics-operator",
+      "name": "koku-metrics-operator",
+      "version": "4.6.0",
       "keywords": [
         "cost",
         "management",
@@ -34074,6 +34374,12 @@
       "package": "marin3r",
       "name": "marin3r",
       "version": "0.13.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "marin3r",
+      "name": "marin3r",
+      "version": "0.13.6",
       "keywords": [
         "envoy",
         "discovery",
@@ -38641,6 +38947,32 @@
     {
       "package": "patterns-operator",
       "name": "patterns-operator",
+      "version": "0.0.84",
+      "keywords": [
+        "Validated",
+        "Pattern",
+        "Blueprint",
+        "Architecture"
+      ],
+      "description": "An operator to deploy and manage architecture patterns from https://validatedpatterns.io. \\nThis operator collects some Analytics like cluster version, cloud type, etc. To disable this\\nadd \"ANALYTICS: false\" to the environment variables in the subscription.",
+      "channel": "fast"
+    },
+    {
+      "package": "patterns-operator",
+      "name": "patterns-operator",
+      "version": "0.0.85",
+      "keywords": [
+        "Validated",
+        "Pattern",
+        "Blueprint",
+        "Architecture"
+      ],
+      "description": "An operator to deploy and manage architecture patterns from https://validatedpatterns.io. \\nThis operator collects some Analytics like cluster version, cloud type, etc. To disable this\\nadd \"ANALYTICS: false\" to the environment variables in the subscription.",
+      "channel": "fast"
+    },
+    {
+      "package": "patterns-operator",
+      "name": "patterns-operator",
       "version": "0.0.9",
       "keywords": [
         "Validated",
@@ -39757,6 +40089,18 @@
       "package": "project-quay",
       "name": "project-quay",
       "version": "3.12.24",
+      "keywords": [
+        "open source",
+        "containers",
+        "registry"
+      ],
+      "description": "Opinionated deployment of Quay on Kubernetes.",
+      "channel": "stable-3.12"
+    },
+    {
+      "package": "project-quay",
+      "name": "project-quay",
+      "version": "3.12.25",
       "keywords": [
         "open source",
         "containers",
@@ -45098,6 +45442,23 @@
       "channel": "strimzi-1.3.x"
     },
     {
+      "package": "strimzi-kafka-operator",
+      "name": "strimzi-kafka-operator",
+      "version": "1.4.0-0",
+      "keywords": [
+        "kafka",
+        "messaging",
+        "kafka-connect",
+        "kafka-streams",
+        "data-streaming",
+        "data-streams",
+        "streaming",
+        "streams"
+      ],
+      "description": "Strimzi provides a way to run an Apache Kafka cluster on Kubernetes or OpenShift in various deployment configurations.",
+      "channel": "strimzi-1.4.x"
+    },
+    {
       "package": "susql-operator",
       "name": "susql-operator",
       "version": "0.0.34",
@@ -47283,7 +47644,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 6245,
+  "count": 6296,
   "source": "opm",
-  "timestamp": "2026-12-10T08:18:09.117893"
+  "timestamp": "2026-12-16T08:17:44.085834"
 }

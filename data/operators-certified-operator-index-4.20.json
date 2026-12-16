@@ -178,6 +178,32 @@
     {
       "package": "airlock-microgateway",
       "name": "airlock-microgateway",
+      "version": "5.0.13",
+      "keywords": [
+        "Gateway API",
+        "WAF",
+        "Web Application Firewall",
+        "WAAP",
+        "Web Application and API protection",
+        "OWASP",
+        "Airlock",
+        "Microgateway",
+        "Security",
+        "Filtering",
+        "DevSecOps",
+        "shift left",
+        "control plane",
+        "Operator",
+        "Token exchange",
+        "OIDC",
+        "JWT"
+      ],
+      "description": "Airlock Microgateway is a Kubernetes native WAAP (Web Application and API Protection) solution to protect microservices.",
+      "channel": "5.0"
+    },
+    {
+      "package": "airlock-microgateway",
+      "name": "airlock-microgateway",
       "version": "5.0.2",
       "keywords": [
         "Gateway API",
@@ -387,6 +413,32 @@
       "package": "airlock-microgateway",
       "name": "airlock-microgateway",
       "version": "5.1.1",
+      "keywords": [
+        "Gateway API",
+        "WAF",
+        "Web Application Firewall",
+        "WAAP",
+        "Web Application and API protection",
+        "OWASP",
+        "Airlock",
+        "Microgateway",
+        "Security",
+        "Filtering",
+        "DevSecOps",
+        "shift left",
+        "control plane",
+        "Operator",
+        "Token exchange",
+        "OIDC",
+        "JWT"
+      ],
+      "description": "Airlock Microgateway is a Kubernetes native WAAP (Web Application and API Protection) solution to protect microservices.",
+      "channel": "5.1"
+    },
+    {
+      "package": "airlock-microgateway",
+      "name": "airlock-microgateway",
+      "version": "5.1.10",
       "keywords": [
         "Gateway API",
         "WAF",
@@ -699,6 +751,32 @@
       "package": "airlock-microgateway",
       "name": "airlock-microgateway",
       "version": "5.2.3",
+      "keywords": [
+        "Gateway API",
+        "WAF",
+        "Web Application Firewall",
+        "WAAP",
+        "Web Application and API protection",
+        "OWASP",
+        "Airlock",
+        "Microgateway",
+        "Security",
+        "Filtering",
+        "DevSecOps",
+        "shift left",
+        "control plane",
+        "Operator",
+        "Token exchange",
+        "OIDC",
+        "JWT"
+      ],
+      "description": "Airlock Microgateway is a Kubernetes native WAAP (Web Application and API Protection) solution to protect microservices.",
+      "channel": "5.2"
+    },
+    {
+      "package": "airlock-microgateway",
+      "name": "airlock-microgateway",
+      "version": "5.2.4",
       "keywords": [
         "Gateway API",
         "WAF",
@@ -1081,7 +1159,7 @@
     {
       "package": "app-insights-operator",
       "name": "app-insights-operator",
-      "version": "2.3.0",
+      "version": "2.4.1",
       "keywords": [
         "developer tools",
         "insights",
@@ -1171,7 +1249,7 @@
     {
       "package": "appsentinels-sslsniffer-operator",
       "name": "appsentinels-sslsniffer-operator",
-      "version": "0.0.3",
+      "version": "0.0.4",
       "keywords": [
         "ebpf",
         "ssl",
@@ -1314,6 +1392,20 @@
       ],
       "description": "The Aqua Security Operator runs within a Openshift cluster and provides a means to deploy and manage Aqua Security cluster and components.",
       "channel": "2022.4"
+    },
+    {
+      "package": "aviz-operator",
+      "name": "aviz-operator",
+      "version": "0.1.0",
+      "keywords": [
+        "ones",
+        "spectrum-x",
+        "networking",
+        "gpu",
+        "tenant"
+      ],
+      "description": "",
+      "channel": "alpha"
     },
     {
       "package": "axera-operator",
@@ -2228,6 +2320,22 @@
       "channel": "alpha"
     },
     {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.4.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
       "package": "cass-operator",
       "name": "cass-operator",
       "version": "1.23.2",
@@ -2724,13 +2832,6 @@
       "package": "cisco-intersight",
       "name": "cisco-intersight",
       "version": "2.0.0",
-      "keywords": [
-        "Cisco",
-        "Intersight",
-        "ConsolePlugin",
-        "UCS"
-      ],
-      "description": "",
       "channel": "stable"
     },
     {
@@ -3936,6 +4037,22 @@
     {
       "package": "cloud-native-postgresql",
       "name": "cloud-native-postgresql",
+      "version": "1.28.7",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "cloudnativepg",
+        "cloudnative-pg",
+        "cnp"
+      ],
+      "description": "EDB Postgres for Kubernetes is an operator designed to manage highly available PostgreSQL databases with a primary/standby architecture on any supported Kubernetes cluster.",
+      "channel": "stable"
+    },
+    {
+      "package": "cloud-native-postgresql",
+      "name": "cloud-native-postgresql",
       "version": "1.29.0",
       "keywords": [
         "postgresql",
@@ -4076,6 +4193,38 @@
       ],
       "description": "EDB Postgres for Kubernetes is an operator designed to manage highly available PostgreSQL databases with a primary/standby architecture on any supported Kubernetes cluster.",
       "channel": "fast"
+    },
+    {
+      "package": "cloud-native-postgresql",
+      "name": "cloud-native-postgresql",
+      "version": "1.30.3",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "cloudnativepg",
+        "cloudnative-pg",
+        "cnp"
+      ],
+      "description": "EDB Postgres for Kubernetes is an operator designed to manage highly available PostgreSQL databases with a primary/standby architecture on any supported Kubernetes cluster.",
+      "channel": "fast"
+    },
+    {
+      "package": "cloud-native-postgresql",
+      "name": "cloud-native-postgresql",
+      "version": "1.31.0",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "cloudnativepg",
+        "cloudnative-pg",
+        "cnp"
+      ],
+      "description": "EDB Postgres for Kubernetes is an operator designed to manage highly available PostgreSQL databases with a primary/standby architecture on any supported Kubernetes cluster.",
+      "channel": "candidate"
     },
     {
       "package": "cloud-native-postgresql",
@@ -4616,6 +4765,38 @@
       ],
       "description": "CloudNativePG is an open source operator designed to manage highly available PostgreSQL databases with a primary/standby architecture on any supported Kubernetes cluster.",
       "channel": "stable-v1"
+    },
+    {
+      "package": "cloudnative-pg",
+      "name": "cloudnative-pg",
+      "version": "1.30.3",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "cloudnativepg",
+        "cloudnative-pg",
+        "cnpg"
+      ],
+      "description": "CloudNativePG is an open source operator designed to manage highly available PostgreSQL databases with a primary/standby architecture on any supported Kubernetes cluster.",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "cloudnative-pg",
+      "name": "cloudnative-pg",
+      "version": "1.31.0",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "cloudnativepg",
+        "cloudnative-pg",
+        "cnpg"
+      ],
+      "description": "CloudNativePG is an open source operator designed to manage highly available PostgreSQL databases with a primary/standby architecture on any supported Kubernetes cluster.",
+      "channel": "candidate"
     },
     {
       "package": "cloudnative-pg",
@@ -6639,6 +6820,19 @@
       "channel": "beta"
     },
     {
+      "package": "digitalai-deploy-operator",
+      "name": "digitalai-deploy-operator",
+      "version": "26.3.2-1",
+      "keywords": [
+        "digitalai",
+        "digital.ai",
+        "deploy",
+        "devops"
+      ],
+      "description": "Digital.ai Deploy enables organizations to achieve fast, secure, and reliable deployments to hybrid infrastructure \u2014 including containers, private and public clouds, middleware, and mainframe.",
+      "channel": "stable-v26.3"
+    },
+    {
       "package": "digitalai-release-operator",
       "name": "digitalai-release-operator",
       "version": "24.1.10",
@@ -6749,20 +6943,6 @@
     {
       "package": "digitalai-release-operator",
       "name": "digitalai-release-operator",
-      "version": "26.3.1-1",
-      "keywords": [
-        "digitalai-release-operator",
-        "digitalai",
-        "digital.ai",
-        "release",
-        "devops"
-      ],
-      "description": "Digital.ai Release empowers developer teams to seamlessly release and deploy software on a large scale across hybrid environments, all while ensuring that compliance and security requirements are effectively in place.",
-      "channel": "stable-v26.3"
-    },
-    {
-      "package": "digitalai-release-operator",
-      "name": "digitalai-release-operator",
       "version": "26.3.3",
       "keywords": [
         "digitalai-release-operator",
@@ -6773,6 +6953,20 @@
       ],
       "description": "Digital.ai Release empowers developer teams to seamlessly release and deploy software on a large scale across hybrid environments, all while ensuring that compliance and security requirements are effectively in place.",
       "channel": "beta"
+    },
+    {
+      "package": "digitalai-release-operator",
+      "name": "digitalai-release-operator",
+      "version": "26.3.3-1",
+      "keywords": [
+        "digitalai-release-operator",
+        "digitalai",
+        "digital.ai",
+        "release",
+        "devops"
+      ],
+      "description": "Digital.ai Release empowers developer teams to seamlessly release and deploy software on a large scale across hybrid environments, all while ensuring that compliance and security requirements are effectively in place.",
+      "channel": "stable-v26.3"
     },
     {
       "package": "docling-operator",
@@ -7052,6 +7246,18 @@
       "channel": "7.0"
     },
     {
+      "package": "eda-k8s-operator",
+      "name": "eda-k8s-operator",
+      "version": "8.0.0",
+      "keywords": [
+        "EDA Connect",
+        "K8s Controller",
+        "EDA K8s Controller Operator"
+      ],
+      "description": "",
+      "channel": "8.0"
+    },
+    {
       "package": "edb-hcp-operator",
       "name": "edb-hcp-operator",
       "version": "1.3.10",
@@ -7210,6 +7416,19 @@
     {
       "package": "edb-hcp-operator",
       "name": "edb-hcp-operator",
+      "version": "2.4.0",
+      "keywords": [
+        "Postgres",
+        "Database",
+        "DBaaS",
+        "EDB Postgres AI"
+      ],
+      "description": "Unify transactional, analytical, and AI workloads and bring cloud agility to your hybrid data infrastructure.",
+      "channel": "stable"
+    },
+    {
+      "package": "edb-hcp-operator",
+      "name": "edb-hcp-operator",
       "version": "2026.1.0",
       "keywords": [
         "Postgres",
@@ -7324,6 +7543,28 @@
       ],
       "description": "The EDB Postgres\u00ae AI Plugin for CloudNativePG\u2122 is a CloudNativePG Interface (CNPG-I) implementation that extends the functionality of the CloudNativePG operator to enable EDB premium features for Postgres on Kubernetes..",
       "channel": "preview"
+    },
+    {
+      "package": "edb-plugin-for-cnpg",
+      "name": "edb-plugin-for-cnpg",
+      "version": "0.1.0",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "cloudnativepg",
+        "cloudnative-pg",
+        "cnp",
+        "edb",
+        "enterprisedb",
+        "edb-plugin",
+        "edb-plugin-for-cnpg",
+        "tde",
+        "transparentdataencryption"
+      ],
+      "description": "The EDB Postgres\u00ae AI Plugin for CloudNativePG\u2122 is a CloudNativePG Interface (CNPG-I) implementation that extends the functionality of the CloudNativePG operator with enterprise features developed by EDB to improve your Postgres on Kubernetes experience.",
+      "channel": "stable"
     },
     {
       "package": "eginnovations-operator",
@@ -7807,6 +8048,20 @@
     {
       "package": "f5-ai-security-operator",
       "name": "f5-ai-security-operator",
+      "version": "0.20.0",
+      "keywords": [
+        "ai",
+        "security",
+        "guardrails",
+        "red-team",
+        "remediate"
+      ],
+      "description": "Seamless upgrades of AI security guardrails, content moderation, vulnerability scanning, and adversarial testing for applications",
+      "channel": "stable"
+    },
+    {
+      "package": "f5-ai-security-operator",
+      "name": "f5-ai-security-operator",
       "version": "0.4.3",
       "keywords": [
         "ai",
@@ -8105,15 +8360,6 @@
       "package": "fujitsu-enterprise-postgres-operator",
       "name": "fujitsu-enterprise-postgres-operator",
       "version": "8.3.7",
-      "keywords": [
-        "postgres",
-        "postgresql",
-        "database",
-        "sql",
-        "Fujitsu",
-        "fep"
-      ],
-      "description": "OpenShift Operator for Fujitsu Enterprise Postgres",
       "channel": "stable"
     },
     {
@@ -8287,6 +8533,34 @@
       "channel": "stable"
     },
     {
+      "package": "gitlab-operator-kubernetes",
+      "name": "gitlab-operator-kubernetes",
+      "version": "3.6.4",
+      "keywords": [
+        "GitLab",
+        "DevOps",
+        "CI/CD",
+        "DAST",
+        "SAST"
+      ],
+      "description": "The GitLab operator is responsible for managing the full lifecycle of GitLab instances in your Kubernetes or Openshift container platforms.",
+      "channel": "stable"
+    },
+    {
+      "package": "gitlab-operator-kubernetes",
+      "name": "gitlab-operator-kubernetes",
+      "version": "3.6.5",
+      "keywords": [
+        "GitLab",
+        "DevOps",
+        "CI/CD",
+        "DAST",
+        "SAST"
+      ],
+      "description": "The GitLab operator is responsible for managing the full lifecycle of GitLab instances in your Kubernetes or Openshift container platforms.",
+      "channel": "stable"
+    },
+    {
       "package": "gitlab-runner-operator",
       "name": "gitlab-runner-operator",
       "version": "1.53.0",
@@ -8329,7 +8603,7 @@
     {
       "package": "google-cloud-cluster-services-for-openshift-telemetry",
       "name": "google-cloud-cluster-services-for-openshift-telemetry",
-      "version": "0.0.7",
+      "version": "0.0.9",
       "keywords": [
         "google",
         "cloud",
@@ -9041,6 +9315,18 @@
       "channel": "1.24"
     },
     {
+      "package": "habana-ai-operator",
+      "name": "habana-ai-operator",
+      "version": "1.24.3-270",
+      "keywords": [
+        "habanalabs",
+        "hardware",
+        "driver"
+      ],
+      "description": "Manages Intel Gaudi AI accelerators within a Kubernetes cluster",
+      "channel": "1.24"
+    },
+    {
       "package": "hammu-platform",
       "name": "hammu-platform",
       "version": "0.1.0",
@@ -9258,19 +9544,6 @@
     {
       "package": "hspc-operator",
       "name": "hspc-operator",
-      "version": "1.17.3",
-      "keywords": [
-        "Hitachi",
-        "Storage",
-        "Container Storage Interface",
-        "CSI"
-      ],
-      "description": "An operator for managing Hitachi Storage Plug-in for Containers CSI driver",
-      "channel": "stable"
-    },
-    {
-      "package": "hspc-operator",
-      "name": "hspc-operator",
       "version": "1.18.3",
       "keywords": [
         "Hitachi",
@@ -9285,6 +9558,19 @@
       "package": "hspc-operator",
       "name": "hspc-operator",
       "version": "1.19.0",
+      "keywords": [
+        "Hitachi",
+        "Storage",
+        "Container Storage Interface",
+        "CSI"
+      ],
+      "description": "An operator for managing Hitachi Storage Plug-in for Containers CSI driver",
+      "channel": "stable"
+    },
+    {
+      "package": "hspc-operator",
+      "name": "hspc-operator",
+      "version": "1.19.1",
       "keywords": [
         "Hitachi",
         "Storage",
@@ -10445,6 +10731,18 @@
     {
       "package": "instana-agent-operator",
       "name": "instana-agent-operator",
+      "version": "2.2.24",
+      "keywords": [
+        "monitoring",
+        "APM",
+        "Instana"
+      ],
+      "description": "Fully automated Application Performance Monitoring (APM) for microservices.",
+      "channel": "stable"
+    },
+    {
+      "package": "instana-agent-operator",
+      "name": "instana-agent-operator",
       "version": "2.2.4",
       "channel": "stable"
     },
@@ -10651,13 +10949,27 @@
       "package": "iomete-operator",
       "name": "iomete-operator",
       "version": "1.0.1",
+      "channel": "stable"
+    },
+    {
+      "package": "iomete-operator",
+      "name": "iomete-operator",
+      "version": "1.0.2",
+      "channel": "stable"
+    },
+    {
+      "package": "iomete-operator",
+      "name": "iomete-operator",
+      "version": "1.1.0",
       "keywords": [
         "iomete",
         "lakehouse",
         "spark",
         "iceberg",
         "on-prem",
-        "big data"
+        "big data",
+        "data lakehouse",
+        "openshift"
       ],
       "description": "Installs and manages the IOMETE data lakehouse platform on Kubernetes and OpenShift.",
       "channel": "stable"
@@ -14795,6 +15107,18 @@
     {
       "package": "nvidia-maintenance-operator",
       "name": "nvidia-maintenance-operator",
+      "version": "26.10.1",
+      "keywords": [
+        "node",
+        "maintenance",
+        "drain"
+      ],
+      "description": "Node maintenance in K8s cluster in a coordinated manner",
+      "channel": "stable"
+    },
+    {
+      "package": "nvidia-maintenance-operator",
+      "name": "nvidia-maintenance-operator",
       "version": "26.4.0",
       "keywords": [
         "node",
@@ -14886,6 +15210,17 @@
     {
       "package": "nvidia-network-operator",
       "name": "nvidia-network-operator",
+      "version": "26.10.1",
+      "keywords": [
+        "sriov",
+        "networking"
+      ],
+      "description": "Deploy and manage NVIDIA networking resources in Kubernetes",
+      "channel": "stable"
+    },
+    {
+      "package": "nvidia-network-operator",
+      "name": "nvidia-network-operator",
       "version": "26.4.0",
       "keywords": [
         "sriov",
@@ -14941,7 +15276,7 @@
     {
       "package": "nxiq-operator-certified",
       "name": "nxiq-operator-certified",
-      "version": "1.204.5-1",
+      "version": "1.204.7-1",
       "keywords": [
         "security",
         "sonatype",
@@ -16948,12 +17283,26 @@
         "cache"
       ],
       "description": "",
-      "channel": "8.2.6"
+      "channel": "8.2.6-26.1"
     },
     {
       "package": "redis-enterprise-operator-cert",
       "name": "redis-enterprise-operator-cert",
       "version": "8.2.6-26.2",
+      "keywords": [
+        "redislabs",
+        "redis",
+        "database",
+        "nosql",
+        "cache"
+      ],
+      "description": "",
+      "channel": "8.2.6"
+    },
+    {
+      "package": "redis-enterprise-operator-cert",
+      "name": "redis-enterprise-operator-cert",
+      "version": "8.2.6-32.0",
       "keywords": [
         "redislabs",
         "redis",
@@ -18509,6 +18858,45 @@
     {
       "package": "scaleops-operator",
       "name": "scaleops-operator",
+      "version": "1.36.10",
+      "keywords": [
+        "vertical scaling",
+        "horizontal scaling",
+        "node optimization",
+        "application runtime"
+      ],
+      "description": "ScaleOps is the industry-first Kubernetes Optimization Platform that automatically adjusts Compute Resources to changes in real-time, streamlining a new Kubernetes experience for engineering teams.\\n\\nScaleOps eliminates 80% of Kubernetes cloud spending, frees engineers from repeated ongoing configurations, and proactively ensures SLAs are always achieved.\\n\\nInstallation takes only 2 minutes, and value is provided immediately. Starting from read-only recommendations to continuous and automatic pod optimization during runtime with zero disruption.\\n\\nBattle-tested on some of the most critical production clusters in full automation mode. Trusted by industry leaders, such as Wiz, Outbrain, SentinelOne, Outreach, Cato Networks, and many others!\\n\\nContact [us](mailto:team@scaleops.com) to start your free trial today",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
+      "version": "1.36.11",
+      "keywords": [
+        "vertical scaling",
+        "horizontal scaling",
+        "node optimization",
+        "application runtime"
+      ],
+      "description": "ScaleOps is the industry-first Kubernetes Optimization Platform that automatically adjusts Compute Resources to changes in real-time, streamlining a new Kubernetes experience for engineering teams.\\n\\nScaleOps eliminates 80% of Kubernetes cloud spending, frees engineers from repeated ongoing configurations, and proactively ensures SLAs are always achieved.\\n\\nInstallation takes only 2 minutes, and value is provided immediately. Starting from read-only recommendations to continuous and automatic pod optimization during runtime with zero disruption.\\n\\nBattle-tested on some of the most critical production clusters in full automation mode. Trusted by industry leaders, such as Wiz, Outbrain, SentinelOne, Outreach, Cato Networks, and many others!\\n\\nContact [us](mailto:team@scaleops.com) to start your free trial today",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
+      "version": "1.36.12",
+      "keywords": [
+        "vertical scaling",
+        "horizontal scaling",
+        "node optimization",
+        "application runtime"
+      ],
+      "description": "ScaleOps is the industry-first Kubernetes Optimization Platform that automatically adjusts Compute Resources to changes in real-time, streamlining a new Kubernetes experience for engineering teams.\\n\\nScaleOps eliminates 80% of Kubernetes cloud spending, frees engineers from repeated ongoing configurations, and proactively ensures SLAs are always achieved.\\n\\nInstallation takes only 2 minutes, and value is provided immediately. Starting from read-only recommendations to continuous and automatic pod optimization during runtime with zero disruption.\\n\\nBattle-tested on some of the most critical production clusters in full automation mode. Trusted by industry leaders, such as Wiz, Outbrain, SentinelOne, Outreach, Cato Networks, and many others!\\n\\nContact [us](mailto:team@scaleops.com) to start your free trial today",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
       "version": "1.36.2",
       "keywords": [
         "vertical scaling",
@@ -18673,6 +19061,12 @@
       "package": "seawise-backup-operator",
       "name": "seawise-backup-operator",
       "version": "0.1.2",
+      "channel": "alpha"
+    },
+    {
+      "package": "seawise-backup-operator",
+      "name": "seawise-backup-operator",
+      "version": "0.1.3",
       "keywords": [
         "velero",
         "backup",
@@ -18783,6 +19177,20 @@
       ],
       "description": "The StreamNative Operator is a commercial operator built for managing StreamNative Private Cloud commercial components and enterprise features.",
       "channel": "alpha"
+    },
+    {
+      "package": "solanica-platform",
+      "name": "solanica-platform",
+      "version": "2.0.0-dev.3",
+      "keywords": [
+        "database",
+        "dbaas",
+        "openshift",
+        "openeverest",
+        "solanica"
+      ],
+      "description": "Solanica Platform, powered by OpenEverest",
+      "channel": "beta"
     },
     {
       "package": "splunk-operator",
@@ -18919,6 +19327,17 @@
       "channel": "stable-v1.4"
     },
     {
+      "package": "spyre-operator",
+      "name": "spyre-operator",
+      "version": "1.5.0",
+      "keywords": [
+        "app",
+        "operator"
+      ],
+      "description": "Operator for IBM Spyre devices",
+      "channel": "stable-v1.5"
+    },
+    {
       "package": "sriov-fec",
       "name": "sriov-fec",
       "version": "2.10.0",
@@ -18946,6 +19365,30 @@
       "package": "sriov-fec",
       "name": "sriov-fec",
       "version": "2.12.2",
+      "keywords": [
+        "ACC100",
+        "vRAN",
+        "ORAN"
+      ],
+      "description": "An operator for Intel Wireless FEC Accelerator to orchestrate and manage the resources/devices exposed by a range of Intel's vRAN FEC acceleration devices/hardware within the OpenShift cluster.",
+      "channel": "stable"
+    },
+    {
+      "package": "sriov-fec",
+      "name": "sriov-fec",
+      "version": "2.13.0",
+      "keywords": [
+        "ACC100",
+        "vRAN",
+        "ORAN"
+      ],
+      "description": "An operator for Intel Wireless FEC Accelerator to orchestrate and manage the resources/devices exposed by a range of Intel's vRAN FEC acceleration devices/hardware within the OpenShift cluster.",
+      "channel": "stable"
+    },
+    {
+      "package": "sriov-fec",
+      "name": "sriov-fec",
+      "version": "2.13.1",
       "keywords": [
         "ACC100",
         "vRAN",
@@ -18991,6 +19434,21 @@
     {
       "package": "stackable-airflow-operator",
       "name": "stackable-airflow-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "apache-airflow",
+        "airflow",
+        "workflow-orchestration",
+        "kubernetes",
+        "operator",
+        "big-data"
+      ],
+      "description": "Kubernetes operator for Apache Airflow. Deploy and run Airflow with the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-airflow-operator",
+      "name": "stackable-airflow-operator",
       "version": "26.3.0",
       "keywords": [
         "airflow"
@@ -19017,6 +19475,19 @@
       ],
       "description": "Stackable Commons Operator",
       "channel": "25.11"
+    },
+    {
+      "package": "stackable-commons-operator",
+      "name": "stackable-commons-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "stackable",
+        "data-platform",
+        "kubernetes",
+        "operator"
+      ],
+      "description": "Kubernetes operator for common resources shared across the Stackable Data Platform (SDP).",
+      "channel": "26.11"
     },
     {
       "package": "stackable-commons-operator",
@@ -19051,6 +19522,22 @@
     {
       "package": "stackable-druid-operator",
       "name": "stackable-druid-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "apache-druid",
+        "druid",
+        "olap",
+        "analytics",
+        "kubernetes",
+        "operator",
+        "big-data"
+      ],
+      "description": "Kubernetes operator for Apache Druid. Deploy and run Druid clusters with the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-druid-operator",
+      "name": "stackable-druid-operator",
       "version": "26.3.0",
       "keywords": [
         "druid"
@@ -19081,6 +19568,21 @@
     {
       "package": "stackable-hbase-operator",
       "name": "stackable-hbase-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "apache-hbase",
+        "hbase",
+        "nosql",
+        "kubernetes",
+        "operator",
+        "big-data"
+      ],
+      "description": "Kubernetes operator for Apache HBase. Deploy and run HBase masters and region servers with the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-hbase-operator",
+      "name": "stackable-hbase-operator",
       "version": "26.3.0",
       "keywords": [
         "hbase"
@@ -19111,6 +19613,22 @@
     {
       "package": "stackable-hdfs-operator",
       "name": "stackable-hdfs-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "apache-hadoop",
+        "hadoop",
+        "hdfs",
+        "storage",
+        "kubernetes",
+        "operator",
+        "big-data"
+      ],
+      "description": "Kubernetes operator for Apache Hadoop HDFS. Deploy and run HDFS NameNodes, DataNodes and JournalNodes with the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-hdfs-operator",
+      "name": "stackable-hdfs-operator",
       "version": "26.3.0",
       "keywords": [
         "hdfs"
@@ -19141,6 +19659,22 @@
     {
       "package": "stackable-hive-operator",
       "name": "stackable-hive-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "apache-hive",
+        "hive",
+        "hive-metastore",
+        "metastore",
+        "kubernetes",
+        "operator",
+        "big-data"
+      ],
+      "description": "Kubernetes operator for Apache Hive. Deploy and run the Hive Metastore with the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-hive-operator",
+      "name": "stackable-hive-operator",
       "version": "26.3.0",
       "keywords": [
         "hive"
@@ -19171,6 +19705,22 @@
     {
       "package": "stackable-kafka-operator",
       "name": "stackable-kafka-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "apache-kafka",
+        "kafka",
+        "streaming",
+        "messaging",
+        "kubernetes",
+        "operator",
+        "big-data"
+      ],
+      "description": "Kubernetes operator for Apache Kafka. Deploy and run Kafka brokers with the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-kafka-operator",
+      "name": "stackable-kafka-operator",
       "version": "26.3.0",
       "keywords": [
         "kafka"
@@ -19201,6 +19751,21 @@
     {
       "package": "stackable-listener-operator",
       "name": "stackable-listener-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "listener",
+        "load-balancer",
+        "service-discovery",
+        "networking",
+        "kubernetes",
+        "operator"
+      ],
+      "description": "Kubernetes operator for exposing pods through listeners, load balancers and NodePorts. Part of the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-listener-operator",
+      "name": "stackable-listener-operator",
       "version": "26.3.0",
       "keywords": [
         "listener"
@@ -19231,6 +19796,22 @@
     {
       "package": "stackable-nifi-operator",
       "name": "stackable-nifi-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "apache-nifi",
+        "nifi",
+        "dataflow",
+        "etl",
+        "kubernetes",
+        "operator",
+        "big-data"
+      ],
+      "description": "Kubernetes operator for Apache NiFi. Deploy and run NiFi clusters with the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-nifi-operator",
+      "name": "stackable-nifi-operator",
       "version": "26.3.0",
       "keywords": [
         "nifi"
@@ -19261,6 +19842,22 @@
     {
       "package": "stackable-opa-operator",
       "name": "stackable-opa-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "open-policy-agent",
+        "opa",
+        "authorization",
+        "policy",
+        "rego",
+        "kubernetes",
+        "operator"
+      ],
+      "description": "Kubernetes operator for the Open Policy Agent (OPA). Deploy and run OPA for authorization with the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-opa-operator",
+      "name": "stackable-opa-operator",
       "version": "26.3.0",
       "keywords": [
         "opa"
@@ -19291,6 +19888,20 @@
     {
       "package": "stackable-opensearch-operator",
       "name": "stackable-opensearch-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "opensearch",
+        "search",
+        "observability",
+        "kubernetes",
+        "operator"
+      ],
+      "description": "Kubernetes operator for OpenSearch. Deploy and run OpenSearch clusters with the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-opensearch-operator",
+      "name": "stackable-opensearch-operator",
       "version": "26.3.0",
       "keywords": [
         "opensearch"
@@ -19321,6 +19932,21 @@
     {
       "package": "stackable-secret-operator",
       "name": "stackable-secret-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "secrets",
+        "tls",
+        "kerberos",
+        "csi",
+        "kubernetes",
+        "operator"
+      ],
+      "description": "Kubernetes operator for provisioning TLS certificates, Kerberos keytabs and other secrets to pods. Part of the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-secret-operator",
+      "name": "stackable-secret-operator",
       "version": "26.3.0",
       "keywords": [
         "secret"
@@ -19351,6 +19977,21 @@
     {
       "package": "stackable-spark-operator",
       "name": "stackable-spark-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "apache-spark",
+        "spark",
+        "spark-on-kubernetes",
+        "kubernetes",
+        "operator",
+        "big-data"
+      ],
+      "description": "Kubernetes operator for Apache Spark. Run Spark applications on Kubernetes with the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-spark-operator",
+      "name": "stackable-spark-operator",
       "version": "26.3.0",
       "keywords": [
         "spark-k8s"
@@ -19381,6 +20022,21 @@
     {
       "package": "stackable-superset-operator",
       "name": "stackable-superset-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "apache-superset",
+        "superset",
+        "business-intelligence",
+        "dashboards",
+        "kubernetes",
+        "operator"
+      ],
+      "description": "Kubernetes operator for Apache Superset. Deploy and run Superset with the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-superset-operator",
+      "name": "stackable-superset-operator",
       "version": "26.3.0",
       "keywords": [
         "superset"
@@ -19411,6 +20067,22 @@
     {
       "package": "stackable-trino-operator",
       "name": "stackable-trino-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "trino",
+        "sql",
+        "query-engine",
+        "federation",
+        "kubernetes",
+        "operator",
+        "big-data"
+      ],
+      "description": "Kubernetes operator for Trino. Deploy and run Trino coordinators and workers with the Stackable Data Platform (SDP).",
+      "channel": "26.11"
+    },
+    {
+      "package": "stackable-trino-operator",
+      "name": "stackable-trino-operator",
       "version": "26.3.0",
       "keywords": [
         "trino"
@@ -19437,6 +20109,21 @@
       ],
       "description": "Stackable Operator for Apache ZooKeeper",
       "channel": "25.11"
+    },
+    {
+      "package": "stackable-zookeeper-operator",
+      "name": "stackable-zookeeper-operator",
+      "version": "26.11.0",
+      "keywords": [
+        "apache-zookeeper",
+        "zookeeper",
+        "coordination",
+        "kubernetes",
+        "operator",
+        "big-data"
+      ],
+      "description": "Kubernetes operator for Apache ZooKeeper. Deploy and run ZooKeeper ensembles with the Stackable Data Platform (SDP).",
+      "channel": "26.11"
     },
     {
       "package": "stackable-zookeeper-operator",
@@ -19530,6 +20217,30 @@
       "package": "strategy-operator",
       "name": "strategy-operator",
       "version": "26.11.4",
+      "keywords": [
+        "AI",
+        "BI",
+        "Strategy"
+      ],
+      "description": "Operator for Strategy Customer Managed Cloud (CMC)",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "strategy-operator",
+      "name": "strategy-operator",
+      "version": "26.12.1",
+      "keywords": [
+        "AI",
+        "BI",
+        "Strategy"
+      ],
+      "description": "Operator for Strategy Customer Managed Cloud (CMC)",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "strategy-operator",
+      "name": "strategy-operator",
+      "version": "26.12.2",
       "keywords": [
         "AI",
         "BI",
@@ -19765,6 +20476,19 @@
     {
       "package": "tawon-operator",
       "name": "tawon-operator",
+      "version": "3.2.0",
+      "keywords": [
+        "monitoring",
+        "networking",
+        "metrics",
+        "ebpf"
+      ],
+      "description": "Tawon is a cloud-native observability fabric for deeply instrumenting microservice-based applications.",
+      "channel": "candidate-v3"
+    },
+    {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
       "version": "3.2.0-rc1",
       "channel": "candidate-v3"
     },
@@ -19802,6 +20526,12 @@
       "package": "tawon-operator",
       "name": "tawon-operator",
       "version": "3.2.0-rc9",
+      "channel": "candidate-v3"
+    },
+    {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
+      "version": "3.2.1-rc.1",
       "keywords": [
         "monitoring",
         "networking",
@@ -20139,6 +20869,21 @@
       "package": "tensormesh-platform",
       "name": "tensormesh-platform",
       "version": "1.0.1",
+      "keywords": [
+        "llm",
+        "kv-cache",
+        "vllm",
+        "lmcache",
+        "inference",
+        "gpu"
+      ],
+      "description": "KV-cache offloading and CacheBlend non-prefix reuse for vLLM on OpenShift.",
+      "channel": "stable"
+    },
+    {
+      "package": "tensormesh-platform",
+      "name": "tensormesh-platform",
+      "version": "1.1.0",
       "keywords": [
         "llm",
         "kv-cache",
@@ -21163,6 +21908,18 @@
       "channel": "stable"
     },
     {
+      "package": "vfunction-server-operator",
+      "name": "vfunction-server-operator",
+      "version": "5.1.2258",
+      "keywords": [
+        "vfunction",
+        "analyzing",
+        "services"
+      ],
+      "description": "vFunction is a cutting-edge code analysis, machine learning, and automation to boost your Java modernization projects.",
+      "channel": "stable"
+    },
+    {
       "package": "victoriametrics-operator",
       "name": "victoriametrics-operator",
       "version": "0.68.2",
@@ -21430,6 +22187,18 @@
       "package": "visionone-containersecurity",
       "name": "visionone-containersecurity",
       "version": "3.5.7",
+      "keywords": [
+        "trendai",
+        "visionone",
+        "container-security"
+      ],
+      "description": "Operator for deploying the TrendAI Vision One Container Security components in Kubernetes clusters",
+      "channel": "alpha"
+    },
+    {
+      "package": "visionone-containersecurity",
+      "name": "visionone-containersecurity",
+      "version": "3.5.9",
       "keywords": [
         "trendai",
         "visionone",
@@ -21869,6 +22638,28 @@
       "package": "ztouch-os-operator",
       "name": "ztouch-os-operator",
       "version": "1.0.3",
+      "channel": "stable"
+    },
+    {
+      "package": "ztouch-os-operator",
+      "name": "ztouch-os-operator",
+      "version": "1.0.4",
+      "keywords": [
+        "ztouch",
+        "gpu",
+        "ran",
+        "o-ran",
+        "cbrs",
+        "orchestration",
+        "ansible"
+      ],
+      "description": "Deploys and manages zTouch.OS, a GPU and RAN workload orchestration platform for OpenShift.",
+      "channel": "stable"
+    },
+    {
+      "package": "ztouch-os-operator",
+      "name": "ztouch-os-operator",
+      "version": "1.0.5",
       "keywords": [
         "ztouch",
         "gpu",
@@ -21882,7 +22673,7 @@
       "channel": "stable"
     }
   ],
-  "count": 1899,
+  "count": 1956,
   "source": "opm",
-  "timestamp": "2026-12-10T08:22:23.771094"
+  "timestamp": "2026-12-16T08:22:03.593750"
 }

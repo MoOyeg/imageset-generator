@@ -163,6 +163,20 @@
     {
       "package": "advanced-cluster-management",
       "name": "advanced-cluster-management",
+      "version": "2.15.10",
+      "keywords": [
+        "acm",
+        "advanced-cluster-management",
+        "install",
+        "multiclusterhub",
+        "rhacm"
+      ],
+      "description": "Advanced provisioning and management of OpenShift and Kubernetes clusters",
+      "channel": "release-2.15"
+    },
+    {
+      "package": "advanced-cluster-management",
+      "name": "advanced-cluster-management",
       "version": "2.15.2",
       "keywords": [
         "acm",
@@ -479,6 +493,18 @@
       ],
       "description": "",
       "channel": "preview-0.9"
+    },
+    {
+      "package": "agent-sandbox-operator",
+      "name": "agent-sandbox-operator",
+      "version": "1.0.0",
+      "keywords": [
+        "agent",
+        "sandbox",
+        "kubernetes"
+      ],
+      "description": "",
+      "channel": "stable"
     },
     {
       "package": "amq-broker-rhel8",
@@ -6595,6 +6621,40 @@
     {
       "package": "ansible-automation-platform-operator",
       "name": "ansible-automation-platform-operator",
+      "version": "2.6.0+0.1797010737",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.6"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.6.0+0.1797010874",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.6-cluster-scoped"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
       "version": "2.7.0+0.1779173639",
       "keywords": [
         "ansible",
@@ -7237,6 +7297,40 @@
       ],
       "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
       "channel": "stable-2.7"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1797000820",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.7"
+    },
+    {
+      "package": "ansible-automation-platform-operator",
+      "name": "ansible-automation-platform-operator",
+      "version": "2.7.0+0.1797000836",
+      "keywords": [
+        "ansible",
+        "automation",
+        "automation-controller",
+        "automation-hub",
+        "automation-platform",
+        "ansible-automation-platform",
+        "aap",
+        "management"
+      ],
+      "description": "The Ansible Automation Platform Resource Operator manages everything Automation",
+      "channel": "stable-2.7-cluster-scoped"
     },
     {
       "package": "ansible-cloud-addons-operator",
@@ -9007,6 +9101,34 @@
     {
       "package": "automation-orchestrator-operator",
       "name": "automation-orchestrator-operator",
+      "version": "2026.8.1796940708",
+      "keywords": [
+        "automation",
+        "orchestrator",
+        "ansible",
+        "aap",
+        "workflow"
+      ],
+      "description": "Operator for deploying and managing Automation Orchestrator on Kubernetes",
+      "channel": "stable"
+    },
+    {
+      "package": "automation-orchestrator-operator",
+      "name": "automation-orchestrator-operator",
+      "version": "2026.8.1797333181",
+      "keywords": [
+        "automation",
+        "orchestrator",
+        "ansible",
+        "aap",
+        "workflow"
+      ],
+      "description": "Operator for deploying and managing Automation Orchestrator on Kubernetes",
+      "channel": "early-access"
+    },
+    {
+      "package": "automation-orchestrator-operator",
+      "name": "automation-orchestrator-operator",
       "version": "2026.9.1784677103",
       "keywords": [
         "automation",
@@ -9594,6 +9716,17 @@
       "package": "aws-efs-csi-driver-operator",
       "name": "aws-efs-csi-driver-operator",
       "version": "4.21.0-202611240303",
+      "keywords": [
+        "storage",
+        "efs"
+      ],
+      "description": "Install and configure AWS EFS CSI driver.",
+      "channel": "stable"
+    },
+    {
+      "package": "aws-efs-csi-driver-operator",
+      "name": "aws-efs-csi-driver-operator",
+      "version": "4.21.0-202612102218",
       "keywords": [
         "storage",
         "efs"
@@ -13240,6 +13373,19 @@
       "channel": "stable"
     },
     {
+      "package": "clusterresourceoverride",
+      "name": "clusterresourceoverride",
+      "version": "4.21.0-202612101525",
+      "keywords": [
+        "deschedule",
+        "scale",
+        "binpack",
+        "efficiency"
+      ],
+      "description": "An operator to manage the OpenShift ClusterResourceOverride Mutating Admission Webhook Server",
+      "channel": "stable"
+    },
+    {
       "package": "compliance-operator",
       "name": "compliance-operator",
       "version": "0.1.32",
@@ -16289,6 +16435,19 @@
       "channel": "stable"
     },
     {
+      "package": "costmanagement-metrics-operator",
+      "name": "costmanagement-metrics-operator",
+      "version": "4.5.2",
+      "keywords": [
+        "cost",
+        "management",
+        "usage",
+        "monitor"
+      ],
+      "description": "A Golang-based OpenShift Operator that generates and uploads OpenShift usage metrics to cost management.",
+      "channel": "stable"
+    },
+    {
       "package": "cryostat-operator",
       "name": "cryostat-operator",
       "version": "2.1.0",
@@ -18165,6 +18324,20 @@
     {
       "package": "datagrid",
       "name": "datagrid",
+      "version": "8.6.11",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Red Hat Data Grid clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "datagrid",
+      "name": "datagrid",
       "version": "8.6.2",
       "keywords": [
         "infinispan",
@@ -19057,6 +19230,22 @@
       "package": "devspaces",
       "name": "devspaces",
       "version": "3.31.5",
+      "keywords": [
+        "eclipse che",
+        "workspaces",
+        "devtools",
+        "developer",
+        "ide",
+        "java",
+        "devspaces"
+      ],
+      "description": "Devfile v2 and v1 development solution, 1 instance per cluster, for portable, collaborative k8s workspaces.",
+      "channel": "stable"
+    },
+    {
+      "package": "devspaces",
+      "name": "devspaces",
+      "version": "3.32.0",
       "keywords": [
         "eclipse che",
         "workspaces",
@@ -20681,6 +20870,19 @@
     {
       "package": "eap",
       "name": "eap",
+      "version": "3.2.29",
+      "keywords": [
+        "eap",
+        "java",
+        "open source",
+        "application runtime"
+      ],
+      "description": "Operator that creates and manages Java applications running on JBoss EAP.",
+      "channel": "stable"
+    },
+    {
+      "package": "eap",
+      "name": "eap",
       "version": "3.2.3",
       "keywords": [
         "eap",
@@ -20799,6 +21001,19 @@
       "package": "exploit-iq-operator",
       "name": "exploit-iq-operator",
       "version": "3.1.2",
+      "keywords": [
+        "cve",
+        "vulnerability",
+        "security",
+        "ai"
+      ],
+      "description": "",
+      "channel": "stable-v3"
+    },
+    {
+      "package": "exploit-iq-operator",
+      "name": "exploit-iq-operator",
+      "version": "3.1.3",
       "keywords": [
         "cve",
         "vulnerability",
@@ -21123,26 +21338,7 @@
     {
       "package": "fence-agents-remediation",
       "name": "fence-agents-remediation",
-      "version": "0.6.0",
-      "keywords": [
-        "medik8s",
-        "fencing",
-        "auto-healing",
-        "recovery",
-        "high-availability",
-        "fence-agents",
-        "fence-agents-remediation",
-        "remediation",
-        "far",
-        "baremetal"
-      ],
-      "description": "Fence Agents Remediation Operator uses well-known agents to fence and remediate unhealthy nodes. The remediation includes rebooting the unhealthy node using a fence agent, and then evicting workloads from the unhealthy node.",
-      "channel": "stable"
-    },
-    {
-      "package": "fence-agents-remediation",
-      "name": "fence-agents-remediation",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "keywords": [
         "medik8s",
         "fencing",
@@ -21162,6 +21358,25 @@
       "package": "fence-agents-remediation",
       "name": "fence-agents-remediation",
       "version": "0.7.0",
+      "keywords": [
+        "medik8s",
+        "fencing",
+        "auto-healing",
+        "recovery",
+        "high-availability",
+        "fence-agents",
+        "fence-agents-remediation",
+        "remediation",
+        "far",
+        "baremetal"
+      ],
+      "description": "Fence Agents Remediation Operator uses well-known agents to fence and remediate unhealthy nodes. The remediation includes rebooting the unhealthy node using a fence agent, and then evicting workloads from the unhealthy node.",
+      "channel": "stable"
+    },
+    {
+      "package": "fence-agents-remediation",
+      "name": "fence-agents-remediation",
+      "version": "0.7.1",
       "keywords": [
         "medik8s",
         "fencing",
@@ -21899,6 +22114,17 @@
       "channel": "stable"
     },
     {
+      "package": "gcp-filestore-csi-driver-operator",
+      "name": "gcp-filestore-csi-driver-operator",
+      "version": "4.21.0-202612101525",
+      "keywords": [
+        "storage",
+        "filestore"
+      ],
+      "description": "Install and configure GCP Filestore CSI driver.",
+      "channel": "stable"
+    },
+    {
       "package": "ingress-node-firewall",
       "name": "ingress-node-firewall",
       "version": "4.21.0-202601121715",
@@ -22262,6 +22488,16 @@
       "package": "ingress-node-firewall",
       "name": "ingress-node-firewall",
       "version": "4.21.0-202611202020",
+      "keywords": [
+        "ingressnodefirewall"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
+      "package": "ingress-node-firewall",
+      "name": "ingress-node-firewall",
+      "version": "4.21.0-202612101525",
       "keywords": [
         "ingressnodefirewall"
       ],
@@ -24356,6 +24592,18 @@
       "channel": "stable"
     },
     {
+      "package": "kubernetes-nmstate-operator",
+      "name": "kubernetes-nmstate-operator",
+      "version": "4.21.0-202612101525",
+      "keywords": [
+        "nmstate",
+        "networking",
+        "NetworkManager"
+      ],
+      "description": "Kubernetes NMState is a declaritive means of configuring NetworkManager.\\n",
+      "channel": "stable"
+    },
+    {
       "package": "kubevirt-hyperconverged",
       "name": "kubevirt-hyperconverged",
       "version": "4.12.0",
@@ -25611,6 +25859,16 @@
       "channel": "stable-v1.1"
     },
     {
+      "package": "leader-worker-set",
+      "name": "leader-worker-set",
+      "version": "1.1.1",
+      "keywords": [
+        "leader-worker-set"
+      ],
+      "description": "",
+      "channel": "stable-v1.1"
+    },
+    {
       "package": "lifecycle-agent",
       "name": "lifecycle-agent",
       "version": "4.21.0",
@@ -26391,6 +26649,17 @@
       "channel": "stable"
     },
     {
+      "package": "local-storage-operator",
+      "name": "local-storage-operator",
+      "version": "4.21.0-202612101525",
+      "keywords": [
+        "storage",
+        "local storage"
+      ],
+      "description": "Configure and use local storage volumes.",
+      "channel": "stable"
+    },
+    {
       "package": "logic-operator",
       "name": "logic-operator",
       "version": "1.37.0",
@@ -26477,6 +26746,20 @@
     {
       "package": "logic-operator",
       "name": "logic-operator",
+      "version": "1.37.7",
+      "keywords": [
+        "sonataflow",
+        "cncf",
+        "serverless",
+        "serverlessworkflow",
+        "workflows"
+      ],
+      "description": "OpenShift Serverless Logic Kubernetes Operator for deploying workflow applications based on the CNCF Serverless Workflow specification",
+      "channel": "stable-1.37"
+    },
+    {
+      "package": "logic-operator",
+      "name": "logic-operator",
       "version": "1.38.0",
       "keywords": [
         "sonataflow",
@@ -26534,6 +26817,20 @@
       "package": "logic-operator",
       "name": "logic-operator",
       "version": "1.38.4",
+      "keywords": [
+        "sonataflow",
+        "cncf",
+        "serverless",
+        "serverlessworkflow",
+        "workflows"
+      ],
+      "description": "OpenShift Serverless Logic Kubernetes Operator for deploying workflow applications based on the CNCF Serverless Workflow specification",
+      "channel": "stable-1.38"
+    },
+    {
+      "package": "logic-operator",
+      "name": "logic-operator",
+      "version": "1.38.5",
       "keywords": [
         "sonataflow",
         "cncf",
@@ -26955,7 +27252,7 @@
     {
       "package": "machine-deletion-remediation",
       "name": "machine-deletion-remediation",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "keywords": [
         "medik8s",
         "machine",
@@ -26970,6 +27267,20 @@
       "package": "machine-deletion-remediation",
       "name": "machine-deletion-remediation",
       "version": "0.6.0",
+      "keywords": [
+        "medik8s",
+        "machine",
+        "deletion",
+        "remediation",
+        "mdr"
+      ],
+      "description": "Machine Deletion Remediation operator for reprovisioning unhealthy nodes using the Machine API.",
+      "channel": "stable"
+    },
+    {
+      "package": "machine-deletion-remediation",
+      "name": "machine-deletion-remediation",
+      "version": "0.6.1",
       "keywords": [
         "medik8s",
         "machine",
@@ -28276,6 +28587,16 @@
       "package": "metallb-operator",
       "name": "metallb-operator",
       "version": "4.21.0-202611232120",
+      "keywords": [
+        "metallb-operator"
+      ],
+      "description": "An operator for deploying MetalLB on a kubernetes cluster.",
+      "channel": "stable"
+    },
+    {
+      "package": "metallb-operator",
+      "name": "metallb-operator",
+      "version": "4.21.0-202612101525",
       "keywords": [
         "metallb-operator"
       ],
@@ -29598,6 +29919,17 @@
       "package": "multiarch-tuning-operator",
       "name": "multiarch-tuning-operator",
       "version": "1.4.1",
+      "keywords": [
+        "multiarch-tuning-operator",
+        "pod-placement"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
+      "package": "multiarch-tuning-operator",
+      "name": "multiarch-tuning-operator",
+      "version": "1.4.1+6ad7ae9",
       "keywords": [
         "multiarch-tuning-operator",
         "pod-placement"
@@ -30954,25 +31286,21 @@
       "channel": "stable"
     },
     {
-      "package": "node-healthcheck-operator",
-      "name": "node-healthcheck-operator",
-      "version": "0.10.1",
+      "package": "nfd",
+      "name": "nfd",
+      "version": "4.21.0-202612101525",
       "keywords": [
-        "NHC",
-        "Self Node Remediation",
-        "SNR",
-        "Remediation",
-        "Fencing",
-        "medik8s",
-        "k8s"
+        "feature-discovery",
+        "feature-detection",
+        "node-labels"
       ],
-      "description": "Detect failed Nodes and trigger remediation with a remediation operator.",
+      "description": "The Node Feature Discovery Operator manages the detection of hardware features and configuration in a Kubernetes cluster by labeling the nodes with hardware-specific information. The Node Feature Discovery (NFD) will label the host with node-specific attributes, like PCI cards, kernel, or OS version, and many more.\\n\\nNFD consists  of the following software components:\\n\\nThe NFD Operator is based on the Operator Framework an open source toolkit to manage Kubernetes native applications, called Operators, in an effective, automated, and scalable way.\\n\\n##NFD-Master\\nNFD-Master is the daemon responsible for communication towards the Kubernetes API. That is, it receives labeling requests from the worker and modifies node objects accordingly.\\n\\n##NFD-Worker\\nNFD-Worker is a daemon responsible for feature detection. It then communicates the information to nfd-master which does the actual node labeling. One instance of nfd-worker is supposed to be running on each node of the cluster.\\n\\n##NFD-Topology-Updater\\nNFD-Topology-Updater is a daemon responsible for examining allocated resources on a worker node to account for resources available to be allocated to new pod on a per-zone basis (where a zone can be a NUMA node). It then communicates the information to nfd-master which does the NodeResourceTopology CR creation corresponding to all the nodes in the cluster. One instance of nfd-topology-updater is supposed to be running on each node of the cluster.",
       "channel": "stable"
     },
     {
       "package": "node-healthcheck-operator",
       "name": "node-healthcheck-operator",
-      "version": "0.10.3",
+      "version": "0.10.4",
       "keywords": [
         "NHC",
         "Self Node Remediation",
@@ -31002,9 +31330,25 @@
       "channel": "stable"
     },
     {
+      "package": "node-healthcheck-operator",
+      "name": "node-healthcheck-operator",
+      "version": "0.11.1",
+      "keywords": [
+        "NHC",
+        "Self Node Remediation",
+        "SNR",
+        "Remediation",
+        "Fencing",
+        "medik8s",
+        "k8s"
+      ],
+      "description": "Detect failed Nodes and trigger remediation with a remediation operator.",
+      "channel": "stable"
+    },
+    {
       "package": "node-maintenance-operator",
       "name": "node-maintenance-operator",
-      "version": "5.5.0",
+      "version": "5.5.1",
       "keywords": [
         "medik8s",
         "Node-maintenance",
@@ -31029,6 +31373,18 @@
       "package": "node-maintenance-operator",
       "name": "node-maintenance-operator",
       "version": "5.6.1",
+      "keywords": [
+        "medik8s",
+        "Node-maintenance",
+        "nmo"
+      ],
+      "description": "Node Maintenance Operator for cordoning and draining nodes.",
+      "channel": "stable"
+    },
+    {
+      "package": "node-maintenance-operator",
+      "name": "node-maintenance-operator",
+      "version": "5.6.2",
       "keywords": [
         "medik8s",
         "Node-maintenance",
@@ -36707,6 +37063,18 @@
       "channel": "stable"
     },
     {
+      "package": "openshift-custom-metrics-autoscaler-operator",
+      "name": "openshift-custom-metrics-autoscaler-operator",
+      "version": "2.20.2-2",
+      "keywords": [
+        "keda",
+        "scaling",
+        "event"
+      ],
+      "description": "Custom Metrics Autoscaler Operator, an event-driven autoscaler based upon KEDA",
+      "channel": "stable"
+    },
+    {
       "package": "openshift-external-secrets-operator",
       "name": "openshift-external-secrets-operator",
       "version": "1.0.0",
@@ -37724,6 +38092,30 @@
     {
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
+      "version": "1.20.13",
+      "keywords": [
+        "devtools",
+        "gitops",
+        "pipelines"
+      ],
+      "description": "Enables teams to adopt GitOps principles for managing cluster configurations and application delivery across hybrid multi-cluster Kubernetes environments.",
+      "channel": "gitops-1.20"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
+      "version": "1.20.14",
+      "keywords": [
+        "devtools",
+        "gitops",
+        "pipelines"
+      ],
+      "description": "Enables teams to adopt GitOps principles for managing cluster configurations and application delivery across hybrid multi-cluster Kubernetes environments.",
+      "channel": "gitops-1.20"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
       "version": "1.20.2",
       "keywords": [
         "devtools",
@@ -37844,6 +38236,30 @@
     {
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
+      "version": "1.21.10",
+      "keywords": [
+        "devtools",
+        "gitops",
+        "pipelines"
+      ],
+      "description": "Enables teams to adopt GitOps principles for managing cluster configurations and application delivery across hybrid multi-cluster Kubernetes environments.",
+      "channel": "gitops-1.21"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
+      "version": "1.21.11",
+      "keywords": [
+        "devtools",
+        "gitops",
+        "pipelines"
+      ],
+      "description": "Enables teams to adopt GitOps principles for managing cluster configurations and application delivery across hybrid multi-cluster Kubernetes environments.",
+      "channel": "gitops-1.21"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
       "version": "1.21.2",
       "keywords": [
         "devtools",
@@ -37928,6 +38344,18 @@
     {
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
+      "version": "1.21.9",
+      "keywords": [
+        "devtools",
+        "gitops",
+        "pipelines"
+      ],
+      "description": "Enables teams to adopt GitOps principles for managing cluster configurations and application delivery across hybrid multi-cluster Kubernetes environments.",
+      "channel": "gitops-1.21"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
       "version": "1.22.0",
       "keywords": [
         "devtools",
@@ -37977,6 +38405,42 @@
       "package": "openshift-gitops-operator",
       "name": "openshift-gitops-operator",
       "version": "1.22.4",
+      "keywords": [
+        "devtools",
+        "gitops",
+        "pipelines"
+      ],
+      "description": "Enables teams to adopt GitOps principles for managing cluster configurations and application delivery across hybrid multi-cluster Kubernetes environments.",
+      "channel": "gitops-1.22"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
+      "version": "1.22.5",
+      "keywords": [
+        "devtools",
+        "gitops",
+        "pipelines"
+      ],
+      "description": "Enables teams to adopt GitOps principles for managing cluster configurations and application delivery across hybrid multi-cluster Kubernetes environments.",
+      "channel": "gitops-1.22"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
+      "version": "1.22.6",
+      "keywords": [
+        "devtools",
+        "gitops",
+        "pipelines"
+      ],
+      "description": "Enables teams to adopt GitOps principles for managing cluster configurations and application delivery across hybrid multi-cluster Kubernetes environments.",
+      "channel": "gitops-1.22"
+    },
+    {
+      "package": "openshift-gitops-operator",
+      "name": "openshift-gitops-operator",
+      "version": "1.22.7",
       "keywords": [
         "devtools",
         "gitops",
@@ -40236,6 +40700,18 @@
       "channel": "stable"
     },
     {
+      "package": "pf-status-relay-operator",
+      "name": "pf-status-relay-operator",
+      "version": "4.21.0-202612101525",
+      "keywords": [
+        "pf-status-relay",
+        "sriov",
+        "lacp"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
       "package": "policy-controller-operator",
       "name": "policy-controller-operator",
       "version": "0.0.1-techpreview",
@@ -40323,6 +40799,20 @@
       "package": "policy-controller-operator",
       "name": "policy-controller-operator",
       "version": "1.0.4",
+      "keywords": [
+        "security",
+        "rhtas",
+        "trust",
+        "admissions controller",
+        "policy controller"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
+      "package": "policy-controller-operator",
+      "name": "policy-controller-operator",
+      "version": "1.0.5",
       "keywords": [
         "security",
         "rhtas",
@@ -40838,6 +41328,16 @@
       "package": "ptp-operator",
       "name": "ptp-operator",
       "version": "4.21.0-202611202020",
+      "keywords": [
+        "ptp"
+      ],
+      "description": "This software enables configuration of Precision Time Protocol(PTP) on Kubernetes. It detects hardware capable PTP devices on each node, and configures linuxptp processes such as ptp4l, phc2sys and timemaster.",
+      "channel": "stable"
+    },
+    {
+      "package": "ptp-operator",
+      "name": "ptp-operator",
+      "version": "4.21.0-202612101525",
       "keywords": [
         "ptp"
       ],
@@ -49204,6 +49704,27 @@
     {
       "package": "rhacs-operator",
       "name": "rhacs-operator",
+      "version": "4.10.13",
+      "keywords": [
+        "advanced-cluster-security",
+        "stackrox",
+        "security",
+        "vulnerabilities",
+        "compliance",
+        "devsecops",
+        "monitoring",
+        "scanning",
+        "runtime-security",
+        "network policy",
+        "configuration",
+        "risk"
+      ],
+      "description": "Red Hat Advanced Cluster Security (RHACS) operator provisions the services necessary to secure each of your OpenShift and Kubernetes clusters.",
+      "channel": "rhacs-4.10"
+    },
+    {
+      "package": "rhacs-operator",
+      "name": "rhacs-operator",
       "version": "4.10.2",
       "keywords": [
         "advanced-cluster-security",
@@ -49541,6 +50062,27 @@
       "package": "rhacs-operator",
       "name": "rhacs-operator",
       "version": "4.11.8",
+      "keywords": [
+        "advanced-cluster-security",
+        "stackrox",
+        "security",
+        "vulnerabilities",
+        "compliance",
+        "devsecops",
+        "monitoring",
+        "scanning",
+        "runtime-security",
+        "network policy",
+        "configuration",
+        "risk"
+      ],
+      "description": "Red Hat Advanced Cluster Security (RHACS) operator provisions the services necessary to secure each of your OpenShift and Kubernetes clusters.",
+      "channel": "rhacs-4.11"
+    },
+    {
+      "package": "rhacs-operator",
+      "name": "rhacs-operator",
+      "version": "4.11.9",
       "keywords": [
         "advanced-cluster-security",
         "stackrox",
@@ -51260,6 +51802,27 @@
       "channel": "rhacs-5.0"
     },
     {
+      "package": "rhacs-operator",
+      "name": "rhacs-operator",
+      "version": "5.0.2",
+      "keywords": [
+        "advanced-cluster-security",
+        "stackrox",
+        "security",
+        "vulnerabilities",
+        "compliance",
+        "devsecops",
+        "monitoring",
+        "scanning",
+        "runtime-security",
+        "network policy",
+        "configuration",
+        "risk"
+      ],
+      "description": "Red Hat Advanced Cluster Security (RHACS) operator provisions the services necessary to secure each of your OpenShift and Kubernetes clusters.",
+      "channel": "rhacs-5.0"
+    },
+    {
       "package": "rhbk-operator",
       "name": "rhbk-operator",
       "version": "22.0.10-opr.1",
@@ -51982,6 +52545,18 @@
     {
       "package": "rhbk-operator",
       "name": "rhbk-operator",
+      "version": "26.4.19-opr.1",
+      "keywords": [
+        "Keycloak",
+        "Identity",
+        "Access"
+      ],
+      "description": "An Operator for installing and managing Keycloak",
+      "channel": "stable-v26"
+    },
+    {
+      "package": "rhbk-operator",
+      "name": "rhbk-operator",
       "version": "26.4.2-opr.1",
       "keywords": [
         "Keycloak",
@@ -52055,6 +52630,18 @@
       "package": "rhbk-operator",
       "name": "rhbk-operator",
       "version": "26.4.9-opr.1",
+      "keywords": [
+        "Keycloak",
+        "Identity",
+        "Access"
+      ],
+      "description": "An Operator for installing and managing Keycloak",
+      "channel": "stable-v26"
+    },
+    {
+      "package": "rhbk-operator",
+      "name": "rhbk-operator",
+      "version": "26.6.10-opr.1",
       "keywords": [
         "Keycloak",
         "Identity",
@@ -54483,6 +55070,43 @@
     {
       "package": "rhods-operator",
       "name": "rhods-operator",
+      "version": "2.25.14",
+      "keywords": [
+        "Operator",
+        "OpenShift",
+        "Open Data Hub",
+        "ODH",
+        "opendatahub",
+        "Red Hat OpenShift AI",
+        "RHOAI",
+        "OAI",
+        "ML",
+        "Machine Learning",
+        "Data Science",
+        "notebooks",
+        "serving",
+        "training",
+        "kserve",
+        "distributed-workloads",
+        "trustyai",
+        "modelregistry",
+        "RHOAI",
+        "ODH",
+        "OAI",
+        "AI",
+        "ML",
+        "Machine Learning",
+        "Data Science",
+        "Feast",
+        "featurestore",
+        "llamastack"
+      ],
+      "description": "Operator for deployment and management of Red Hat OpenShift AI",
+      "channel": "alpha"
+    },
+    {
+      "package": "rhods-operator",
+      "name": "rhods-operator",
       "version": "2.25.2",
       "keywords": [
         "Operator",
@@ -55860,6 +56484,45 @@
     {
       "package": "rhods-operator",
       "name": "rhods-operator",
+      "version": "3.5.6",
+      "keywords": [
+        "Operator",
+        "OpenShift",
+        "Open Data Hub",
+        "ODH",
+        "opendatahub",
+        "Red Hat OpenShift AI",
+        "RHOAI",
+        "OAI",
+        "ML",
+        "Machine Learning",
+        "Data Science",
+        "notebooks",
+        "serving",
+        "training",
+        "kserve",
+        "distributed-workloads",
+        "trustyai",
+        "modelregistry",
+        "RHOAI",
+        "ODH",
+        "OAI",
+        "AI",
+        "ML",
+        "Machine Learning",
+        "Data Science",
+        "Feast",
+        "featurestore",
+        "ogx",
+        "mlflow",
+        "sparkoperator"
+      ],
+      "description": "Operator for deployment and management of Red Hat OpenShift AI",
+      "channel": "eus-3.5"
+    },
+    {
+      "package": "rhods-operator",
+      "name": "rhods-operator",
       "version": "3.6.0-ea.2",
       "keywords": [
         "Operator",
@@ -56761,6 +57424,18 @@
     {
       "package": "rhsso-operator",
       "name": "rhsso-operator",
+      "version": "7.6.15-opr-001",
+      "keywords": [
+        "Keycloak",
+        "Identity",
+        "Access"
+      ],
+      "description": "An Operator for installing and managing Red Hat Single Sign-On",
+      "channel": "stable"
+    },
+    {
+      "package": "rhsso-operator",
+      "name": "rhsso-operator",
       "version": "7.6.2-opr-001",
       "keywords": [
         "Keycloak",
@@ -57217,6 +57892,18 @@
     {
       "package": "rhtas-operator",
       "name": "rhtas-operator",
+      "version": "1.4.6",
+      "keywords": [
+        "security",
+        "rhtas",
+        "trust"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
+      "package": "rhtas-operator",
+      "name": "rhtas-operator",
       "version": "1.5.0",
       "keywords": [
         "security",
@@ -57408,6 +58095,17 @@
       "package": "rhtpa-operator",
       "name": "rhtpa-operator",
       "version": "3.1.2",
+      "keywords": [
+        "rhtpa",
+        "trusted-profile-analyzer"
+      ],
+      "description": "",
+      "channel": "stable-v3"
+    },
+    {
+      "package": "rhtpa-operator",
+      "name": "rhtpa-operator",
+      "version": "3.1.3",
       "keywords": [
         "rhtpa",
         "trusted-profile-analyzer"
@@ -58486,6 +59184,17 @@
     {
       "package": "sandboxed-containers-operator",
       "name": "sandboxed-containers-operator",
+      "version": "1.14.0",
+      "keywords": [
+        "sandboxed-containers",
+        "kata"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
+      "package": "sandboxed-containers-operator",
+      "name": "sandboxed-containers-operator",
       "version": "1.2.2",
       "keywords": [
         "sandboxed-containers",
@@ -58964,6 +59673,16 @@
       "channel": "stable"
     },
     {
+      "package": "secrets-store-csi-driver-operator",
+      "name": "secrets-store-csi-driver-operator",
+      "version": "4.21.0-202612101525",
+      "keywords": [
+        "storage"
+      ],
+      "description": "Install and configure Secrets Store CSI driver.",
+      "channel": "stable"
+    },
+    {
       "package": "security-profiles-operator",
       "name": "security-profiles-operator",
       "version": "0.10.0",
@@ -59078,23 +59797,7 @@
     {
       "package": "self-node-remediation",
       "name": "self-node-remediation",
-      "version": "0.11.0",
-      "keywords": [
-        "fencing",
-        "remediation",
-        "auto-healing",
-        "recovery",
-        "high-availability",
-        "baremetal",
-        "SNR"
-      ],
-      "description": "Self Node Remediation Operator for remediate itself in case of a failure.",
-      "channel": "stable"
-    },
-    {
-      "package": "self-node-remediation",
-      "name": "self-node-remediation",
-      "version": "0.11.1",
+      "version": "0.11.2",
       "keywords": [
         "fencing",
         "remediation",
@@ -59127,6 +59830,22 @@
       "package": "self-node-remediation",
       "name": "self-node-remediation",
       "version": "0.12.1",
+      "keywords": [
+        "fencing",
+        "remediation",
+        "auto-healing",
+        "recovery",
+        "high-availability",
+        "baremetal",
+        "SNR"
+      ],
+      "description": "Self Node Remediation Operator for remediate itself in case of a failure.",
+      "channel": "stable"
+    },
+    {
+      "package": "self-node-remediation",
+      "name": "self-node-remediation",
+      "version": "0.12.2",
       "keywords": [
         "fencing",
         "remediation",
@@ -63068,6 +63787,18 @@
       "channel": "stable"
     },
     {
+      "package": "smb-csi-driver-operator",
+      "name": "smb-csi-driver-operator",
+      "version": "4.21.0-202612101525",
+      "keywords": [
+        "storage",
+        "smb",
+        "cifs"
+      ],
+      "description": "Install and configure CIFS/SMB CSI driver.",
+      "channel": "stable"
+    },
+    {
       "package": "sriov-network-operator",
       "name": "sriov-network-operator",
       "version": "4.21.0-202601130153",
@@ -63500,6 +64231,18 @@
       "channel": "stable"
     },
     {
+      "package": "sriov-network-operator",
+      "name": "sriov-network-operator",
+      "version": "4.21.0-202612101525",
+      "keywords": [
+        "network",
+        "sr-iov",
+        "sriov"
+      ],
+      "description": "An operator for configuring SR-IOV components and initializing SRIOV network devices in Openshift cluster.",
+      "channel": "stable"
+    },
+    {
       "package": "storage-based-remediation",
       "name": "storage-based-remediation",
       "version": "0.2.0",
@@ -63580,6 +64323,19 @@
       "package": "submariner",
       "name": "submariner",
       "version": "0.24.1",
+      "keywords": [
+        "multi-cluster",
+        "ipsec",
+        "tunnel",
+        "submariner-operator"
+      ],
+      "description": "Creates and manages Submariner deployments.",
+      "channel": "stable-0.24"
+    },
+    {
+      "package": "submariner",
+      "name": "submariner",
+      "version": "0.24.3",
       "keywords": [
         "multi-cluster",
         "ipsec",
@@ -64071,6 +64827,21 @@
       "package": "support-log-gather-operator",
       "name": "support-log-gather-operator",
       "version": "4.21.0-202611202020",
+      "keywords": [
+        "kubernetes",
+        "openshift",
+        "monitoring",
+        "diagnostics",
+        "must-gather",
+        "support"
+      ],
+      "description": "Operator to enable CEE to collect must-gathers from OSDv4 clusters",
+      "channel": "tech-preview"
+    },
+    {
+      "package": "support-log-gather-operator",
+      "name": "support-log-gather-operator",
+      "version": "4.21.0-202612101525",
       "keywords": [
         "kubernetes",
         "openshift",
@@ -64762,6 +65533,18 @@
       "channel": "stable"
     },
     {
+      "package": "trustee-operator",
+      "name": "trustee-operator",
+      "version": "1.3.0",
+      "keywords": [
+        "trustee",
+        "Confidential Computing",
+        "Attestation"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
       "package": "vertical-pod-autoscaler",
       "name": "vertical-pod-autoscaler",
       "version": "4.21.0-202601121715",
@@ -65233,6 +66016,19 @@
       "package": "vertical-pod-autoscaler",
       "name": "vertical-pod-autoscaler",
       "version": "4.21.0-202611211234",
+      "keywords": [
+        "verticalpodautoscaler",
+        "vpa",
+        "autoscaling",
+        "scaling"
+      ],
+      "description": "An operator to run the OpenShift Vertical Pod Autoscaler. Vertical Pod Autoscaler (VPA) can be configured to monitor a workload's resource utilization, and then adjust its CPU and memory limits by updating the pod (future) or restarting the pod with updated limits.",
+      "channel": "stable"
+    },
+    {
+      "package": "vertical-pod-autoscaler",
+      "name": "vertical-pod-autoscaler",
+      "version": "4.21.0-202612101525",
       "keywords": [
         "verticalpodautoscaler",
         "vpa",
@@ -66227,7 +67023,7 @@
       "channel": "stable"
     }
   ],
-  "count": 4743,
+  "count": 4800,
   "source": "opm",
-  "timestamp": "2026-12-10T08:23:23.966542"
+  "timestamp": "2026-12-16T08:23:05.772541"
 }

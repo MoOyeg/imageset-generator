@@ -708,7 +708,8 @@
       "compliance-operator"
     ],
     "secrets-management.openshift.io/v1alpha1/SecretsManagementConfig": [
-      "console-plugin-operator"
+      "console-plugin-operator",
+      "external-secrets-management-console-operator"
     ],
     "secscan.quay.redhat.com/v1alpha1/ImageManifestVuln": [
       "container-security-operator"
@@ -2643,5 +2644,5 @@
       "volsync-product"
     ]
   },
-  "timestamp": "2026-12-10T08:24:53.139104"
+  "timestamp": "2026-12-16T08:24:32.919413"
 }

@@ -88,6 +88,31 @@
         }
       ]
     },
+    "krkn-operator-acm": {
+      "requires_packages": [
+        {
+          "packageName": "krkn-operator",
+          "versionRange": ">=1.0.1"
+        }
+      ],
+      "requires_gvks": [
+        {
+          "group": "krkn.krkn-chaos.dev",
+          "kind": "KrknOperatorTargetProvider",
+          "version": "v1alpha1"
+        },
+        {
+          "group": "krkn.krkn-chaos.dev",
+          "kind": "KrknOperatorTargetProviderConfig",
+          "version": "v1alpha1"
+        },
+        {
+          "group": "krkn.krkn-chaos.dev",
+          "kind": "KrknTargetRequest",
+          "version": "v1alpha1"
+        }
+      ]
+    },
     "l5-operator": {
       "requires_packages": [
         {
@@ -197,6 +222,21 @@
         }
       ],
       "requires_gvks": []
+    },
+    "rabbitmq-messaging-topology-operator": {
+      "requires_packages": [
+        {
+          "packageName": "rabbitmq-cluster-operator",
+          "versionRange": ">2.0.0"
+        }
+      ],
+      "requires_gvks": [
+        {
+          "group": "rabbitmq.com",
+          "kind": "RabbitmqCluster",
+          "version": "v1beta1"
+        }
+      ]
     },
     "silicom-sts-operator": {
       "requires_packages": [
@@ -747,6 +787,9 @@
       "ack-fsx-controller"
     ],
     "fsx.services.k8s.aws/v1alpha1/Volume": [
+      "ack-fsx-controller"
+    ],
+    "fsx.services.k8s.aws/v1alpha1/Snapshot": [
       "ack-fsx-controller"
     ],
     "glue.services.k8s.aws/v1alpha1/Job": [
@@ -1788,6 +1831,12 @@
     "clickhouse.com/v1alpha1/KeeperCluster": [
       "clickhouse-operator"
     ],
+    "clickhouse.com/v1alpha2/ClickHouseCluster": [
+      "clickhouse-operator"
+    ],
+    "clickhouse.com/v1alpha2/KeeperCluster": [
+      "clickhouse-operator"
+    ],
     "clustertemplate.openshift.io/v1alpha1/ClusterTemplate": [
       "cluster-aas-operator"
     ],
@@ -2677,6 +2726,9 @@
     "keycloak.hostzero.com/v1beta1/KeycloakUserCredential": [
       "hostzero-keycloak-operator"
     ],
+    "keycloak.hostzero.com/v1beta1/KeycloakRealmLocalization": [
+      "hostzero-keycloak-operator"
+    ],
     "hyperfoil.io/v1alpha2/Hyperfoil": [
       "hyperfoil-bundle"
     ],
@@ -2799,6 +2851,18 @@
     ],
     "redhatcop.redhat.io/v1alpha1/KeepalivedGroup": [
       "keepalived-operator"
+    ],
+    "kepler.system.sustainable.computing.io/v1alpha1/Kepler": [
+      "kepler-operator"
+    ],
+    "kepler.system.sustainable.computing.io/v1alpha1/KeplerInternal": [
+      "kepler-operator"
+    ],
+    "kepler.system.sustainable.computing.io/v1alpha1/PowerMonitor": [
+      "kepler-operator"
+    ],
+    "kepler.system.sustainable.computing.io/v1alpha1/PowerMonitorInternal": [
+      "kepler-operator"
     ],
     "keycloak.org/v1alpha1/Keycloak": [
       "keycloak-operator"
@@ -3000,6 +3064,36 @@
     ],
     "korrel8r.openshift.io/v1alpha1/Korrel8r": [
       "korrel8r"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknFileType": [
+      "krkn-operator"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknGraphRun": [
+      "krkn-operator"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknOperatorTarget": [
+      "krkn-operator"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknOperatorTargetProvider": [
+      "krkn-operator"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknOperatorTargetProviderConfig": [
+      "krkn-operator"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknScenarioRun": [
+      "krkn-operator"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknTargetRequest": [
+      "krkn-operator"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknUser": [
+      "krkn-operator"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknUserGroup": [
+      "krkn-operator"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknCategory": [
+      "krkn-operator"
     ],
     "core.kubebrowser.io/v1alpha1/Browser": [
       "kubebrowser"
@@ -3645,6 +3739,48 @@
     ],
     "repo-manager.pulpproject.org/v1beta2/PulpRestore": [
       "pulp-operator"
+    ],
+    "rabbitmq.com/v1beta1/RabbitmqCluster": [
+      "rabbitmq-cluster-operator"
+    ],
+    "rabbitmq.com/v1beta1/Binding": [
+      "rabbitmq-messaging-topology-operator"
+    ],
+    "rabbitmq.com/v1beta1/Exchange": [
+      "rabbitmq-messaging-topology-operator"
+    ],
+    "rabbitmq.com/v1beta1/Federation": [
+      "rabbitmq-messaging-topology-operator"
+    ],
+    "rabbitmq.com/v1beta1/Permission": [
+      "rabbitmq-messaging-topology-operator"
+    ],
+    "rabbitmq.com/v1beta1/Policy": [
+      "rabbitmq-messaging-topology-operator"
+    ],
+    "rabbitmq.com/v1beta1/Queue": [
+      "rabbitmq-messaging-topology-operator"
+    ],
+    "rabbitmq.com/v1beta1/SchemaReplication": [
+      "rabbitmq-messaging-topology-operator"
+    ],
+    "rabbitmq.com/v1beta1/Shovel": [
+      "rabbitmq-messaging-topology-operator"
+    ],
+    "rabbitmq.com/v1alpha1/SuperStream": [
+      "rabbitmq-messaging-topology-operator"
+    ],
+    "rabbitmq.com/v1beta1/TopicPermission": [
+      "rabbitmq-messaging-topology-operator"
+    ],
+    "rabbitmq.com/v1beta1/User": [
+      "rabbitmq-messaging-topology-operator"
+    ],
+    "rabbitmq.com/v1beta1/Vhost": [
+      "rabbitmq-messaging-topology-operator"
+    ],
+    "rabbitmq.com/v1beta1/OperatorPolicy": [
+      "rabbitmq-messaging-topology-operator"
     ],
     "redis.redis.opstreelabs.in/v1beta1/Redis": [
       "redis-operator"
@@ -4616,5 +4752,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-12-10T08:27:12.095837"
+  "timestamp": "2026-12-16T08:26:52.287967"
 }

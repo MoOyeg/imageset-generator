@@ -459,6 +459,18 @@
       "bamoe-kogito-operator",
       "rhpam-kogito-operator"
     ],
+    "networking.openshift.io/v1alpha1/CUDNBgpConfig": [
+      "bgp-cloud-connector"
+    ],
+    "networking.openshift.io/v1alpha1/CUDNBgpRouting": [
+      "bgp-cloud-connector"
+    ],
+    "networking.openshift.io/v1beta1/BGPCloudConfiguration": [
+      "bgp-cloud-connector"
+    ],
+    "networking.openshift.io/v1beta1/BGPRouting": [
+      "bgp-cloud-connector"
+    ],
     "app.kiegroup.org/v1/KieApp": [
       "businessautomation-operator"
     ],
@@ -608,6 +620,9 @@
     ],
     "operator.gatekeeper.sh/v1alpha1/Gatekeeper": [
       "gatekeeper-operator-product"
+    ],
+    "operator.openshift.io/v1/JobSetOperator": [
+      "job-set"
     ],
     "web.servers.org/v1alpha1/WebServer": [
       "jws-operator"
@@ -1011,6 +1026,12 @@
     "ramendr.openshift.io/v1alpha1/DRPolicy": [
       "odr-hub-operator"
     ],
+    "operator.openshift.io/v1alpha1/OpenShiftBuild": [
+      "openshift-builds-operator"
+    ],
+    "operator.shipwright.io/v1alpha1/ShipwrightBuild": [
+      "openshift-builds-operator"
+    ],
     "acme.cert-manager.io/v1/Challenge": [
       "openshift-cert-manager-operator"
     ],
@@ -1049,6 +1070,33 @@
     ],
     "policy.cert-manager.io/v1alpha1/CertificateRequestPolicy": [
       "openshift-cert-manager-operator"
+    ],
+    "keda.sh/v1alpha1/ClusterTriggerAuthentication": [
+      "openshift-custom-metrics-autoscaler-operator"
+    ],
+    "keda.sh/v1alpha1/KedaController": [
+      "openshift-custom-metrics-autoscaler-operator"
+    ],
+    "keda.sh/v1alpha1/ScaledJob": [
+      "openshift-custom-metrics-autoscaler-operator"
+    ],
+    "keda.sh/v1alpha1/ScaledObject": [
+      "openshift-custom-metrics-autoscaler-operator"
+    ],
+    "keda.sh/v1alpha1/TriggerAuthentication": [
+      "openshift-custom-metrics-autoscaler-operator"
+    ],
+    "eventing.keda.sh/v1alpha1/CloudEventSource": [
+      "openshift-custom-metrics-autoscaler-operator"
+    ],
+    "eventing.keda.sh/v1alpha1/ClusterCloudEventSource": [
+      "openshift-custom-metrics-autoscaler-operator"
+    ],
+    "http.keda.sh/v1alpha1/HTTPScaledObject": [
+      "openshift-custom-metrics-autoscaler-operator"
+    ],
+    "http.keda.sh/v1beta1/InterceptorRoute": [
+      "openshift-custom-metrics-autoscaler-operator"
     ],
     "external-secrets.io/v1/ClusterExternalSecret": [
       "openshift-external-secrets-operator"
@@ -1304,6 +1352,18 @@
     ],
     "servicebinding.io/v1beta1/ServiceBinding": [
       "rh-service-binding-operator"
+    ],
+    "k8s.keycloak.org/v2alpha1/Keycloak": [
+      "rhbk-operator"
+    ],
+    "k8s.keycloak.org/v2alpha1/KeycloakRealmImport": [
+      "rhbk-operator"
+    ],
+    "k8s.keycloak.org/v2beta1/Keycloak": [
+      "rhbk-operator"
+    ],
+    "k8s.keycloak.org/v2beta1/KeycloakRealmImport": [
+      "rhbk-operator"
     ],
     "extensions.kuadrant.io/v1alpha1/OIDCPolicy": [
       "rhcl-operator"
@@ -1681,5 +1741,5 @@
       "volsync-product"
     ]
   },
-  "timestamp": "2026-12-10T08:25:49.213238"
+  "timestamp": "2026-12-16T08:25:26.978059"
 }

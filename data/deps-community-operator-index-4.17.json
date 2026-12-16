@@ -1951,6 +1951,12 @@
     "clickhouse.com/v1alpha1/KeeperCluster": [
       "clickhouse-operator"
     ],
+    "clickhouse.com/v1alpha2/ClickHouseCluster": [
+      "clickhouse-operator"
+    ],
+    "clickhouse.com/v1alpha2/KeeperCluster": [
+      "clickhouse-operator"
+    ],
     "clustertemplate.openshift.io/v1alpha1/ClusterTemplate": [
       "cluster-aas-operator"
     ],
@@ -2973,6 +2979,9 @@
       "hostzero-keycloak-operator"
     ],
     "keycloak.hostzero.com/v1beta1/KeycloakUserCredential": [
+      "hostzero-keycloak-operator"
+    ],
+    "keycloak.hostzero.com/v1beta1/KeycloakRealmLocalization": [
       "hostzero-keycloak-operator"
     ],
     "hyperfoil.io/v1alpha2/Hyperfoil": [
@@ -5205,5 +5214,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-12-10T08:18:11.017243"
+  "timestamp": "2026-12-16T08:17:46.048857"
 }
