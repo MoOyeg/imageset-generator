@@ -5444,6 +5444,20 @@
     {
       "package": "cp-fko",
       "name": "cp-fko",
+      "version": "1.13.0-cp8",
+      "keywords": [
+        "Confluent",
+        "Flink",
+        "Kubernetes",
+        "Operator",
+        "FKO"
+      ],
+      "description": "Flink Kubernetes Operator manages the complete deployment lifecycle of Apache Flink applications.",
+      "channel": "stable-v1.13"
+    },
+    {
+      "package": "cp-fko",
+      "name": "cp-fko",
       "version": "1.14.0-cp1",
       "channel": "stable-v1.14"
     },
@@ -5463,6 +5477,20 @@
       "package": "cp-fko",
       "name": "cp-fko",
       "version": "1.14.0-cp5",
+      "keywords": [
+        "Confluent",
+        "Flink",
+        "Kubernetes",
+        "Operator",
+        "FKO"
+      ],
+      "description": "Flink Kubernetes Operator manages the complete deployment lifecycle of Apache Flink applications.",
+      "channel": "stable-v1.14"
+    },
+    {
+      "package": "cp-fko",
+      "name": "cp-fko",
+      "version": "1.14.0-cp6",
       "keywords": [
         "Confluent",
         "Flink",
@@ -5502,6 +5530,20 @@
     {
       "package": "cp-fko",
       "name": "cp-fko",
+      "version": "1.15.0-cp6",
+      "keywords": [
+        "Confluent",
+        "Flink",
+        "Kubernetes",
+        "Operator",
+        "FKO"
+      ],
+      "description": "Flink Kubernetes Operator manages the complete deployment lifecycle of Apache Flink applications.",
+      "channel": "stable-v1.15"
+    },
+    {
+      "package": "cp-fko",
+      "name": "cp-fko",
       "version": "1.16.1-cp1",
       "channel": "stable"
     },
@@ -5509,6 +5551,20 @@
       "package": "cp-fko",
       "name": "cp-fko",
       "version": "1.16.1-cp2",
+      "keywords": [
+        "Confluent",
+        "Flink",
+        "Kubernetes",
+        "Operator",
+        "FKO"
+      ],
+      "description": "Flink Kubernetes Operator manages the complete deployment lifecycle of Apache Flink applications.",
+      "channel": "stable"
+    },
+    {
+      "package": "cp-fko",
+      "name": "cp-fko",
+      "version": "1.16.1-cp3",
       "keywords": [
         "Confluent",
         "Flink",
@@ -7023,6 +7079,20 @@
       "channel": "alpha"
     },
     {
+      "package": "dxoperator-v2",
+      "name": "dxoperator-v2",
+      "version": "2.0.90",
+      "keywords": [
+        "sql server",
+        "availability group",
+        "always on",
+        "availability",
+        "mssql"
+      ],
+      "description": "DxOperator by DH2i automates the lifecycle of cloud-native Microsoft SQL Server Availability Group database operations.",
+      "channel": "alpha"
+    },
+    {
       "package": "dynatrace-operator",
       "name": "dynatrace-operator",
       "version": "1.10.2",
@@ -8342,161 +8412,21 @@
     {
       "package": "gitlab-operator-kubernetes",
       "name": "gitlab-operator-kubernetes",
-      "version": "3.2.0",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.2.1",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.2.2",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.2.3",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.2.4",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.3.0",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.3.1",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.3.2",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.4.0",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.4.1",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.4.2",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.5.0",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.5.1",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.5.2",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.5.3",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.5.4",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.5.5",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.5.6",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.6.0",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.6.1",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.6.2",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.6.3",
-      "keywords": [
-        "GitLab",
-        "DevOps",
-        "CI/CD",
-        "DAST",
-        "SAST"
-      ],
-      "description": "The GitLab operator is responsible for managing the full lifecycle of GitLab instances in your Kubernetes or Openshift container platforms.",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
-      "version": "3.6.4",
-      "keywords": [
-        "GitLab",
-        "DevOps",
-        "CI/CD",
-        "DAST",
-        "SAST"
-      ],
-      "description": "The GitLab operator is responsible for managing the full lifecycle of GitLab instances in your Kubernetes or Openshift container platforms.",
-      "channel": "stable"
-    },
-    {
-      "package": "gitlab-operator-kubernetes",
-      "name": "gitlab-operator-kubernetes",
       "version": "3.6.5",
+      "keywords": [
+        "GitLab",
+        "DevOps",
+        "CI/CD",
+        "DAST",
+        "SAST"
+      ],
+      "description": "The GitLab operator is responsible for managing the full lifecycle of GitLab instances in your Kubernetes or Openshift container platforms.",
+      "channel": "stable"
+    },
+    {
+      "package": "gitlab-operator-kubernetes",
+      "name": "gitlab-operator-kubernetes",
+      "version": "3.7.0",
       "keywords": [
         "GitLab",
         "DevOps",
@@ -9675,7 +9605,7 @@
     {
       "package": "ibm-data-reporter-operator",
       "name": "ibm-data-reporter-operator",
-      "version": "2.25.0",
+      "version": "2.25.1",
       "keywords": [
         "red hat marketplace",
         "operators"
@@ -9686,7 +9616,7 @@
     {
       "package": "ibm-metrics-operator",
       "name": "ibm-metrics-operator",
-      "version": "2.25.0",
+      "version": "2.25.1",
       "keywords": [
         "red hat marketplace",
         "operators",
@@ -10755,6 +10685,18 @@
     {
       "package": "instana-agent-operator",
       "name": "instana-agent-operator",
+      "version": "2.2.25",
+      "keywords": [
+        "monitoring",
+        "APM",
+        "Instana"
+      ],
+      "description": "Fully automated Application Performance Monitoring (APM) for microservices.",
+      "channel": "stable"
+    },
+    {
+      "package": "instana-agent-operator",
+      "name": "instana-agent-operator",
       "version": "2.2.4",
       "channel": "stable"
     },
@@ -11774,6 +11716,18 @@
       "package": "k10-kasten-operator-rhmp",
       "name": "k10-kasten-operator-rhmp",
       "version": "9.0.12",
+      "keywords": [
+        "kubernetes",
+        "storage",
+        "data-management"
+      ],
+      "description": "Kasten data management platform for OpenShift, The Market Leader for Kubernetes Backup and DR",
+      "channel": "stable"
+    },
+    {
+      "package": "k10-kasten-operator-rhmp",
+      "name": "k10-kasten-operator-rhmp",
+      "version": "9.0.13",
       "keywords": [
         "kubernetes",
         "storage",
@@ -13472,12 +13426,12 @@
     {
       "package": "mediation-openstack-operator",
       "name": "mediation-openstack-operator",
-      "version": "8.21.50",
+      "version": "8.22.0",
       "keywords": [
         "monitoring"
       ],
       "description": "",
-      "channel": "stable"
+      "channel": "beta"
     },
     {
       "package": "mediation-openstack-operator",
@@ -14341,6 +14295,28 @@
       "package": "netai-demo-operator",
       "name": "netai-demo-operator",
       "version": "0.0.1",
+      "keywords": [
+        "energaize",
+        "scaling",
+        "scale",
+        "manage",
+        "forecast",
+        "cells",
+        "5g",
+        "networking",
+        "net",
+        "ai",
+        "network",
+        "telecommunication",
+        "xapp"
+      ],
+      "description": "Net AI Operator that uses EnergAIze engine forecasts to scale Red Hat OpenShift resources.",
+      "channel": "alpha"
+    },
+    {
+      "package": "netai-demo-operator",
+      "name": "netai-demo-operator",
+      "version": "0.0.2",
       "keywords": [
         "energaize",
         "scaling",
@@ -16026,6 +16002,27 @@
     {
       "package": "pg4k-pgd",
       "name": "pg4k-pgd",
+      "version": "1.2.3",
+      "keywords": [
+        "postgresql",
+        "distributed",
+        "postgres",
+        "database",
+        "sql",
+        "cloud",
+        "native",
+        "edb",
+        "enterprisedb",
+        "cnp",
+        "pg4k",
+        "pgd"
+      ],
+      "description": "EDB Postgres Distributed for Kubernetes is an operator designed to manage EDB Postgres Distributed (PGD) v5 workloads on Kubernetes both in a single Kubernetes cluster or across multiple ones.",
+      "channel": "stable"
+    },
+    {
+      "package": "pg4k-pgd",
+      "name": "pg4k-pgd",
       "version": "2.0.0",
       "keywords": [
         "postgresql",
@@ -16111,6 +16108,27 @@
       "package": "pg4k-pgd",
       "name": "pg4k-pgd",
       "version": "2.2.0",
+      "keywords": [
+        "postgresql",
+        "distributed",
+        "postgres",
+        "database",
+        "sql",
+        "cloud",
+        "native",
+        "edb",
+        "enterprisedb",
+        "cnp",
+        "pg4k",
+        "pgd"
+      ],
+      "description": "EDB Postgres Distributed for Kubernetes is an operator designed to manage EDB Postgres Distributed (PGD) workloads on Kubernetes both in a single Kubernetes cluster or across multiple ones.",
+      "channel": "stable-v2"
+    },
+    {
+      "package": "pg4k-pgd",
+      "name": "pg4k-pgd",
+      "version": "2.2.1",
       "keywords": [
         "postgresql",
         "distributed",
@@ -16832,6 +16850,20 @@
       "package": "portworx-certified",
       "name": "portworx-certified",
       "version": "26.5.0",
+      "keywords": [
+        "portworx",
+        "persistent storage",
+        "storage",
+        "cloud native",
+        "open source"
+      ],
+      "description": "Cloud native storage solution for production workloads",
+      "channel": "alpha"
+    },
+    {
+      "package": "portworx-certified",
+      "name": "portworx-certified",
+      "version": "26.5.1",
       "keywords": [
         "portworx",
         "persistent storage",
@@ -19181,6 +19213,19 @@
     {
       "package": "scaleops-operator",
       "name": "scaleops-operator",
+      "version": "1.36.13",
+      "keywords": [
+        "vertical scaling",
+        "horizontal scaling",
+        "node optimization",
+        "application runtime"
+      ],
+      "description": "ScaleOps is the industry-first Kubernetes Optimization Platform that automatically adjusts Compute Resources to changes in real-time, streamlining a new Kubernetes experience for engineering teams.\\n\\nScaleOps eliminates 80% of Kubernetes cloud spending, frees engineers from repeated ongoing configurations, and proactively ensures SLAs are always achieved.\\n\\nInstallation takes only 2 minutes, and value is provided immediately. Starting from read-only recommendations to continuous and automatic pod optimization during runtime with zero disruption.\\n\\nBattle-tested on some of the most critical production clusters in full automation mode. Trusted by industry leaders, such as Wiz, Outbrain, SentinelOne, Outreach, Cato Networks, and many others!\\n\\nContact [us](mailto:team@scaleops.com) to start your free trial today",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
       "version": "1.36.2",
       "keywords": [
         "vertical scaling",
@@ -20546,6 +20591,38 @@
       "channel": "candidate"
     },
     {
+      "package": "stackgres-certified",
+      "name": "stackgres-certified",
+      "version": "1.19.7",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "rdbms",
+        "open source",
+        "ongres"
+      ],
+      "description": "The most advanced Postgres Enterprise Platform.\\nFully Open Source.\\n",
+      "channel": "candidate"
+    },
+    {
+      "package": "stackgres-certified",
+      "name": "stackgres-certified",
+      "version": "1.19.8",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "rdbms",
+        "open source",
+        "ongres"
+      ],
+      "description": "The most advanced Postgres Enterprise Platform.\\nFully Open Source.\\n",
+      "channel": "candidate"
+    },
+    {
       "package": "strategy-operator",
       "name": "strategy-operator",
       "version": "26.11.1",
@@ -21745,6 +21822,16 @@
     {
       "package": "uma-admin-operator",
       "name": "uma-admin-operator",
+      "version": "2026.11.4-64",
+      "keywords": [
+        "uma-admin-operator"
+      ],
+      "description": "The DX Operational Observability Universal Monitoring Agent Admin For Multi-tenancy installs the UMA Admin deployment on a cluster. This deployment is required for the Cluster Administrator to view the DX APM cluster performance metrics. This UMA Admin capability provides the Cluster Administrator with complete cluster monitoring visibility. Installing the UMA Admin deployment requires admin privileges and the Application Administrator install the UMA Team capability.",
+      "channel": "alpha"
+    },
+    {
+      "package": "uma-admin-operator",
+      "name": "uma-admin-operator",
       "version": "2026.12.0-7",
       "keywords": [
         "uma-admin-operator"
@@ -21811,16 +21898,6 @@
       ],
       "description": "The DX Operational Observability Universal Monitoring Agent Admin For Multi-tenancy installs the UMA Admin deployment on a cluster. This deployment is required for the Cluster Administrator to view the DX APM cluster performance metrics. This UMA Admin capability provides the Cluster Administrator with complete cluster monitoring visibility. Installing the UMA Admin deployment requires admin privileges and the Application Administrator install the UMA Team capability.",
       "channel": "2026.8"
-    },
-    {
-      "package": "uma-admin-operator",
-      "name": "uma-admin-operator",
-      "version": "2026.9.0-2221",
-      "keywords": [
-        "uma-admin-operator"
-      ],
-      "description": "The DX Operational Observability Universal Monitoring Agent Admin For Multi-tenancy installs the UMA Admin deployment on a cluster. This deployment is required for the Cluster Administrator to view the DX APM cluster performance metrics. This UMA Admin capability provides the Cluster Administrator with complete cluster monitoring visibility. Installing the UMA Admin deployment requires admin privileges and the Application Administrator install the UMA Team capability.",
-      "channel": "alpha"
     },
     {
       "package": "uma-operator",
@@ -21875,6 +21952,16 @@
     {
       "package": "uma-operator",
       "name": "uma-operator",
+      "version": "2026.11.4-64",
+      "keywords": [
+        "uma-operator"
+      ],
+      "description": "The Universal Monitoring Agent for Openshift (UMA for Openshift) acts as single deployment that automatically discovers and monitors cloud and container infrastructures and containerized application processes.",
+      "channel": "alpha"
+    },
+    {
+      "package": "uma-operator",
+      "name": "uma-operator",
       "version": "2026.12.0-7",
       "keywords": [
         "uma-operator"
@@ -21941,16 +22028,6 @@
       ],
       "description": "The Universal Monitoring Agent for Openshift (UMA for Openshift) acts as single deployment that automatically discovers and monitors cloud and container infrastructures and containerized application processes.",
       "channel": "2026.8"
-    },
-    {
-      "package": "uma-operator",
-      "name": "uma-operator",
-      "version": "2026.9.0-2221",
-      "keywords": [
-        "uma-operator"
-      ],
-      "description": "The Universal Monitoring Agent for Openshift (UMA for Openshift) acts as single deployment that automatically discovers and monitors cloud and container infrastructures and containerized application processes.",
-      "channel": "alpha"
     },
     {
       "package": "uma-team-operator",
@@ -23161,7 +23238,7 @@
       "channel": "stable"
     }
   ],
-  "count": 2008,
+  "count": 2000,
   "source": "opm",
-  "timestamp": "2026-12-16T08:20:35.922133"
+  "timestamp": "2026-12-19T08:26:12.570837"
 }

@@ -109,6 +109,25 @@
       ],
       "requires_gvks": []
     },
+    "pg4k-pgd": {
+      "requires_packages": [
+        {
+          "packageName": "cert-manager",
+          "versionRange": ">1.10.0"
+        },
+        {
+          "packageName": "cloud-native-postgresql",
+          "versionRange": ">=1.22.0 <1.23.0"
+        }
+      ],
+      "requires_gvks": [
+        {
+          "group": "cert-manager.io",
+          "kind": "Certificate",
+          "version": "v1"
+        }
+      ]
+    },
     "tenant-operator": {
       "requires_packages": [
         {
@@ -1791,6 +1810,18 @@
     "ps.percona.com/v1/PerconaServerMySQLRestore": [
       "percona-server-mysql-operator-certified"
     ],
+    "pgd.k8s.enterprisedb.io/v1beta1/PGDGroup": [
+      "pg4k-pgd"
+    ],
+    "pgd.k8s.enterprisedb.io/v1beta1/PGDGroupCleanup": [
+      "pg4k-pgd"
+    ],
+    "pgd.k8s.enterprisedb.io/v1beta1/ClusterImageCatalog": [
+      "pg4k-pgd"
+    ],
+    "pgd.k8s.enterprisedb.io/v1beta1/ImageCatalog": [
+      "pg4k-pgd"
+    ],
     "core.libopenstorage.org/v1/StorageCluster": [
       "portworx-certified"
     ],
@@ -2839,5 +2870,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-12-16T08:24:49.839001"
+  "timestamp": "2026-12-19T08:30:34.248182"
 }

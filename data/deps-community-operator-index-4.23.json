@@ -881,6 +881,12 @@
     "networkfirewall.services.k8s.aws/v1alpha1/RuleGroup": [
       "ack-networkfirewall-controller"
     ],
+    "networkmanager.services.k8s.aws/v1alpha1/GlobalNetwork": [
+      "ack-networkmanager-controller"
+    ],
+    "networkmanager.services.k8s.aws/v1alpha1/VPCAttachment": [
+      "ack-networkmanager-controller"
+    ],
     "opensearchserverless.services.k8s.aws/v1alpha1/SecurityPolicy": [
       "ack-opensearchserverless-controller"
     ],
@@ -2475,6 +2481,9 @@
     "github-practice.boxboat.com/v1alpha1/ActionsRunnerController": [
       "github-arc-operator"
     ],
+    "apps.gitlab.com/v1beta1/GitLab": [
+      "gitlab-operator-kubernetes"
+    ],
     "primer.gitops.io/v1alpha1/Export": [
       "gitops-primer"
     ],
@@ -3379,6 +3388,51 @@
     "charts.pelorus.dora-metrics.io/v1alpha1/Pelorus": [
       "pelorus-operator"
     ],
+    "psmdb.percona.com/v1/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1-10-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1-11-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1-12-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1-2-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1-3-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1-4-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1-5-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1-6-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1-7-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1-8-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1-9-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1/PerconaServerMongoDBBackup": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1/PerconaServerMongoDBClusterSync": [
+      "percona-server-mongodb-operator"
+    ],
+    "psmdb.percona.com/v1/PerconaServerMongoDBRestore": [
+      "percona-server-mongodb-operator"
+    ],
     "pxc.percona.com/v1alpha1/PerconaXtraDBBackup": [
       "percona-xtradb-cluster-operator"
     ],
@@ -4226,5 +4280,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-12-16T08:25:55.744395"
+  "timestamp": "2026-12-19T08:31:41.129369"
 }

@@ -435,6 +435,15 @@
     "web.servers.org/v1alpha1/WebServer": [
       "jws-operator"
     ],
+    "kiali.io/v1alpha1/Kiali": [
+      "kiali-ossm"
+    ],
+    "monitoring.kiali.io/v1alpha1/MonitoringDashboard": [
+      "kiali-ossm"
+    ],
+    "kiali.io/v1alpha1/OSSMConsole": [
+      "kiali-ossm"
+    ],
     "cdi.kubevirt.io/v1alpha1/CDI": [
       "kubevirt-hyperconverged"
     ],
@@ -808,6 +817,138 @@
     "registry.apicur.io/v1/ApicurioRegistry": [
       "service-registry-operator"
     ],
+    "extensions.istio.io/v1alpha1/WasmPlugin": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1/DestinationRule": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1alpha3/DestinationRule": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1beta1/DestinationRule": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1alpha3/EnvoyFilter": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1/Gateway": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1alpha3/Gateway": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1beta1/Gateway": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1beta1/ProxyConfig": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1/ServiceEntry": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1alpha3/ServiceEntry": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1beta1/ServiceEntry": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1/Sidecar": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1alpha3/Sidecar": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1beta1/Sidecar": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1/VirtualService": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1alpha3/VirtualService": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1beta1/VirtualService": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1/WorkloadEntry": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1alpha3/WorkloadEntry": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1beta1/WorkloadEntry": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1/WorkloadGroup": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1alpha3/WorkloadGroup": [
+      "servicemeshoperator3"
+    ],
+    "networking.istio.io/v1beta1/WorkloadGroup": [
+      "servicemeshoperator3"
+    ],
+    "sailoperator.io/v1/Istio": [
+      "servicemeshoperator3"
+    ],
+    "sailoperator.io/v1/IstioCNI": [
+      "servicemeshoperator3"
+    ],
+    "sailoperator.io/v1/IstioRevision": [
+      "servicemeshoperator3"
+    ],
+    "sailoperator.io/v1/IstioRevisionTag": [
+      "servicemeshoperator3"
+    ],
+    "sailoperator.io/v1alpha1/ZTunnel": [
+      "servicemeshoperator3"
+    ],
+    "security.istio.io/v1/AuthorizationPolicy": [
+      "servicemeshoperator3"
+    ],
+    "security.istio.io/v1beta1/AuthorizationPolicy": [
+      "servicemeshoperator3"
+    ],
+    "security.istio.io/v1/PeerAuthentication": [
+      "servicemeshoperator3"
+    ],
+    "security.istio.io/v1beta1/PeerAuthentication": [
+      "servicemeshoperator3"
+    ],
+    "security.istio.io/v1/RequestAuthentication": [
+      "servicemeshoperator3"
+    ],
+    "security.istio.io/v1beta1/RequestAuthentication": [
+      "servicemeshoperator3"
+    ],
+    "telemetry.istio.io/v1/Telemetry": [
+      "servicemeshoperator3"
+    ],
+    "telemetry.istio.io/v1alpha1/Telemetry": [
+      "servicemeshoperator3"
+    ],
+    "sailoperator.io/v1alpha1/Istio": [
+      "servicemeshoperator3"
+    ],
+    "sailoperator.io/v1alpha1/IstioCNI": [
+      "servicemeshoperator3"
+    ],
+    "sailoperator.io/v1alpha1/IstioRevision": [
+      "servicemeshoperator3"
+    ],
+    "sailoperator.io/v1alpha1/RemoteIstio": [
+      "servicemeshoperator3"
+    ],
+    "sailoperator.io/v1alpha1/IstioRevisionTag": [
+      "servicemeshoperator3"
+    ],
+    "sailoperator.io/v1/ZTunnel": [
+      "servicemeshoperator3"
+    ],
+    "extensions.istio.io/v1alpha1/TrafficExtension": [
+      "servicemeshoperator3"
+    ],
     "observability.skupper.io/v2alpha1/NetworkObserver": [
       "skupper-netobs-operator"
     ],
@@ -857,5 +998,5 @@
       "volsync-product"
     ]
   },
-  "timestamp": "2026-12-16T08:27:10.448775"
+  "timestamp": "2026-12-19T08:32:53.457156"
 }

@@ -439,6 +439,21 @@
     "automationportal.aap.redhat.com/v1alpha1/AutomationPortal": [
       "automation-portal-operator"
     ],
+    "elbv2.k8s.aws/v1beta1/IngressClassParams": [
+      "aws-load-balancer-operator"
+    ],
+    "elbv2.k8s.aws/v1alpha1/TargetGroupBinding": [
+      "aws-load-balancer-operator"
+    ],
+    "elbv2.k8s.aws/v1beta1/TargetGroupBinding": [
+      "aws-load-balancer-operator"
+    ],
+    "networking.olm.openshift.io/v1/AWSLoadBalancerController": [
+      "aws-load-balancer-operator"
+    ],
+    "networking.olm.openshift.io/v1alpha1/AWSLoadBalancerController": [
+      "aws-load-balancer-operator"
+    ],
     "app.kiegroup.org/v2/KieApp": [
       "bamoe-businessautomation-operator",
       "businessautomation-operator"
@@ -1206,7 +1221,7 @@
     "operator.tekton.dev/v1alpha1/TektonConfig": [
       "openshift-pipelines-operator-rh"
     ],
-    "operator.tekton.dev/v1alpha1/TektonHub": [
+    "operator.tekton.dev/v1alpha1/TektonDashboard": [
       "openshift-pipelines-operator-rh"
     ],
     "operator.tekton.dev/v1alpha1/TektonInstallerSet": [
@@ -1230,11 +1245,41 @@
     "operator.tekton.dev/v1alpha1/TektonTrigger": [
       "openshift-pipelines-operator-rh"
     ],
-    "operator.tekton.dev/v1alpha1/TektonDashboard": [
+    "operator.tekton.dev/v1alpha1/SharedResource": [
+      "openshift-pipelines-operator-rh"
+    ],
+    "operator.tekton.dev/v1alpha1/ShipwrightBuild": [
+      "openshift-pipelines-operator-rh"
+    ],
+    "operator.tekton.dev/v1alpha1/TektonKueue": [
       "openshift-pipelines-operator-rh"
     ],
     "operator.openshift.io/v1/SecondaryScheduler": [
       "openshift-secondary-scheduler-operator"
+    ],
+    "operator.openshift.io/v1alpha1/SpiffeCSIDriver": [
+      "openshift-zero-trust-workload-identity-manager"
+    ],
+    "operator.openshift.io/v1alpha1/SpireAgent": [
+      "openshift-zero-trust-workload-identity-manager"
+    ],
+    "operator.openshift.io/v1alpha1/SpireOIDCDiscoveryProvider": [
+      "openshift-zero-trust-workload-identity-manager"
+    ],
+    "operator.openshift.io/v1alpha1/SpireServer": [
+      "openshift-zero-trust-workload-identity-manager"
+    ],
+    "operator.openshift.io/v1alpha1/ZeroTrustWorkloadIdentityManager": [
+      "openshift-zero-trust-workload-identity-manager"
+    ],
+    "spire.spiffe.io/v1alpha1/ClusterFederatedTrustDomain": [
+      "openshift-zero-trust-workload-identity-manager"
+    ],
+    "spire.spiffe.io/v1alpha1/ClusterSPIFFEID": [
+      "openshift-zero-trust-workload-identity-manager"
+    ],
+    "spire.spiffe.io/v1alpha1/ClusterStaticEntry": [
+      "openshift-zero-trust-workload-identity-manager"
     ],
     "opentelemetry.io/v1alpha1/Instrumentation": [
       "opentelemetry-product"
@@ -1394,6 +1439,24 @@
     ],
     "kuadrant.io/v1alpha1/TokenRateLimitPolicy": [
       "rhcl-operator"
+    ],
+    "rhdh.redhat.com/v1alpha1/Backstage": [
+      "rhdh"
+    ],
+    "rhdh.redhat.com/v1alpha2/Backstage": [
+      "rhdh"
+    ],
+    "rhdh.redhat.com/v1alpha3/Backstage": [
+      "rhdh"
+    ],
+    "rhdh.redhat.com/v1alpha4/Backstage": [
+      "rhdh"
+    ],
+    "rhdh.redhat.com/v1alpha5/Backstage": [
+      "rhdh"
+    ],
+    "rhdh.redhat.com/v1alpha5/DevHubPluginCatalog": [
+      "rhdh"
     ],
     "keycloak.org/v1alpha1/Keycloak": [
       "rhsso-operator"
@@ -1741,5 +1804,5 @@
       "volsync-product"
     ]
   },
-  "timestamp": "2026-12-16T08:25:26.978059"
+  "timestamp": "2026-12-19T08:31:12.207486"
 }

@@ -533,6 +533,57 @@
     "conjur.cyberark.com/v1/ConjurFollower": [
       "conjur-follower-operator"
     ],
+    "couchbase.com/v2/CouchbaseAutoscaler": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseBackup": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseBackupRestore": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseBucket": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseCluster": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseCollection": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseCollectionGroup": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseEphemeralBucket": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseGroup": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseMemcachedBucket": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseMigrationReplication": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseReplication": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseRoleBinding": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseScope": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseScopeGroup": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseUser": [
+      "couchbase-enterprise-certified"
+    ],
+    "couchbase.com/v2/CouchbaseEncryptionKey": [
+      "couchbase-enterprise-certified"
+    ],
     "flink.apache.org/v1beta1/FlinkDeployment": [
       "cp-fko"
     ],
@@ -778,6 +829,9 @@
     ],
     "compute.functionmesh.io/v1alpha1/Source": [
       "function-mesh"
+    ],
+    "apps.gitlab.com/v1beta1/GitLab": [
+      "gitlab-operator-kubernetes"
     ],
     "nvidia.com/v1/ClusterPolicy": [
       "gpu-operator-certified"
@@ -1373,6 +1427,21 @@
     "maintenance.nvidia.com/v1alpha1/NodeMaintenance": [
       "nvidia-maintenance-operator"
     ],
+    "mellanox.com/v1alpha1/HostDeviceNetwork": [
+      "nvidia-network-operator"
+    ],
+    "mellanox.com/v1alpha1/IPoIBNetwork": [
+      "nvidia-network-operator"
+    ],
+    "mellanox.com/v1alpha1/MacvlanNetwork": [
+      "nvidia-network-operator"
+    ],
+    "mellanox.com/v1alpha1/NicClusterPolicy": [
+      "nvidia-network-operator"
+    ],
+    "mellanox.com/v1alpha1/NicNodePolicy": [
+      "nvidia-network-operator"
+    ],
     "sonatype.com/v1alpha1/NexusIQ": [
       "nxiq-operator-certified"
     ],
@@ -1462,6 +1531,9 @@
     ],
     "rc.app.stacks/v1/RuntimeOperation": [
       "runtime-component-operator-certified"
+    ],
+    "rtf.operators.mulesoft.com/v1/RuntimeFabric": [
+      "runtime-fabric-operator"
     ],
     "backup.seawise.cloud/v1alpha1/Seawise": [
       "seawise-backup-operator"
@@ -2118,5 +2190,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-12-16T08:26:34.247425"
+  "timestamp": "2026-12-19T08:32:19.182769"
 }

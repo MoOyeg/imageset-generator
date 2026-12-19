@@ -1095,6 +1095,19 @@
     {
       "package": "ack-apigatewayv2-controller",
       "name": "ack-apigatewayv2-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "apigatewayv2",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS API Gateway v2 controller is a service controller for managing API Gateway v2 resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-apigatewayv2-controller",
+      "name": "ack-apigatewayv2-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -1180,13 +1193,6 @@
       "package": "ack-apigatewayv2-controller",
       "name": "ack-apigatewayv2-controller",
       "version": "1.9.0",
-      "keywords": [
-        "apigatewayv2",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS API Gateway v2 controller is a service controller for managing API Gateway v2 resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -1867,6 +1873,12 @@
       "package": "ack-autoscaling-controller",
       "name": "ack-autoscaling-controller",
       "version": "1.7.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-autoscaling-controller",
+      "name": "ack-autoscaling-controller",
+      "version": "1.8.0",
       "keywords": [
         "autoscaling",
         "aws",
@@ -1964,6 +1976,12 @@
       "package": "ack-backup-controller",
       "name": "ack-backup-controller",
       "version": "1.6.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-backup-controller",
+      "name": "ack-backup-controller",
+      "version": "1.7.0",
       "keywords": [
         "backup",
         "aws",
@@ -2073,6 +2091,12 @@
       "package": "ack-bedrock-controller",
       "name": "ack-bedrock-controller",
       "version": "1.7.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-bedrock-controller",
+      "name": "ack-bedrock-controller",
+      "version": "1.8.0",
       "keywords": [
         "bedrock",
         "aws",
@@ -2857,6 +2881,12 @@
       "package": "ack-cloudtrail-controller",
       "name": "ack-cloudtrail-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-cloudtrail-controller",
+      "name": "ack-cloudtrail-controller",
+      "version": "1.11.0",
       "keywords": [
         "cloudtrail",
         "aws",
@@ -3647,6 +3677,12 @@
       "package": "ack-cognitoidentityprovider-controller",
       "name": "ack-cognitoidentityprovider-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-cognitoidentityprovider-controller",
+      "name": "ack-cognitoidentityprovider-controller",
+      "version": "1.11.0",
       "keywords": [
         "cognitoidentityprovider",
         "aws",
@@ -3913,6 +3949,12 @@
       "package": "ack-documentdb-controller",
       "name": "ack-documentdb-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-documentdb-controller",
+      "name": "ack-documentdb-controller",
+      "version": "1.11.0",
       "keywords": [
         "documentdb",
         "aws",
@@ -4106,6 +4148,12 @@
       "package": "ack-dsql-controller",
       "name": "ack-dsql-controller",
       "version": "1.5.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-dsql-controller",
+      "name": "ack-dsql-controller",
+      "version": "1.6.0",
       "keywords": [
         "dsql",
         "aws",
@@ -5140,6 +5188,12 @@
       "package": "ack-ec2-controller",
       "name": "ack-ec2-controller",
       "version": "1.27.2",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ec2-controller",
+      "name": "ack-ec2-controller",
+      "version": "1.27.3",
       "keywords": [
         "ec2",
         "aws",
@@ -5910,6 +5964,12 @@
       "package": "ack-ecrpublic-controller",
       "name": "ack-ecrpublic-controller",
       "version": "1.8.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ecrpublic-controller",
+      "name": "ack-ecrpublic-controller",
+      "version": "1.9.0",
       "keywords": [
         "ecrpublic",
         "aws",
@@ -6795,6 +6855,12 @@
       "package": "ack-eks-controller",
       "name": "ack-eks-controller",
       "version": "1.29.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-eks-controller",
+      "name": "ack-eks-controller",
+      "version": "1.29.1",
       "keywords": [
         "eks",
         "aws",
@@ -11636,6 +11702,19 @@
     {
       "package": "ack-mq-controller",
       "name": "ack-mq-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "mq",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS MQ controller is a service controller for managing MQ resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-mq-controller",
+      "name": "ack-mq-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -11703,13 +11782,6 @@
       "package": "ack-mq-controller",
       "name": "ack-mq-controller",
       "version": "1.9.0",
-      "keywords": [
-        "mq",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS MQ controller is a service controller for managing MQ resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -11904,6 +11976,12 @@
       "package": "ack-networkfirewall-controller",
       "name": "ack-networkfirewall-controller",
       "version": "1.8.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-networkfirewall-controller",
+      "name": "ack-networkfirewall-controller",
+      "version": "1.9.0",
       "keywords": [
         "networkfirewall",
         "aws",
@@ -11911,6 +11989,19 @@
         "ack"
       ],
       "description": "AWS Network Firewall controller is a service controller for managing Network Firewall resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-networkmanager-controller",
+      "name": "ack-networkmanager-controller",
+      "version": "0.1.0",
+      "keywords": [
+        "networkmanager",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS Network Manager controller is a service controller for managing Network Manager resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -12067,6 +12158,12 @@
       "package": "ack-opensearchserverless-controller",
       "name": "ack-opensearchserverless-controller",
       "version": "1.7.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-opensearchserverless-controller",
+      "name": "ack-opensearchserverless-controller",
+      "version": "1.8.0",
       "keywords": [
         "opensearchserverless",
         "aws",
@@ -12290,6 +12387,12 @@
       "package": "ack-opensearchservice-controller",
       "name": "ack-opensearchservice-controller",
       "version": "1.11.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-opensearchservice-controller",
+      "name": "ack-opensearchservice-controller",
+      "version": "1.11.1",
       "keywords": [
         "opensearchservice",
         "aws",
@@ -12789,6 +12892,19 @@
     {
       "package": "ack-pipes-controller",
       "name": "ack-pipes-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "pipes",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS EventBridge Pipes controller is a service controller for managing Pipes resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-pipes-controller",
+      "name": "ack-pipes-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -12880,13 +12996,6 @@
       "package": "ack-pipes-controller",
       "name": "ack-pipes-controller",
       "version": "1.9.0",
-      "keywords": [
-        "pipes",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS EventBridge Pipes controller is a service controller for managing Pipes resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -12935,6 +13044,12 @@
       "package": "ack-prometheusservice-controller",
       "name": "ack-prometheusservice-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-prometheusservice-controller",
+      "name": "ack-prometheusservice-controller",
+      "version": "1.11.0",
       "keywords": [
         "prometheusservice",
         "aws",
@@ -13423,6 +13538,12 @@
       "package": "ack-ram-controller",
       "name": "ack-ram-controller",
       "version": "1.8.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ram-controller",
+      "name": "ack-ram-controller",
+      "version": "1.9.0",
       "keywords": [
         "ram",
         "aws",
@@ -13730,6 +13851,12 @@
       "package": "ack-rds-controller",
       "name": "ack-rds-controller",
       "version": "1.15.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-rds-controller",
+      "name": "ack-rds-controller",
+      "version": "1.16.1",
       "keywords": [
         "rds",
         "aws",
@@ -14421,6 +14548,19 @@
     {
       "package": "ack-route53-controller",
       "name": "ack-route53-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "route53",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS Route53 controller is a service controller for managing Route53 resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-route53-controller",
+      "name": "ack-route53-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -14512,13 +14652,6 @@
       "package": "ack-route53-controller",
       "name": "ack-route53-controller",
       "version": "1.9.0",
-      "keywords": [
-        "route53",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS Route53 controller is a service controller for managing Route53 resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -15156,6 +15289,12 @@
       "package": "ack-s3-controller",
       "name": "ack-s3-controller",
       "version": "1.16.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-s3-controller",
+      "name": "ack-s3-controller",
+      "version": "1.17.0",
       "keywords": [
         "s3",
         "aws",
@@ -15307,6 +15446,12 @@
       "package": "ack-s3control-controller",
       "name": "ack-s3control-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-s3control-controller",
+      "name": "ack-s3control-controller",
+      "version": "1.11.0",
       "keywords": [
         "s3control",
         "aws",
@@ -15458,6 +15603,12 @@
       "package": "ack-s3files-controller",
       "name": "ack-s3files-controller",
       "version": "1.5.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-s3files-controller",
+      "name": "ack-s3files-controller",
+      "version": "1.6.0",
       "keywords": [
         "s3files",
         "aws",
@@ -15911,6 +16062,19 @@
     {
       "package": "ack-secretsmanager-controller",
       "name": "ack-secretsmanager-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "secretsmanager",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS Secrets Manager controller is a service controller for managing Secrets Manager resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-secretsmanager-controller",
+      "name": "ack-secretsmanager-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -16014,13 +16178,6 @@
       "package": "ack-secretsmanager-controller",
       "name": "ack-secretsmanager-controller",
       "version": "1.9.0",
-      "keywords": [
-        "secretsmanager",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS Secrets Manager controller is a service controller for managing Secrets Manager resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -16436,6 +16593,12 @@
       "package": "ack-sfn-controller",
       "name": "ack-sfn-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-sfn-controller",
+      "name": "ack-sfn-controller",
+      "version": "1.11.0",
       "keywords": [
         "sfn",
         "aws",
@@ -17206,6 +17369,19 @@
     {
       "package": "ack-ssm-controller",
       "name": "ack-ssm-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "ssm",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS SSM controller is a service controller for managing SSM resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ssm-controller",
+      "name": "ack-ssm-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -17297,13 +17473,6 @@
       "package": "ack-ssm-controller",
       "name": "ack-ssm-controller",
       "version": "1.9.0",
-      "keywords": [
-        "ssm",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS SSM controller is a service controller for managing SSM resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -17781,6 +17950,36 @@
       "package": "aibom-operator",
       "name": "aibom-operator",
       "version": "1.4.1",
+      "keywords": [
+        "aibom",
+        "sbom",
+        "ai",
+        "ml",
+        "provenance",
+        "supply chain"
+      ],
+      "description": "A signed bill of materials for every AI workload run.",
+      "channel": "alpha"
+    },
+    {
+      "package": "aibom-operator",
+      "name": "aibom-operator",
+      "version": "1.4.2",
+      "keywords": [
+        "aibom",
+        "sbom",
+        "ai",
+        "ml",
+        "provenance",
+        "supply chain"
+      ],
+      "description": "A signed bill of materials for every AI workload run.",
+      "channel": "alpha"
+    },
+    {
+      "package": "aibom-operator",
+      "name": "aibom-operator",
+      "version": "1.5.0",
       "keywords": [
         "aibom",
         "sbom",
@@ -18403,6 +18602,23 @@
       ],
       "description": "Deploy and manage Apicurio Registry 3 on Kubernetes.",
       "channel": "3.3.x"
+    },
+    {
+      "package": "apicurio-registry-3",
+      "name": "apicurio-registry-3",
+      "version": "3.4.0",
+      "keywords": [
+        "integration",
+        "streaming",
+        "messaging",
+        "api",
+        "schemas",
+        "registry",
+        "apicurio",
+        "apicurio-registry"
+      ],
+      "description": "Deploy and manage Apicurio Registry 3 on Kubernetes.",
+      "channel": "3.4.x"
     },
     {
       "package": "apicurito",
@@ -19458,6 +19674,12 @@
       "package": "attune",
       "name": "attune",
       "version": "0.1.41",
+      "channel": "stable"
+    },
+    {
+      "package": "attune",
+      "name": "attune",
+      "version": "0.1.42",
       "keywords": [
         "kubernetes",
         "autoscaling",
@@ -20194,6 +20416,12 @@
       "package": "camel-k",
       "name": "camel-k",
       "version": "2.11.0",
+      "channel": "latest"
+    },
+    {
+      "package": "camel-k",
+      "name": "camel-k",
+      "version": "2.12.0",
       "keywords": [
         "apache",
         "kamel",
@@ -21784,6 +22012,44 @@
       "channel": "stable-v0"
     },
     {
+      "package": "dash0-operator",
+      "name": "dash0-operator",
+      "version": "0.165.0",
+      "keywords": [
+        "OpenTelemetry",
+        "Observability",
+        "Monitoring",
+        "Dash0",
+        "Node.js",
+        "Java",
+        "JVM",
+        ".NET",
+        "Python",
+        "Ruby"
+      ],
+      "description": "Collect traces, metrics, logs and profiles from your Kubernetes workloads and infrastructure with OpenTelemetry and send them to Dash0.",
+      "channel": "stable-v0"
+    },
+    {
+      "package": "dash0-operator",
+      "name": "dash0-operator",
+      "version": "0.166.0",
+      "keywords": [
+        "OpenTelemetry",
+        "Observability",
+        "Monitoring",
+        "Dash0",
+        "Node.js",
+        "Java",
+        "JVM",
+        ".NET",
+        "Python",
+        "Ruby"
+      ],
+      "description": "Collect traces, metrics, logs and profiles from your Kubernetes workloads and infrastructure with OpenTelemetry and send them to Dash0.",
+      "channel": "stable-v0"
+    },
+    {
       "package": "datadog-operator",
       "name": "datadog-operator",
       "version": "0.8.0",
@@ -22738,6 +23004,18 @@
       "package": "ea-hub",
       "name": "ea-hub",
       "version": "1.6.24",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.33",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.39",
       "keywords": [
         "ea-hub",
         "enterprise architecture",
@@ -22745,7 +23023,7 @@
         "postgresql",
         "self-hosted"
       ],
-      "description": "Self-hosted EA-Hub (enterprise architecture hub) with its own PostgreSQL, backups and monitoring.",
+      "description": "Self-hosted E20E-Hub (enterprise architecture hub) with its own PostgreSQL, backups and monitoring.",
       "channel": "stable"
     },
     {
@@ -22962,6 +23240,12 @@
       "package": "eclipse-che",
       "name": "eclipse-che",
       "version": "7.125.0",
+      "channel": "stable"
+    },
+    {
+      "package": "eclipse-che",
+      "name": "eclipse-che",
+      "version": "7.126.0",
       "keywords": [
         "eclipse che",
         "workspaces",
@@ -24612,6 +24896,20 @@
       ],
       "description": "Operator for deploying the github actions runner controller",
       "channel": "alpha"
+    },
+    {
+      "package": "gitlab-operator-kubernetes",
+      "name": "gitlab-operator-kubernetes",
+      "version": "3.7.0",
+      "keywords": [
+        "GitLab",
+        "DevOps",
+        "CI/CD",
+        "DAST",
+        "SAST"
+      ],
+      "description": "The GitLab operator is responsible for managing the full lifecycle of GitLab instances in your Kubernetes or Openshift container platforms.",
+      "channel": "stable"
     },
     {
       "package": "gitops-primer",
@@ -28411,6 +28709,21 @@
       "channel": "alpha"
     },
     {
+      "package": "koku-service-operator",
+      "name": "koku-service-operator",
+      "version": "0.9.1",
+      "keywords": [
+        "cost-management",
+        "koku",
+        "openshift",
+        "on-prem",
+        "finops",
+        "koku-service-operator"
+      ],
+      "description": "Deploy and manage the Cost Management service on OpenShift using your existing infrastructure.",
+      "channel": "beta"
+    },
+    {
       "package": "kollect",
       "name": "kollect",
       "version": "0.18.0",
@@ -30887,6 +31200,96 @@
       "channel": "alpha"
     },
     {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "2.0.0",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "db2",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb",
+        "prometheus",
+        "promql",
+        "kafka",
+        "etcd",
+        "neo4j",
+        "cypher",
+        "milvus",
+        "qdrant",
+        "influxdb",
+        "influxql",
+        "influxdb3",
+        "oxia",
+        "databend",
+        "kubernetes"
+      ],
+      "description": "Open-source web-based SQL IDE for PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis, ClickHouse and many more engines, with optional AI query explanation.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "2.4.0",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "db2",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb",
+        "prometheus",
+        "promql",
+        "kafka",
+        "etcd",
+        "neo4j",
+        "cypher",
+        "milvus",
+        "qdrant",
+        "influxdb",
+        "influxql",
+        "influxdb3",
+        "oxia",
+        "databend",
+        "kubernetes"
+      ],
+      "description": "Open-source web-based SQL IDE for PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis, ClickHouse and many more engines, with optional AI query explanation.",
+      "channel": "alpha"
+    },
+    {
       "package": "limitador-operator",
       "name": "limitador-operator",
       "version": "0.10.0",
@@ -31823,14 +32226,6 @@
       "package": "mongodb-atlas-kubernetes",
       "name": "mongodb-atlas-kubernetes",
       "version": "2.19.0",
-      "keywords": [
-        "MongoDB",
-        "Atlas",
-        "Database",
-        "Replica Set",
-        "Cluster"
-      ],
-      "description": "The MongoDB Atlas Kubernetes Operator enables easy management of Clusters in MongoDB Atlas",
       "channel": "stable"
     },
     {
@@ -31849,6 +32244,20 @@
       "package": "mongodb-atlas-kubernetes",
       "name": "mongodb-atlas-kubernetes",
       "version": "2.2.2",
+      "channel": "stable"
+    },
+    {
+      "package": "mongodb-atlas-kubernetes",
+      "name": "mongodb-atlas-kubernetes",
+      "version": "2.20.0",
+      "keywords": [
+        "MongoDB",
+        "Atlas",
+        "Database",
+        "Replica Set",
+        "Cluster"
+      ],
+      "description": "The MongoDB Atlas Kubernetes Operator enables easy management of Clusters in MongoDB Atlas",
       "channel": "stable"
     },
     {
@@ -34167,6 +34576,19 @@
       "channel": "fast"
     },
     {
+      "package": "patterns-operator",
+      "name": "patterns-operator",
+      "version": "0.0.86",
+      "keywords": [
+        "Validated",
+        "Pattern",
+        "Blueprint",
+        "Architecture"
+      ],
+      "description": "An operator to deploy and manage architecture patterns from https://validatedpatterns.io. \\nThis operator collects some Analytics like cluster version, cloud type, etc. To disable this\\nadd \"ANALYTICS: false\" to the environment variables in the subscription.",
+      "channel": "fast"
+    },
+    {
       "package": "pcc-operator",
       "name": "pcc-operator",
       "version": "0.2.0",
@@ -34264,6 +34686,20 @@
       ],
       "description": "Tool that helps IT organizations measure their impact on the overall performance of their organization\\n",
       "channel": "alpha"
+    },
+    {
+      "package": "percona-server-mongodb-operator",
+      "name": "percona-server-mongodb-operator",
+      "version": "1.24.0",
+      "keywords": [
+        "mongodb",
+        "percona",
+        "database",
+        "replicaset",
+        "shard"
+      ],
+      "description": "Percona Distribution for MongoDB Operator automates the creation, modification, or deletion of items in your Percona Server for MongoDB environment",
+      "channel": "stable"
     },
     {
       "package": "percona-xtradb-cluster-operator",
@@ -35952,6 +36388,18 @@
       "package": "sailoperator",
       "name": "sailoperator",
       "version": "1.31.4",
+      "keywords": [
+        "istio",
+        "servicemesh",
+        "envoy"
+      ],
+      "description": "The Sail Operator manages the lifecycle of your Istio control plane. It provides custom resources for you to deploy and manage your control plane components.",
+      "channel": "stable"
+    },
+    {
+      "package": "sailoperator",
+      "name": "sailoperator",
+      "version": "1.31.5",
       "keywords": [
         "istio",
         "servicemesh",
@@ -37656,6 +38104,12 @@
       "package": "tempo-operator",
       "name": "tempo-operator",
       "version": "0.24.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "tempo-operator",
+      "name": "tempo-operator",
+      "version": "0.25.0",
       "keywords": [
         "tempo",
         "tracing",
@@ -39467,7 +39921,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 5508,
+  "count": 5554,
   "source": "opm",
-  "timestamp": "2026-12-16T08:26:51.402504"
+  "timestamp": "2026-12-19T08:32:35.510460"
 }

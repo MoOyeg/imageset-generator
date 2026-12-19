@@ -881,6 +881,12 @@
     "networkfirewall.services.k8s.aws/v1alpha1/RuleGroup": [
       "ack-networkfirewall-controller"
     ],
+    "networkmanager.services.k8s.aws/v1alpha1/GlobalNetwork": [
+      "ack-networkmanager-controller"
+    ],
+    "networkmanager.services.k8s.aws/v1alpha1/VPCAttachment": [
+      "ack-networkmanager-controller"
+    ],
     "opensearchserverless.services.k8s.aws/v1alpha1/SecurityPolicy": [
       "ack-opensearchserverless-controller"
     ],
@@ -4217,5 +4223,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-12-16T08:27:38.454804"
+  "timestamp": "2026-12-19T08:34:06.178652"
 }

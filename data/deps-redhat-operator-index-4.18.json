@@ -941,6 +941,9 @@
     "kueue.openshift.io/v1/Kueue": [
       "kueue-operator"
     ],
+    "operator.openshift.io/v1/LeaderWorkerSetOperator": [
+      "leader-worker-set"
+    ],
     "lca.openshift.io/v1/ImageBasedUpgrade": [
       "lifecycle-agent"
     ],
@@ -1650,6 +1653,15 @@
     "promoter.argoproj.io/v1alpha1/WebRequestCommitStatus": [
       "openshift-gitops-operator"
     ],
+    "promoter.argoproj.io/v1alpha1/ChangeTransferPolicyHistory": [
+      "openshift-gitops-operator"
+    ],
+    "promoter.argoproj.io/v1alpha1/DependentsSuccessfulCommitStatus": [
+      "openshift-gitops-operator"
+    ],
+    "promoter.argoproj.io/v1alpha1/RestoreActiveCommit": [
+      "openshift-gitops-operator"
+    ],
     "operator.tekton.dev/v1alpha1/ManualApprovalGate": [
       "openshift-pipelines-operator-rh"
     ],
@@ -1693,6 +1705,15 @@
       "openshift-pipelines-operator-rh"
     ],
     "operator.tekton.dev/v1alpha1/TektonScheduler": [
+      "openshift-pipelines-operator-rh"
+    ],
+    "operator.tekton.dev/v1alpha1/SharedResource": [
+      "openshift-pipelines-operator-rh"
+    ],
+    "operator.tekton.dev/v1alpha1/ShipwrightBuild": [
+      "openshift-pipelines-operator-rh"
+    ],
+    "operator.tekton.dev/v1alpha1/TektonKueue": [
       "openshift-pipelines-operator-rh"
     ],
     "operator.openshift.io/v1/SecondaryScheduler": [
@@ -2518,5 +2539,5 @@
       "watcher-operator"
     ]
   },
-  "timestamp": "2026-12-16T08:18:40.690648"
+  "timestamp": "2026-12-19T08:24:23.231838"
 }

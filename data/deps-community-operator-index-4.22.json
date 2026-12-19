@@ -942,6 +942,12 @@
     "networkfirewall.services.k8s.aws/v1alpha1/RuleGroup": [
       "ack-networkfirewall-controller"
     ],
+    "networkmanager.services.k8s.aws/v1alpha1/GlobalNetwork": [
+      "ack-networkmanager-controller"
+    ],
+    "networkmanager.services.k8s.aws/v1alpha1/VPCAttachment": [
+      "ack-networkmanager-controller"
+    ],
     "opensearchserverless.services.k8s.aws/v1alpha1/SecurityPolicy": [
       "ack-opensearchserverless-controller"
     ],
@@ -2132,6 +2138,12 @@
     "operator.dash0.com/v1alpha1/Dash0View": [
       "dash0-operator"
     ],
+    "operator.dash0.com/v1alpha1/Dash0TelemetryTransformationRule": [
+      "dash0-operator"
+    ],
+    "dash0.com/v1alpha1/Dash0Dataset": [
+      "dash0-operator"
+    ],
     "datadoghq.com/v1alpha1/DatadogAgent": [
       "datadog-operator"
     ],
@@ -3185,6 +3197,9 @@
     ],
     "costmanagement-metrics-cfg.openshift.io/v1beta1/CostManagementMetricsConfig": [
       "koku-metrics-operator"
+    ],
+    "service.costmanagement.openshift.io/v1alpha1/CostManagementServiceConfig": [
+      "koku-service-operator"
     ],
     "kollect.dev/v1alpha1/KollectClusterInventory": [
       "kollect"
@@ -5443,5 +5458,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-12-16T08:25:08.139085"
+  "timestamp": "2026-12-19T08:30:53.130877"
 }

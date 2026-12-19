@@ -1095,6 +1095,19 @@
     {
       "package": "ack-apigatewayv2-controller",
       "name": "ack-apigatewayv2-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "apigatewayv2",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS API Gateway v2 controller is a service controller for managing API Gateway v2 resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-apigatewayv2-controller",
+      "name": "ack-apigatewayv2-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -1180,13 +1193,6 @@
       "package": "ack-apigatewayv2-controller",
       "name": "ack-apigatewayv2-controller",
       "version": "1.9.0",
-      "keywords": [
-        "apigatewayv2",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS API Gateway v2 controller is a service controller for managing API Gateway v2 resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -1867,6 +1873,12 @@
       "package": "ack-autoscaling-controller",
       "name": "ack-autoscaling-controller",
       "version": "1.7.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-autoscaling-controller",
+      "name": "ack-autoscaling-controller",
+      "version": "1.8.0",
       "keywords": [
         "autoscaling",
         "aws",
@@ -1964,6 +1976,12 @@
       "package": "ack-backup-controller",
       "name": "ack-backup-controller",
       "version": "1.6.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-backup-controller",
+      "name": "ack-backup-controller",
+      "version": "1.7.0",
       "keywords": [
         "backup",
         "aws",
@@ -2073,6 +2091,12 @@
       "package": "ack-bedrock-controller",
       "name": "ack-bedrock-controller",
       "version": "1.7.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-bedrock-controller",
+      "name": "ack-bedrock-controller",
+      "version": "1.8.0",
       "keywords": [
         "bedrock",
         "aws",
@@ -2857,6 +2881,12 @@
       "package": "ack-cloudtrail-controller",
       "name": "ack-cloudtrail-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-cloudtrail-controller",
+      "name": "ack-cloudtrail-controller",
+      "version": "1.11.0",
       "keywords": [
         "cloudtrail",
         "aws",
@@ -3647,6 +3677,12 @@
       "package": "ack-cognitoidentityprovider-controller",
       "name": "ack-cognitoidentityprovider-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-cognitoidentityprovider-controller",
+      "name": "ack-cognitoidentityprovider-controller",
+      "version": "1.11.0",
       "keywords": [
         "cognitoidentityprovider",
         "aws",
@@ -3780,6 +3816,12 @@
       "package": "ack-dms-controller",
       "name": "ack-dms-controller",
       "version": "0.5.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-dms-controller",
+      "name": "ack-dms-controller",
+      "version": "0.6.0",
       "keywords": [
         "dms",
         "aws",
@@ -3901,6 +3943,12 @@
       "package": "ack-documentdb-controller",
       "name": "ack-documentdb-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-documentdb-controller",
+      "name": "ack-documentdb-controller",
+      "version": "1.11.0",
       "keywords": [
         "documentdb",
         "aws",
@@ -4094,6 +4142,12 @@
       "package": "ack-dsql-controller",
       "name": "ack-dsql-controller",
       "version": "1.5.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-dsql-controller",
+      "name": "ack-dsql-controller",
+      "version": "1.6.0",
       "keywords": [
         "dsql",
         "aws",
@@ -4347,6 +4401,12 @@
       "package": "ack-dynamodb-controller",
       "name": "ack-dynamodb-controller",
       "version": "1.16.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-dynamodb-controller",
+      "name": "ack-dynamodb-controller",
+      "version": "1.17.0",
       "keywords": [
         "dynamodb",
         "aws",
@@ -5122,6 +5182,12 @@
       "package": "ack-ec2-controller",
       "name": "ack-ec2-controller",
       "version": "1.27.2",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ec2-controller",
+      "name": "ack-ec2-controller",
+      "version": "1.27.3",
       "keywords": [
         "ec2",
         "aws",
@@ -5892,6 +5958,12 @@
       "package": "ack-ecrpublic-controller",
       "name": "ack-ecrpublic-controller",
       "version": "1.8.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ecrpublic-controller",
+      "name": "ack-ecrpublic-controller",
+      "version": "1.9.0",
       "keywords": [
         "ecrpublic",
         "aws",
@@ -6229,6 +6301,19 @@
     {
       "package": "ack-efs-controller",
       "name": "ack-efs-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "efs",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS EFS controller is a service controller for managing EFS resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-efs-controller",
+      "name": "ack-efs-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -6314,13 +6399,6 @@
       "package": "ack-efs-controller",
       "name": "ack-efs-controller",
       "version": "1.9.0",
-      "keywords": [
-        "efs",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS EFS controller is a service controller for managing EFS resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -6759,6 +6837,12 @@
       "package": "ack-eks-controller",
       "name": "ack-eks-controller",
       "version": "1.29.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-eks-controller",
+      "name": "ack-eks-controller",
+      "version": "1.29.1",
       "keywords": [
         "eks",
         "aws",
@@ -11600,6 +11684,19 @@
     {
       "package": "ack-mq-controller",
       "name": "ack-mq-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "mq",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS MQ controller is a service controller for managing MQ resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-mq-controller",
+      "name": "ack-mq-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -11667,13 +11764,6 @@
       "package": "ack-mq-controller",
       "name": "ack-mq-controller",
       "version": "1.9.0",
-      "keywords": [
-        "mq",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS MQ controller is a service controller for managing MQ resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -11874,6 +11964,12 @@
       "package": "ack-networkfirewall-controller",
       "name": "ack-networkfirewall-controller",
       "version": "1.8.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-networkfirewall-controller",
+      "name": "ack-networkfirewall-controller",
+      "version": "1.9.0",
       "keywords": [
         "networkfirewall",
         "aws",
@@ -11881,6 +11977,19 @@
         "ack"
       ],
       "description": "AWS Network Firewall controller is a service controller for managing Network Firewall resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-networkmanager-controller",
+      "name": "ack-networkmanager-controller",
+      "version": "0.1.0",
+      "keywords": [
+        "networkmanager",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS Network Manager controller is a service controller for managing Network Manager resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -12037,6 +12146,12 @@
       "package": "ack-opensearchserverless-controller",
       "name": "ack-opensearchserverless-controller",
       "version": "1.7.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-opensearchserverless-controller",
+      "name": "ack-opensearchserverless-controller",
+      "version": "1.8.0",
       "keywords": [
         "opensearchserverless",
         "aws",
@@ -12260,6 +12375,12 @@
       "package": "ack-opensearchservice-controller",
       "name": "ack-opensearchservice-controller",
       "version": "1.11.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-opensearchservice-controller",
+      "name": "ack-opensearchservice-controller",
+      "version": "1.11.1",
       "keywords": [
         "opensearchservice",
         "aws",
@@ -12759,6 +12880,19 @@
     {
       "package": "ack-pipes-controller",
       "name": "ack-pipes-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "pipes",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS EventBridge Pipes controller is a service controller for managing Pipes resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-pipes-controller",
+      "name": "ack-pipes-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -12850,13 +12984,6 @@
       "package": "ack-pipes-controller",
       "name": "ack-pipes-controller",
       "version": "1.9.0",
-      "keywords": [
-        "pipes",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS EventBridge Pipes controller is a service controller for managing Pipes resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -12905,6 +13032,12 @@
       "package": "ack-prometheusservice-controller",
       "name": "ack-prometheusservice-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-prometheusservice-controller",
+      "name": "ack-prometheusservice-controller",
+      "version": "1.11.0",
       "keywords": [
         "prometheusservice",
         "aws",
@@ -13387,6 +13520,12 @@
       "package": "ack-ram-controller",
       "name": "ack-ram-controller",
       "version": "1.8.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ram-controller",
+      "name": "ack-ram-controller",
+      "version": "1.9.0",
       "keywords": [
         "ram",
         "aws",
@@ -13694,6 +13833,12 @@
       "package": "ack-rds-controller",
       "name": "ack-rds-controller",
       "version": "1.15.1",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-rds-controller",
+      "name": "ack-rds-controller",
+      "version": "1.16.1",
       "keywords": [
         "rds",
         "aws",
@@ -14385,6 +14530,19 @@
     {
       "package": "ack-route53-controller",
       "name": "ack-route53-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "route53",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS Route53 controller is a service controller for managing Route53 resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-route53-controller",
+      "name": "ack-route53-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -14476,13 +14634,6 @@
       "package": "ack-route53-controller",
       "name": "ack-route53-controller",
       "version": "1.9.0",
-      "keywords": [
-        "route53",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS Route53 controller is a service controller for managing Route53 resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -15114,6 +15265,12 @@
       "package": "ack-s3-controller",
       "name": "ack-s3-controller",
       "version": "1.16.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-s3-controller",
+      "name": "ack-s3-controller",
+      "version": "1.17.0",
       "keywords": [
         "s3",
         "aws",
@@ -15265,6 +15422,12 @@
       "package": "ack-s3control-controller",
       "name": "ack-s3control-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-s3control-controller",
+      "name": "ack-s3control-controller",
+      "version": "1.11.0",
       "keywords": [
         "s3control",
         "aws",
@@ -15416,6 +15579,12 @@
       "package": "ack-s3files-controller",
       "name": "ack-s3files-controller",
       "version": "1.5.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-s3files-controller",
+      "name": "ack-s3files-controller",
+      "version": "1.6.0",
       "keywords": [
         "s3files",
         "aws",
@@ -15869,6 +16038,19 @@
     {
       "package": "ack-secretsmanager-controller",
       "name": "ack-secretsmanager-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "secretsmanager",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS Secrets Manager controller is a service controller for managing Secrets Manager resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-secretsmanager-controller",
+      "name": "ack-secretsmanager-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -15966,13 +16148,6 @@
       "package": "ack-secretsmanager-controller",
       "name": "ack-secretsmanager-controller",
       "version": "1.9.0",
-      "keywords": [
-        "secretsmanager",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS Secrets Manager controller is a service controller for managing Secrets Manager resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -16388,6 +16563,12 @@
       "package": "ack-sfn-controller",
       "name": "ack-sfn-controller",
       "version": "1.10.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-sfn-controller",
+      "name": "ack-sfn-controller",
+      "version": "1.11.0",
       "keywords": [
         "sfn",
         "aws",
@@ -17158,6 +17339,19 @@
     {
       "package": "ack-ssm-controller",
       "name": "ack-ssm-controller",
+      "version": "1.10.0",
+      "keywords": [
+        "ssm",
+        "aws",
+        "amazon",
+        "ack"
+      ],
+      "description": "AWS SSM controller is a service controller for managing SSM resources in Kubernetes",
+      "channel": "alpha"
+    },
+    {
+      "package": "ack-ssm-controller",
+      "name": "ack-ssm-controller",
       "version": "1.2.0",
       "channel": "alpha"
     },
@@ -17249,13 +17443,6 @@
       "package": "ack-ssm-controller",
       "name": "ack-ssm-controller",
       "version": "1.9.0",
-      "keywords": [
-        "ssm",
-        "aws",
-        "amazon",
-        "ack"
-      ],
-      "description": "AWS SSM controller is a service controller for managing SSM resources in Kubernetes",
       "channel": "alpha"
     },
     {
@@ -19044,6 +19231,12 @@
       "package": "attune",
       "name": "attune",
       "version": "0.1.41",
+      "channel": "stable"
+    },
+    {
+      "package": "attune",
+      "name": "attune",
+      "version": "0.1.42",
       "keywords": [
         "kubernetes",
         "autoscaling",
@@ -19640,6 +19833,12 @@
       "package": "camel-k",
       "name": "camel-k",
       "version": "2.11.0",
+      "channel": "latest"
+    },
+    {
+      "package": "camel-k",
+      "name": "camel-k",
+      "version": "2.12.0",
       "keywords": [
         "apache",
         "kamel",
@@ -21951,6 +22150,18 @@
       "package": "ea-hub",
       "name": "ea-hub",
       "version": "1.6.24",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.33",
+      "channel": "stable"
+    },
+    {
+      "package": "ea-hub",
+      "name": "ea-hub",
+      "version": "1.6.39",
       "keywords": [
         "ea-hub",
         "enterprise architecture",
@@ -21958,7 +22169,7 @@
         "postgresql",
         "self-hosted"
       ],
-      "description": "Self-hosted EA-Hub (enterprise architecture hub) with its own PostgreSQL, backups and monitoring.",
+      "description": "Self-hosted E20E-Hub (enterprise architecture hub) with its own PostgreSQL, backups and monitoring.",
       "channel": "stable"
     },
     {
@@ -22175,6 +22386,12 @@
       "package": "eclipse-che",
       "name": "eclipse-che",
       "version": "7.125.0",
+      "channel": "stable"
+    },
+    {
+      "package": "eclipse-che",
+      "name": "eclipse-che",
+      "version": "7.126.0",
       "keywords": [
         "eclipse che",
         "workspaces",
@@ -28040,14 +28257,6 @@
       "package": "mongodb-atlas-kubernetes",
       "name": "mongodb-atlas-kubernetes",
       "version": "2.19.0",
-      "keywords": [
-        "MongoDB",
-        "Atlas",
-        "Database",
-        "Replica Set",
-        "Cluster"
-      ],
-      "description": "The MongoDB Atlas Kubernetes Operator enables easy management of Clusters in MongoDB Atlas",
       "channel": "stable"
     },
     {
@@ -28066,6 +28275,20 @@
       "package": "mongodb-atlas-kubernetes",
       "name": "mongodb-atlas-kubernetes",
       "version": "2.2.2",
+      "channel": "stable"
+    },
+    {
+      "package": "mongodb-atlas-kubernetes",
+      "name": "mongodb-atlas-kubernetes",
+      "version": "2.20.0",
+      "keywords": [
+        "MongoDB",
+        "Atlas",
+        "Database",
+        "Replica Set",
+        "Cluster"
+      ],
+      "description": "The MongoDB Atlas Kubernetes Operator enables easy management of Clusters in MongoDB Atlas",
       "channel": "stable"
     },
     {
@@ -32537,6 +32760,12 @@
       "package": "tempo-operator",
       "name": "tempo-operator",
       "version": "0.24.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "tempo-operator",
+      "name": "tempo-operator",
+      "version": "0.25.0",
       "keywords": [
         "tempo",
         "tracing",
@@ -33712,7 +33941,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 5119,
+  "count": 5156,
   "source": "opm",
-  "timestamp": "2026-12-16T08:27:37.795186"
+  "timestamp": "2026-12-19T08:34:05.501024"
 }

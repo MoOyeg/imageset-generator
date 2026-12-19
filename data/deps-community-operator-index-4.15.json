@@ -966,6 +966,12 @@
     "networkfirewall.services.k8s.aws/v1alpha1/RuleGroup": [
       "ack-networkfirewall-controller"
     ],
+    "networkmanager.services.k8s.aws/v1alpha1/GlobalNetwork": [
+      "ack-networkmanager-controller"
+    ],
+    "networkmanager.services.k8s.aws/v1alpha1/VPCAttachment": [
+      "ack-networkmanager-controller"
+    ],
     "opensearchserverless.services.k8s.aws/v1alpha1/SecurityPolicy": [
       "ack-opensearchserverless-controller"
     ],
@@ -2163,6 +2169,12 @@
       "dash0-operator"
     ],
     "operator.dash0.com/v1alpha1/Dash0View": [
+      "dash0-operator"
+    ],
+    "operator.dash0.com/v1alpha1/Dash0TelemetryTransformationRule": [
+      "dash0-operator"
+    ],
+    "dash0.com/v1alpha1/Dash0Dataset": [
       "dash0-operator"
     ],
     "datadoghq.com/v1alpha1/DatadogAgent": [
@@ -5056,5 +5068,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-12-16T08:10:51.164321"
+  "timestamp": "2026-12-19T08:16:42.806820"
 }

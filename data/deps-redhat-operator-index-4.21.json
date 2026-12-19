@@ -1687,6 +1687,15 @@
     "promoter.argoproj.io/v1alpha1/WebRequestCommitStatus": [
       "openshift-gitops-operator"
     ],
+    "promoter.argoproj.io/v1alpha1/ChangeTransferPolicyHistory": [
+      "openshift-gitops-operator"
+    ],
+    "promoter.argoproj.io/v1alpha1/DependentsSuccessfulCommitStatus": [
+      "openshift-gitops-operator"
+    ],
+    "promoter.argoproj.io/v1alpha1/RestoreActiveCommit": [
+      "openshift-gitops-operator"
+    ],
     "operator.tekton.dev/v1alpha1/ManualApprovalGate": [
       "openshift-pipelines-operator-rh"
     ],
@@ -1730,6 +1739,15 @@
       "openshift-pipelines-operator-rh"
     ],
     "operator.tekton.dev/v1alpha1/TektonScheduler": [
+      "openshift-pipelines-operator-rh"
+    ],
+    "operator.tekton.dev/v1alpha1/SharedResource": [
+      "openshift-pipelines-operator-rh"
+    ],
+    "operator.tekton.dev/v1alpha1/ShipwrightBuild": [
+      "openshift-pipelines-operator-rh"
+    ],
+    "operator.tekton.dev/v1alpha1/TektonKueue": [
       "openshift-pipelines-operator-rh"
     ],
     "operator.openshift.io/v1/SecondaryScheduler": [
@@ -2114,6 +2132,12 @@
       "rhods-operator"
     ],
     "config.opendatahub.io/v1alpha1/Platform": [
+      "rhods-operator"
+    ],
+    "config.opendatahub.io/v1alpha2/Platform": [
+      "rhods-operator"
+    ],
+    "datasciencecluster.opendatahub.io/v3/DataScienceCluster": [
       "rhods-operator"
     ],
     "keycloak.org/v1alpha1/Keycloak": [
@@ -2600,5 +2624,5 @@
       "volsync-product"
     ]
   },
-  "timestamp": "2026-12-16T08:23:09.138181"
+  "timestamp": "2026-12-19T08:29:00.417455"
 }

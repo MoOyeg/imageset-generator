@@ -972,6 +972,12 @@
     "networkfirewall.services.k8s.aws/v1alpha1/RuleGroup": [
       "ack-networkfirewall-controller"
     ],
+    "networkmanager.services.k8s.aws/v1alpha1/GlobalNetwork": [
+      "ack-networkmanager-controller"
+    ],
+    "networkmanager.services.k8s.aws/v1alpha1/VPCAttachment": [
+      "ack-networkmanager-controller"
+    ],
     "opensearchserverless.services.k8s.aws/v1alpha1/SecurityPolicy": [
       "ack-opensearchserverless-controller"
     ],
@@ -2213,6 +2219,12 @@
     "operator.dash0.com/v1alpha1/Dash0View": [
       "dash0-operator"
     ],
+    "operator.dash0.com/v1alpha1/Dash0TelemetryTransformationRule": [
+      "dash0-operator"
+    ],
+    "dash0.com/v1alpha1/Dash0Dataset": [
+      "dash0-operator"
+    ],
     "datadoghq.com/v1alpha1/DatadogAgent": [
       "datadog-operator"
     ],
@@ -3109,6 +3121,12 @@
       "jhipster-online-operator"
     ],
     "operator.jumpstarter.dev/v1alpha1/Jumpstarter": [
+      "jumpstarter-operator"
+    ],
+    "virtualtarget.jumpstarter.dev/v1alpha1/ExporterSet": [
+      "jumpstarter-operator"
+    ],
+    "virtualtarget.jumpstarter.dev/v1alpha1/VirtualTargetClass": [
       "jumpstarter-operator"
     ],
     "mlops.mlops.dev/v1alpha1/NotebookValidationJob": [
@@ -5362,5 +5380,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-12-16T08:19:21.690607"
+  "timestamp": "2026-12-19T08:25:04.852810"
 }
