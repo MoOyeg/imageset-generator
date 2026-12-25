@@ -630,6 +630,20 @@
       "channel": "alpha"
     },
     {
+      "package": "appsentinels-sslsniffer-operator",
+      "name": "appsentinels-sslsniffer-operator",
+      "version": "0.0.5",
+      "keywords": [
+        "ebpf",
+        "ssl",
+        "sniffer",
+        "security",
+        "openshift"
+      ],
+      "description": "",
+      "channel": "alpha"
+    },
+    {
       "package": "aqua-operator-certified",
       "name": "aqua-operator-certified",
       "version": "2022.4.518",
@@ -1705,6 +1719,22 @@
       "channel": "alpha"
     },
     {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.5.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
       "package": "cfm-operator",
       "name": "cfm-operator",
       "version": "2.11.0-b57",
@@ -2737,6 +2767,19 @@
       "package": "datadog-operator-certified",
       "name": "datadog-operator-certified",
       "version": "1.32.0",
+      "keywords": [
+        "Datadog",
+        "Monitoring",
+        "Logs",
+        "Tracing"
+      ],
+      "description": "Datadog provides a modern monitoring and analytics platform. Gather metrics, logs and traces for full observability of your Kubernetes cluster with Datadog Operator.\\n\\n**WARNING**: Starting from version `1.21.0`, the Datadog Operator DatadogAgent controller only watches by default the namespace where it is installed. This means your `DatadogAgent` custom resource must be created in the same namespace as the Operator. This can be changed by removing the `DD_AGENT_WATCH_NAMESPACE` environment variable from the Datadog Operator deployment inside the ClusterServiceVersion YAML.",
+      "channel": "stable"
+    },
+    {
+      "package": "datadog-operator-certified",
+      "name": "datadog-operator-certified",
+      "version": "1.33.0",
       "keywords": [
         "Datadog",
         "Monitoring",
@@ -4821,7 +4864,7 @@
     {
       "package": "microsoft-defender-for-containers-operator",
       "name": "microsoft-defender-for-containers-operator",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "keywords": [
         "defender",
         "containers",
@@ -5525,7 +5568,7 @@
     {
       "package": "mto-dependencies-operator",
       "name": "mto-dependencies-operator",
-      "version": "0.1.16",
+      "version": "0.1.17",
       "keywords": [
         "Operator",
         "Kubernetes",
@@ -5913,7 +5956,7 @@
     {
       "package": "nexus-repository-ha-operator-certified",
       "name": "nexus-repository-ha-operator-certified",
-      "version": "3.99.0-1",
+      "version": "3.99.2-1",
       "keywords": [
         "repository",
         "sonatype"
@@ -6385,7 +6428,7 @@
     {
       "package": "operator-certification-operator",
       "name": "operator-certification-operator",
-      "version": "1.6.3",
+      "version": "1.6.4",
       "keywords": [
         "certification",
         "pipeline",
@@ -6857,7 +6900,7 @@
     {
       "package": "tenant-operator",
       "name": "tenant-operator",
-      "version": "1.11.1",
+      "version": "1.11.2",
       "keywords": [
         "tenant",
         "stakater",
@@ -7573,7 +7616,7 @@
       "channel": "stable"
     }
   ],
-  "count": 850,
+  "count": 853,
   "source": "opm",
-  "timestamp": "2026-12-19T08:33:50.097214"
+  "timestamp": "2026-12-25T08:16:05.115678"
 }

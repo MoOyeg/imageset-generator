@@ -1015,6 +1015,23 @@
     {
       "package": "alloydb-omni-operator-certified",
       "name": "alloydb-omni-operator-certified",
+      "version": "1.8.3",
+      "keywords": [
+        "database",
+        "sql",
+        "postgres",
+        "vector",
+        "ai",
+        "analytics",
+        "postgresql",
+        "alloydb"
+      ],
+      "description": "AlloyDB Omni for Kubernetes lets you run a powerful, PostgreSQL-compatible database within your own Kubernetes environment. It packages the high-performance AlloyDB for PostgreSQL database into a container, managed by a Kubernetes operator, which simplifies deployment and operations.",
+      "channel": "stable"
+    },
+    {
+      "package": "alloydb-omni-operator-certified",
+      "name": "alloydb-omni-operator-certified",
       "version": "1.9.0",
       "keywords": [
         "database",
@@ -1381,6 +1398,20 @@
       "package": "appsentinels-sslsniffer-operator",
       "name": "appsentinels-sslsniffer-operator",
       "version": "0.0.4",
+      "keywords": [
+        "ebpf",
+        "ssl",
+        "sniffer",
+        "security",
+        "openshift"
+      ],
+      "description": "",
+      "channel": "alpha"
+    },
+    {
+      "package": "appsentinels-sslsniffer-operator",
+      "name": "appsentinels-sslsniffer-operator",
+      "version": "0.0.5",
       "keywords": [
         "ebpf",
         "ssl",
@@ -2454,6 +2485,22 @@
       "package": "axera-operator",
       "name": "axera-operator",
       "version": "3.4.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.5.0",
       "keywords": [
         "microsegmentation",
         "ndr",
@@ -5898,6 +5945,20 @@
       "channel": "2.9.4"
     },
     {
+      "package": "couchbase-enterprise-certified",
+      "name": "couchbase-enterprise-certified",
+      "version": "2.9.4-3",
+      "keywords": [
+        "couchbase",
+        "database",
+        "key value",
+        "nosql",
+        "open source"
+      ],
+      "description": "The Couchbase Autonomous Operator allows users to easily deploy, manage, and maintain Couchbase deployments",
+      "channel": "2.9.4"
+    },
+    {
       "package": "cp-fko",
       "name": "cp-fko",
       "version": "0.0.1",
@@ -6975,6 +7036,19 @@
       "package": "datadog-operator-certified",
       "name": "datadog-operator-certified",
       "version": "1.32.0",
+      "keywords": [
+        "Datadog",
+        "Monitoring",
+        "Logs",
+        "Tracing"
+      ],
+      "description": "Datadog provides a modern monitoring and analytics platform. Gather metrics, logs and traces for full observability of your Kubernetes cluster with Datadog Operator.\\n\\n**WARNING**: Starting from version `1.21.0`, the Datadog Operator DatadogAgent controller only watches by default the namespace where it is installed. This means your `DatadogAgent` custom resource must be created in the same namespace as the Operator. This can be changed by removing the `DD_AGENT_WATCH_NAMESPACE` environment variable from the Datadog Operator deployment inside the ClusterServiceVersion YAML.",
+      "channel": "stable"
+    },
+    {
+      "package": "datadog-operator-certified",
+      "name": "datadog-operator-certified",
+      "version": "1.33.0",
       "keywords": [
         "Datadog",
         "Monitoring",
@@ -9158,6 +9232,20 @@
     {
       "package": "f5-ai-security-operator",
       "name": "f5-ai-security-operator",
+      "version": "0.21.0",
+      "keywords": [
+        "ai",
+        "security",
+        "guardrails",
+        "red-team",
+        "remediate"
+      ],
+      "description": "Seamless upgrades of AI security guardrails, content moderation, vulnerability scanning, and adversarial testing for applications",
+      "channel": "stable"
+    },
+    {
+      "package": "f5-ai-security-operator",
+      "name": "f5-ai-security-operator",
       "version": "0.4.3",
       "keywords": [
         "ai",
@@ -9550,6 +9638,20 @@
       "package": "gitlab-runner-operator",
       "name": "gitlab-runner-operator",
       "version": "1.54.1",
+      "keywords": [
+        "GitLab",
+        "CI/CD",
+        "DevOps",
+        "SAST",
+        "DAST"
+      ],
+      "description": "GitLab Runner operator manages lifecycle of GitLab Runner instances",
+      "channel": "stable"
+    },
+    {
+      "package": "gitlab-runner-operator",
+      "name": "gitlab-runner-operator",
+      "version": "1.54.2",
       "keywords": [
         "GitLab",
         "CI/CD",
@@ -10688,6 +10790,17 @@
       "package": "ibm-app-mod-accelerator",
       "name": "ibm-app-mod-accelerator",
       "version": "5.1.1",
+      "keywords": [
+        "transformation",
+        "modernization"
+      ],
+      "description": "IBM Application Modernization Accelerator helps you plan, prioritize, and package your on-premise workloads for modernization on the cloud.",
+      "channel": "v5.1"
+    },
+    {
+      "package": "ibm-app-mod-accelerator",
+      "name": "ibm-app-mod-accelerator",
+      "version": "5.1.4",
       "keywords": [
         "transformation",
         "modernization"
@@ -13778,6 +13891,24 @@
       "channel": "5.4.x"
     },
     {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.5.0",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.5.x"
+    },
+    {
       "package": "kalybr-ent-operator",
       "name": "kalybr-ent-operator",
       "version": "0.1.0",
@@ -16312,7 +16443,7 @@
     {
       "package": "mto-dependencies-operator",
       "name": "mto-dependencies-operator",
-      "version": "0.1.16",
+      "version": "0.1.17",
       "keywords": [
         "Operator",
         "Kubernetes",
@@ -16700,7 +16831,7 @@
     {
       "package": "nexus-repository-ha-operator-certified",
       "name": "nexus-repository-ha-operator-certified",
-      "version": "3.99.0-1",
+      "version": "3.99.2-1",
       "keywords": [
         "repository",
         "sonatype"
@@ -16941,6 +17072,20 @@
       ],
       "description": "An operator for managing NEC Storage Plug-in for Containers CSI driver",
       "channel": "stable"
+    },
+    {
+      "package": "nutanixcsioperator",
+      "name": "nutanixcsioperator",
+      "version": "3.10.0",
+      "keywords": [
+        "Nutanix",
+        "CSI",
+        "Volumes",
+        "Files",
+        "Storage"
+      ],
+      "description": "An Operator for deploying and managing the Nutanix CSI Driver",
+      "channel": "stable-3.x"
     },
     {
       "package": "nutanixcsioperator",
@@ -17571,7 +17716,7 @@
     {
       "package": "operator-certification-operator",
       "name": "operator-certification-operator",
-      "version": "1.6.3",
+      "version": "1.6.4",
       "keywords": [
         "certification",
         "pipeline",
@@ -19157,6 +19302,21 @@
       "package": "rbln-npu-operator",
       "name": "rbln-npu-operator",
       "version": "0.6.0",
+      "keywords": [
+        "rebellions",
+        "ai",
+        "AI",
+        "NPU",
+        "AI acceleration",
+        "ML inference"
+      ],
+      "description": "Deploy and manage Rebellions NPU in Kubernetes",
+      "channel": "candidate"
+    },
+    {
+      "package": "rbln-npu-operator",
+      "name": "rbln-npu-operator",
+      "version": "0.7.0",
       "keywords": [
         "rebellions",
         "ai",
@@ -21535,6 +21695,32 @@
       "channel": "stable-v1"
     },
     {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
+      "version": "1.37.0",
+      "keywords": [
+        "vertical scaling",
+        "horizontal scaling",
+        "node optimization",
+        "application runtime"
+      ],
+      "description": "ScaleOps is the industry-first Kubernetes Optimization Platform that automatically adjusts Compute Resources to changes in real-time, streamlining a new Kubernetes experience for engineering teams.\\n\\nScaleOps eliminates 80% of Kubernetes cloud spending, frees engineers from repeated ongoing configurations, and proactively ensures SLAs are always achieved.\\n\\nInstallation takes only 2 minutes, and value is provided immediately. Starting from read-only recommendations to continuous and automatic pod optimization during runtime with zero disruption.\\n\\nBattle-tested on some of the most critical production clusters in full automation mode. Trusted by industry leaders, such as Wiz, Outbrain, SentinelOne, Outreach, Cato Networks, and many others!\\n\\nContact [us](mailto:team@scaleops.com) to start your free trial today",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
+      "version": "1.37.2",
+      "keywords": [
+        "vertical scaling",
+        "horizontal scaling",
+        "node optimization",
+        "application runtime"
+      ],
+      "description": "ScaleOps is the industry-first Kubernetes Optimization Platform that automatically adjusts Compute Resources to changes in real-time, streamlining a new Kubernetes experience for engineering teams.\\n\\nScaleOps eliminates 80% of Kubernetes cloud spending, frees engineers from repeated ongoing configurations, and proactively ensures SLAs are always achieved.\\n\\nInstallation takes only 2 minutes, and value is provided immediately. Starting from read-only recommendations to continuous and automatic pod optimization during runtime with zero disruption.\\n\\nBattle-tested on some of the most critical production clusters in full automation mode. Trusted by industry leaders, such as Wiz, Outbrain, SentinelOne, Outreach, Cato Networks, and many others!\\n\\nContact [us](mailto:team@scaleops.com) to start your free trial today",
+      "channel": "stable-v1"
+    },
+    {
       "package": "seawise-backup-operator",
       "name": "seawise-backup-operator",
       "version": "0.1.0",
@@ -23098,6 +23284,19 @@
       "channel": "candidate-v3"
     },
     {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
+      "version": "3.2.1-rc.2",
+      "keywords": [
+        "monitoring",
+        "networking",
+        "metrics",
+        "ebpf"
+      ],
+      "description": "Tawon is a cloud-native observability fabric for deeply instrumenting microservice-based applications.",
+      "channel": "candidate-v3"
+    },
+    {
       "package": "template-operator",
       "name": "template-operator",
       "version": "0.0.1",
@@ -23140,7 +23339,7 @@
     {
       "package": "tenant-operator",
       "name": "tenant-operator",
-      "version": "1.11.1",
+      "version": "1.11.2",
       "keywords": [
         "tenant",
         "stakater",
@@ -25088,7 +25287,7 @@
     {
       "package": "wave",
       "name": "wave",
-      "version": "3.5.0",
+      "version": "3.5.1",
       "keywords": [
         "autoscaling",
         "kubernetes",
@@ -25576,7 +25775,7 @@
       "channel": "stable"
     }
   ],
-  "count": 2256,
+  "count": 2270,
   "source": "opm",
-  "timestamp": "2026-12-19T08:24:42.047506"
+  "timestamp": "2026-12-25T08:07:33.210462"
 }

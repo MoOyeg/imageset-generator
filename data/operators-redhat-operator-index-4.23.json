@@ -1611,6 +1611,28 @@
       "channel": "7.14.x"
     },
     {
+      "package": "amq-broker-rhel9",
+      "name": "amq-broker-rhel9",
+      "version": "7.14.2-opr-2",
+      "keywords": [
+        "activemqartemis",
+        "operator"
+      ],
+      "description": "AMQ Broker Operator for RHEL 9 (Multiarch) provides the ability to deploy and manage stateful AMQ Broker clusters",
+      "channel": "7.14.x"
+    },
+    {
+      "package": "amq-broker-rhel9",
+      "name": "amq-broker-rhel9",
+      "version": "7.14.2-opr-3",
+      "keywords": [
+        "activemqartemis",
+        "operator"
+      ],
+      "description": "AMQ Broker Operator for RHEL 9 (Multiarch) provides the ability to deploy and manage stateful AMQ Broker clusters",
+      "channel": "7.14.x"
+    },
+    {
       "package": "amq-streams",
       "name": "amq-streams",
       "version": "3.0.0-9",
@@ -4076,6 +4098,26 @@
       "package": "amq-streams-console",
       "name": "amq-streams-console",
       "version": "3.2.1-7",
+      "keywords": [
+        "kafka",
+        "messaging",
+        "kafka-streams",
+        "data-streaming",
+        "data-streams",
+        "streaming",
+        "streams",
+        "web",
+        "console",
+        "ui",
+        "user interface"
+      ],
+      "description": "User interface to monitor Apache Kafka\u00ae clusters",
+      "channel": "amq-streams-3.2.x"
+    },
+    {
+      "package": "amq-streams-console",
+      "name": "amq-streams-console",
+      "version": "3.2.2-10",
       "keywords": [
         "kafka",
         "messaging",
@@ -6675,6 +6717,19 @@
     {
       "package": "aws-load-balancer-operator",
       "name": "aws-load-balancer-operator",
+      "version": "1.2.3",
+      "keywords": [
+        "aws",
+        "load-balancer",
+        "ALB",
+        "ingress"
+      ],
+      "description": "",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "aws-load-balancer-operator",
+      "name": "aws-load-balancer-operator",
       "version": "1.3.0",
       "keywords": [
         "aws",
@@ -8739,6 +8794,18 @@
     {
       "package": "cluster-kube-descheduler-operator",
       "name": "cluster-kube-descheduler-operator",
+      "version": "5.2.4",
+      "keywords": [
+        "scheduling",
+        "descheduler",
+        "workload"
+      ],
+      "description": "An operator to run descheduler in Openshift cluster.",
+      "channel": "stable"
+    },
+    {
+      "package": "cluster-kube-descheduler-operator",
+      "name": "cluster-kube-descheduler-operator",
       "version": "5.3.0",
       "keywords": [
         "scheduling",
@@ -8799,6 +8866,30 @@
     {
       "package": "cluster-kube-descheduler-operator",
       "name": "cluster-kube-descheduler-operator",
+      "version": "5.3.5",
+      "keywords": [
+        "scheduling",
+        "descheduler",
+        "workload"
+      ],
+      "description": "An operator to run descheduler in Openshift cluster.",
+      "channel": "stable"
+    },
+    {
+      "package": "cluster-kube-descheduler-operator",
+      "name": "cluster-kube-descheduler-operator",
+      "version": "5.3.6",
+      "keywords": [
+        "scheduling",
+        "descheduler",
+        "workload"
+      ],
+      "description": "An operator to run descheduler in Openshift cluster.",
+      "channel": "stable"
+    },
+    {
+      "package": "cluster-kube-descheduler-operator",
+      "name": "cluster-kube-descheduler-operator",
       "version": "5.4.0",
       "keywords": [
         "scheduling",
@@ -8848,6 +8939,18 @@
       "package": "cluster-kube-descheduler-operator",
       "name": "cluster-kube-descheduler-operator",
       "version": "5.4.4",
+      "keywords": [
+        "scheduling",
+        "descheduler",
+        "workload"
+      ],
+      "description": "An operator to run descheduler in Openshift cluster.",
+      "channel": "stable"
+    },
+    {
+      "package": "cluster-kube-descheduler-operator",
+      "name": "cluster-kube-descheduler-operator",
+      "version": "5.4.5",
       "keywords": [
         "scheduling",
         "descheduler",
@@ -9024,6 +9127,19 @@
       "package": "compliance-operator",
       "name": "compliance-operator",
       "version": "1.10.2",
+      "keywords": [
+        "security",
+        "compliance",
+        "openscap",
+        "audit"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
+      "package": "compliance-operator",
+      "name": "compliance-operator",
+      "version": "1.10.3",
       "keywords": [
         "security",
         "compliance",
@@ -11151,6 +11267,20 @@
     {
       "package": "datagrid",
       "name": "datagrid",
+      "version": "8.6.13",
+      "keywords": [
+        "infinispan",
+        "key value",
+        "database",
+        "datagrid",
+        "open source"
+      ],
+      "description": "Create and manage Red Hat Data Grid clusters.",
+      "channel": "stable"
+    },
+    {
+      "package": "datagrid",
+      "name": "datagrid",
       "version": "8.6.2",
       "keywords": [
         "infinispan",
@@ -12512,7 +12642,7 @@
     {
       "package": "fence-agents-remediation",
       "name": "fence-agents-remediation",
-      "version": "0.8.0",
+      "version": "0.8.2",
       "keywords": [
         "medik8s",
         "fencing",
@@ -12531,7 +12661,26 @@
     {
       "package": "fence-agents-remediation",
       "name": "fence-agents-remediation",
-      "version": "0.8.1",
+      "version": "5.8.0",
+      "keywords": [
+        "medik8s",
+        "fencing",
+        "auto-healing",
+        "recovery",
+        "high-availability",
+        "fence-agents",
+        "fence-agents-remediation",
+        "remediation",
+        "far",
+        "baremetal"
+      ],
+      "description": "Fence Agents Remediation Operator uses well-known agents to fence and remediate unhealthy nodes. The remediation includes rebooting the unhealthy node using a fence agent, and then evicting workloads from the unhealthy node.",
+      "channel": "stable"
+    },
+    {
+      "package": "fence-agents-remediation",
+      "name": "fence-agents-remediation",
+      "version": "5.8.1",
       "keywords": [
         "medik8s",
         "fencing",
@@ -13394,6 +13543,21 @@
     {
       "package": "kernel-module-management",
       "name": "kernel-module-management",
+      "version": "2.5.5",
+      "keywords": [
+        "kernel",
+        "kmm",
+        "module",
+        "modules",
+        "oot",
+        "out-of-tree"
+      ],
+      "description": "",
+      "channel": "release-2.5"
+    },
+    {
+      "package": "kernel-module-management",
+      "name": "kernel-module-management",
       "version": "2.6.0",
       "keywords": [
         "kernel",
@@ -13484,7 +13648,37 @@
     {
       "package": "kernel-module-management",
       "name": "kernel-module-management",
+      "version": "2.7.3",
+      "keywords": [
+        "kernel",
+        "kmm",
+        "module",
+        "modules",
+        "oot",
+        "out-of-tree"
+      ],
+      "description": "",
+      "channel": "release-2.7"
+    },
+    {
+      "package": "kernel-module-management",
+      "name": "kernel-module-management",
       "version": "2.8.0",
+      "keywords": [
+        "kernel",
+        "kmm",
+        "module",
+        "modules",
+        "oot",
+        "out-of-tree"
+      ],
+      "description": "",
+      "channel": "release-2.8"
+    },
+    {
+      "package": "kernel-module-management",
+      "name": "kernel-module-management",
+      "version": "2.8.1",
       "keywords": [
         "kernel",
         "kmm",
@@ -13751,6 +13945,23 @@
     {
       "package": "kernel-module-management-hub",
       "name": "kernel-module-management-hub",
+      "version": "2.5.5",
+      "keywords": [
+        "hub",
+        "kernel",
+        "kmm",
+        "kmm-hub",
+        "module",
+        "modules",
+        "oot",
+        "out-of-tree"
+      ],
+      "description": "",
+      "channel": "release-2.5"
+    },
+    {
+      "package": "kernel-module-management-hub",
+      "name": "kernel-module-management-hub",
       "version": "2.6.0",
       "keywords": [
         "hub",
@@ -13853,7 +14064,41 @@
     {
       "package": "kernel-module-management-hub",
       "name": "kernel-module-management-hub",
+      "version": "2.7.3",
+      "keywords": [
+        "hub",
+        "kernel",
+        "kmm",
+        "kmm-hub",
+        "module",
+        "modules",
+        "oot",
+        "out-of-tree"
+      ],
+      "description": "",
+      "channel": "release-2.7"
+    },
+    {
+      "package": "kernel-module-management-hub",
+      "name": "kernel-module-management-hub",
       "version": "2.8.0",
+      "keywords": [
+        "hub",
+        "kernel",
+        "kmm",
+        "kmm-hub",
+        "module",
+        "modules",
+        "oot",
+        "out-of-tree"
+      ],
+      "description": "",
+      "channel": "release-2.8"
+    },
+    {
+      "package": "kernel-module-management-hub",
+      "name": "kernel-module-management-hub",
+      "version": "2.8.1",
       "keywords": [
         "hub",
         "kernel",
@@ -15403,6 +15648,20 @@
     {
       "package": "logic-operator",
       "name": "logic-operator",
+      "version": "1.37.8",
+      "keywords": [
+        "sonataflow",
+        "cncf",
+        "serverless",
+        "serverlessworkflow",
+        "workflows"
+      ],
+      "description": "OpenShift Serverless Logic Kubernetes Operator for deploying workflow applications based on the CNCF Serverless Workflow specification",
+      "channel": "stable-1.37"
+    },
+    {
+      "package": "logic-operator",
+      "name": "logic-operator",
       "version": "1.38.0",
       "keywords": [
         "sonataflow",
@@ -15487,6 +15746,20 @@
     {
       "package": "logic-operator",
       "name": "logic-operator",
+      "version": "1.38.6",
+      "keywords": [
+        "sonataflow",
+        "cncf",
+        "serverless",
+        "serverlessworkflow",
+        "workflows"
+      ],
+      "description": "OpenShift Serverless Logic Kubernetes Operator for deploying workflow applications based on the CNCF Serverless Workflow specification",
+      "channel": "stable-1.38"
+    },
+    {
+      "package": "logic-operator",
+      "name": "logic-operator",
       "version": "1.39.0",
       "keywords": [
         "sonataflow",
@@ -15530,6 +15803,20 @@
       "package": "logic-operator",
       "name": "logic-operator",
       "version": "1.39.3",
+      "keywords": [
+        "sonataflow",
+        "cncf",
+        "serverless",
+        "serverlessworkflow",
+        "workflows"
+      ],
+      "description": "OpenShift Serverless Logic Kubernetes Operator for deploying workflow applications based on the CNCF Serverless Workflow specification",
+      "channel": "stable"
+    },
+    {
+      "package": "logic-operator",
+      "name": "logic-operator",
+      "version": "1.39.4",
       "keywords": [
         "sonataflow",
         "cncf",
@@ -15701,7 +15988,7 @@
     {
       "package": "machine-deletion-remediation",
       "name": "machine-deletion-remediation",
-      "version": "0.7.0",
+      "version": "0.7.2",
       "keywords": [
         "medik8s",
         "machine",
@@ -15715,7 +16002,21 @@
     {
       "package": "machine-deletion-remediation",
       "name": "machine-deletion-remediation",
-      "version": "0.7.1",
+      "version": "5.8.0",
+      "keywords": [
+        "medik8s",
+        "machine",
+        "deletion",
+        "remediation",
+        "mdr"
+      ],
+      "description": "Machine Deletion Remediation operator for reprovisioning unhealthy nodes using the Machine API.",
+      "channel": "stable"
+    },
+    {
+      "package": "machine-deletion-remediation",
+      "name": "machine-deletion-remediation",
+      "version": "5.8.1",
       "keywords": [
         "medik8s",
         "machine",
@@ -17192,7 +17493,7 @@
     {
       "package": "node-healthcheck-operator",
       "name": "node-healthcheck-operator",
-      "version": "0.12.0",
+      "version": "0.12.2",
       "keywords": [
         "NHC",
         "Self Node Remediation",
@@ -17208,13 +17509,47 @@
     {
       "package": "node-healthcheck-operator",
       "name": "node-healthcheck-operator",
-      "version": "0.12.1",
+      "version": "5.8.0",
       "keywords": [
         "NHC",
+        "Node Health Check",
         "Self Node Remediation",
         "SNR",
+        "Fence Agents Remediation",
+        "FAR",
+        "Storage Based Remediation",
+        "SBR",
+        "Machine Deletion Remediation",
+        "MDR",
         "Remediation",
         "Fencing",
+        "node remediation",
+        "watchdog",
+        "medik8s",
+        "k8s"
+      ],
+      "description": "Detect failed Nodes and trigger remediation with a remediation operator.",
+      "channel": "stable"
+    },
+    {
+      "package": "node-healthcheck-operator",
+      "name": "node-healthcheck-operator",
+      "version": "5.8.1",
+      "keywords": [
+        "NHC",
+        "Node Health Check",
+        "Self Node Remediation",
+        "SNR",
+        "Fence Agents Remediation",
+        "FAR",
+        "Storage Based Remediation",
+        "SBR",
+        "Machine Deletion Remediation",
+        "MDR",
+        "Remediation",
+        "Fencing",
+        "node remediation",
+        "watchdog",
         "medik8s",
         "k8s"
       ],
@@ -17224,7 +17559,7 @@
     {
       "package": "node-maintenance-operator",
       "name": "node-maintenance-operator",
-      "version": "5.7.0",
+      "version": "5.7.2",
       "keywords": [
         "medik8s",
         "Node-maintenance",
@@ -17236,7 +17571,19 @@
     {
       "package": "node-maintenance-operator",
       "name": "node-maintenance-operator",
-      "version": "5.7.1",
+      "version": "5.8.0",
+      "keywords": [
+        "medik8s",
+        "Node-maintenance",
+        "nmo"
+      ],
+      "description": "Node Maintenance Operator for cordoning and draining nodes.",
+      "channel": "stable"
+    },
+    {
+      "package": "node-maintenance-operator",
+      "name": "node-maintenance-operator",
+      "version": "5.8.1",
       "keywords": [
         "medik8s",
         "Node-maintenance",
@@ -18494,7 +18841,33 @@
     {
       "package": "openshift-external-secrets-operator",
       "name": "openshift-external-secrets-operator",
+      "version": "1.2.2",
+      "keywords": [
+        "security",
+        "secrets",
+        "external-secrets",
+        "external-secrets-operator"
+      ],
+      "description": "",
+      "channel": "stable-v1.2"
+    },
+    {
+      "package": "openshift-external-secrets-operator",
+      "name": "openshift-external-secrets-operator",
       "version": "1.3.0",
+      "keywords": [
+        "security",
+        "secrets",
+        "external-secrets",
+        "external-secrets-operator"
+      ],
+      "description": "",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "openshift-external-secrets-operator",
+      "name": "openshift-external-secrets-operator",
+      "version": "1.3.1",
       "keywords": [
         "security",
         "secrets",
@@ -18634,6 +19007,18 @@
     {
       "package": "openshift-secondary-scheduler-operator",
       "name": "openshift-secondary-scheduler-operator",
+      "version": "1.5.3",
+      "keywords": [
+        "secondary",
+        "scheduling",
+        "workload"
+      ],
+      "description": "Runs a secondary scheduler in an OpenShift cluster.",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-secondary-scheduler-operator",
+      "name": "openshift-secondary-scheduler-operator",
       "version": "1.6.0",
       "keywords": [
         "secondary",
@@ -18647,6 +19032,18 @@
       "package": "openshift-secondary-scheduler-operator",
       "name": "openshift-secondary-scheduler-operator",
       "version": "1.6.1",
+      "keywords": [
+        "secondary",
+        "scheduling",
+        "workload"
+      ],
+      "description": "Runs a secondary scheduler in an OpenShift cluster.",
+      "channel": "stable"
+    },
+    {
+      "package": "openshift-secondary-scheduler-operator",
+      "name": "openshift-secondary-scheduler-operator",
+      "version": "1.6.2",
       "keywords": [
         "secondary",
         "scheduling",
@@ -19981,6 +20378,19 @@
       "channel": "latest"
     },
     {
+      "package": "red-hat-hawtio-operator",
+      "name": "red-hat-hawtio-operator",
+      "version": "2.0.2",
+      "keywords": [
+        "Hawtio",
+        "Java",
+        "Management",
+        "Console"
+      ],
+      "description": "HawtIO eases the discovery and management of Java applications deployed on OpenShift.",
+      "channel": "latest"
+    },
+    {
       "package": "redhat-oadp-operator",
       "name": "redhat-oadp-operator",
       "version": "1.6.2",
@@ -21176,6 +21586,32 @@
       "channel": "stable-1.5"
     },
     {
+      "package": "rhcl-operator",
+      "name": "rhcl-operator",
+      "version": "1.5.3",
+      "keywords": [
+        "api",
+        "api-management",
+        "Kuadrant",
+        "kubernetes",
+        "openshift",
+        "cloud-service-protection",
+        "rate-limiting",
+        "authentication",
+        "authorization",
+        "rhcl",
+        "RHCL",
+        "connectivity link",
+        "Red Hat Connectivity Link",
+        "gateway api",
+        "api gateway",
+        "dns policy",
+        "tls policy"
+      ],
+      "description": "A Kubernetes Operator to manage the lifecycle of the Kuadrant system",
+      "channel": "stable-1.5"
+    },
+    {
       "package": "rhdh",
       "name": "rhdh",
       "version": "1.1.0",
@@ -21256,6 +21692,17 @@
       "package": "rhdh",
       "name": "rhdh",
       "version": "1.10.1",
+      "keywords": [
+        "Backstage",
+        "RHDH"
+      ],
+      "description": "Red Hat Developer Hub is a Red Hat supported version of Backstage. It comes with pre-built plug-ins and configuration settings, supports use of an external database, and can help streamline the process of setting up a self-managed internal developer portal for adopters who are just starting out.",
+      "channel": "fast"
+    },
+    {
+      "package": "rhdh",
+      "name": "rhdh",
+      "version": "1.10.10",
       "keywords": [
         "Backstage",
         "RHDH"
@@ -21817,6 +22264,17 @@
       "package": "rhdh",
       "name": "rhdh",
       "version": "2.1.0",
+      "keywords": [
+        "Backstage",
+        "RHDH"
+      ],
+      "description": "Red Hat Developer Hub is a Red Hat supported version of Backstage. It comes with pre-built plug-ins and configuration settings, supports use of an external database, and can help streamline the process of setting up a self-managed internal developer portal for adopters who are just starting out.",
+      "channel": "fast-2.1"
+    },
+    {
+      "package": "rhdh",
+      "name": "rhdh",
+      "version": "2.1.1",
       "keywords": [
         "Backstage",
         "RHDH"
@@ -23098,6 +23556,19 @@
     {
       "package": "run-once-duration-override-operator",
       "name": "run-once-duration-override-operator",
+      "version": "1.3.3",
+      "keywords": [
+        "mutating",
+        "webhook",
+        "workload",
+        "run-once"
+      ],
+      "description": "An operator to manage the OpenShift RunOnceDurationOverride Mutating Admission Webhook Server",
+      "channel": "stable"
+    },
+    {
+      "package": "run-once-duration-override-operator",
+      "name": "run-once-duration-override-operator",
       "version": "1.4.0",
       "keywords": [
         "mutating",
@@ -23137,7 +23608,33 @@
     {
       "package": "run-once-duration-override-operator",
       "name": "run-once-duration-override-operator",
+      "version": "1.4.3",
+      "keywords": [
+        "mutating",
+        "webhook",
+        "workload",
+        "run-once"
+      ],
+      "description": "An operator to manage the OpenShift RunOnceDurationOverride Mutating Admission Webhook Server",
+      "channel": "stable"
+    },
+    {
+      "package": "run-once-duration-override-operator",
+      "name": "run-once-duration-override-operator",
       "version": "1.5.0",
+      "keywords": [
+        "mutating",
+        "webhook",
+        "workload",
+        "run-once"
+      ],
+      "description": "An operator to manage the OpenShift RunOnceDurationOverride Mutating Admission Webhook Server",
+      "channel": "stable"
+    },
+    {
+      "package": "run-once-duration-override-operator",
+      "name": "run-once-duration-override-operator",
+      "version": "1.5.1",
       "keywords": [
         "mutating",
         "webhook",
@@ -23276,7 +23773,7 @@
     {
       "package": "self-node-remediation",
       "name": "self-node-remediation",
-      "version": "0.13.0",
+      "version": "0.13.2",
       "keywords": [
         "fencing",
         "remediation",
@@ -23292,7 +23789,23 @@
     {
       "package": "self-node-remediation",
       "name": "self-node-remediation",
-      "version": "0.13.1",
+      "version": "5.8.0",
+      "keywords": [
+        "fencing",
+        "remediation",
+        "auto-healing",
+        "recovery",
+        "high-availability",
+        "baremetal",
+        "SNR"
+      ],
+      "description": "Self Node Remediation Operator for remediate itself in case of a failure.",
+      "channel": "stable"
+    },
+    {
+      "package": "self-node-remediation",
+      "name": "self-node-remediation",
+      "version": "5.8.1",
       "keywords": [
         "fencing",
         "remediation",
@@ -26365,7 +26878,7 @@
     {
       "package": "storage-based-remediation",
       "name": "storage-based-remediation",
-      "version": "0.3.0",
+      "version": "0.3.2",
       "keywords": [
         "sbr",
         "storage",
@@ -26377,7 +26890,19 @@
     {
       "package": "storage-based-remediation",
       "name": "storage-based-remediation",
-      "version": "0.3.1",
+      "version": "5.8.0",
+      "keywords": [
+        "sbr",
+        "storage",
+        "remediation"
+      ],
+      "description": "Storage-Based Remediation Operator for remediating nodes using storage-based fencing (SBD/STONITH).",
+      "channel": "stable"
+    },
+    {
+      "package": "storage-based-remediation",
+      "name": "storage-based-remediation",
+      "version": "5.8.1",
       "keywords": [
         "sbr",
         "storage",
@@ -27528,7 +28053,7 @@
       "channel": "fast"
     }
   ],
-  "count": 1922,
+  "count": 1958,
   "source": "opm",
-  "timestamp": "2026-12-19T08:31:10.600079"
+  "timestamp": "2026-12-25T08:14:05.503997"
 }

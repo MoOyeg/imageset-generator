@@ -865,6 +865,23 @@
     {
       "package": "alloydb-omni-operator-certified",
       "name": "alloydb-omni-operator-certified",
+      "version": "1.8.3",
+      "keywords": [
+        "database",
+        "sql",
+        "postgres",
+        "vector",
+        "ai",
+        "analytics",
+        "postgresql",
+        "alloydb"
+      ],
+      "description": "AlloyDB Omni for Kubernetes lets you run a powerful, PostgreSQL-compatible database within your own Kubernetes environment. It packages the high-performance AlloyDB for PostgreSQL database into a container, managed by a Kubernetes operator, which simplifies deployment and operations.",
+      "channel": "stable"
+    },
+    {
+      "package": "alloydb-omni-operator-certified",
+      "name": "alloydb-omni-operator-certified",
       "version": "1.9.0",
       "keywords": [
         "database",
@@ -1127,6 +1144,20 @@
       "package": "appsentinels-sslsniffer-operator",
       "name": "appsentinels-sslsniffer-operator",
       "version": "0.0.4",
+      "keywords": [
+        "ebpf",
+        "ssl",
+        "sniffer",
+        "security",
+        "openshift"
+      ],
+      "description": "",
+      "channel": "alpha"
+    },
+    {
+      "package": "appsentinels-sslsniffer-operator",
+      "name": "appsentinels-sslsniffer-operator",
+      "version": "0.0.5",
       "keywords": [
         "ebpf",
         "ssl",
@@ -2200,6 +2231,22 @@
       "package": "axera-operator",
       "name": "axera-operator",
       "version": "3.4.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.5.0",
       "keywords": [
         "microsegmentation",
         "ndr",
@@ -5100,6 +5147,20 @@
       "channel": "2.9.4"
     },
     {
+      "package": "couchbase-enterprise-certified",
+      "name": "couchbase-enterprise-certified",
+      "version": "2.9.4-3",
+      "keywords": [
+        "couchbase",
+        "database",
+        "key value",
+        "nosql",
+        "open source"
+      ],
+      "description": "The Couchbase Autonomous Operator allows users to easily deploy, manage, and maintain Couchbase deployments",
+      "channel": "2.9.4"
+    },
+    {
       "package": "cp-fko",
       "name": "cp-fko",
       "version": "0.0.1",
@@ -5472,6 +5533,19 @@
       "package": "datadog-operator-certified",
       "name": "datadog-operator-certified",
       "version": "1.32.0",
+      "keywords": [
+        "Datadog",
+        "Monitoring",
+        "Logs",
+        "Tracing"
+      ],
+      "description": "Datadog provides a modern monitoring and analytics platform. Gather metrics, logs and traces for full observability of your Kubernetes cluster with Datadog Operator.\\n\\n**WARNING**: Starting from version `1.21.0`, the Datadog Operator DatadogAgent controller only watches by default the namespace where it is installed. This means your `DatadogAgent` custom resource must be created in the same namespace as the Operator. This can be changed by removing the `DD_AGENT_WATCH_NAMESPACE` environment variable from the Datadog Operator deployment inside the ClusterServiceVersion YAML.",
+      "channel": "stable"
+    },
+    {
+      "package": "datadog-operator-certified",
+      "name": "datadog-operator-certified",
+      "version": "1.33.0",
       "keywords": [
         "Datadog",
         "Monitoring",
@@ -8191,6 +8265,18 @@
       "channel": "stable"
     },
     {
+      "package": "intel-tdx-dcap-operator",
+      "name": "intel-tdx-dcap-operator",
+      "version": "0.28.0",
+      "keywords": [
+        "tdx",
+        "coco",
+        "dcap"
+      ],
+      "description": "",
+      "channel": "stable"
+    },
+    {
       "package": "iomete-operator",
       "name": "iomete-operator",
       "version": "1.0.0",
@@ -8658,6 +8744,24 @@
       "channel": "5.4.x"
     },
     {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.5.0",
+      "keywords": [
+        "backup",
+        "restore",
+        "data protection",
+        "disaster recovery",
+        "protect",
+        "recover",
+        "migrate",
+        "migration",
+        "DR"
+      ],
+      "description": "Cloud-Native Data Protection for Kubernetes",
+      "channel": "5.5.x"
+    },
+    {
       "package": "kalybr-ent-operator",
       "name": "kalybr-ent-operator",
       "version": "0.1.0",
@@ -8945,7 +9049,7 @@
     {
       "package": "microsoft-defender-for-containers-operator",
       "name": "microsoft-defender-for-containers-operator",
-      "version": "0.0.2",
+      "version": "0.0.3",
       "keywords": [
         "defender",
         "containers",
@@ -9649,7 +9753,7 @@
     {
       "package": "mto-dependencies-operator",
       "name": "mto-dependencies-operator",
-      "version": "0.1.16",
+      "version": "0.1.17",
       "keywords": [
         "Operator",
         "Kubernetes",
@@ -10037,7 +10141,7 @@
     {
       "package": "nexus-repository-ha-operator-certified",
       "name": "nexus-repository-ha-operator-certified",
-      "version": "3.99.0-1",
+      "version": "3.99.2-1",
       "keywords": [
         "repository",
         "sonatype"
@@ -10293,6 +10397,160 @@
       "channel": "stable"
     },
     {
+      "package": "nutanixcsioperator",
+      "name": "nutanixcsioperator",
+      "version": "3.10.0",
+      "keywords": [
+        "Nutanix",
+        "CSI",
+        "Volumes",
+        "Files",
+        "Storage"
+      ],
+      "description": "An Operator for deploying and managing the Nutanix CSI Driver",
+      "channel": "stable-3.x"
+    },
+    {
+      "package": "nutanixcsioperator",
+      "name": "nutanixcsioperator",
+      "version": "3.3.4",
+      "keywords": [
+        "Nutanix",
+        "CSI",
+        "Volumes",
+        "Files",
+        "Storage"
+      ],
+      "description": "An Operator for deploying and managing the Nutanix CSI Driver",
+      "channel": "stable-3.x"
+    },
+    {
+      "package": "nutanixcsioperator",
+      "name": "nutanixcsioperator",
+      "version": "3.3.8",
+      "keywords": [
+        "Nutanix",
+        "CSI",
+        "Volumes",
+        "Files",
+        "Storage"
+      ],
+      "description": "An Operator for deploying and managing the Nutanix CSI Driver",
+      "channel": "stable-3.x"
+    },
+    {
+      "package": "nutanixcsioperator",
+      "name": "nutanixcsioperator",
+      "version": "3.3.9",
+      "keywords": [
+        "Nutanix",
+        "CSI",
+        "Volumes",
+        "Files",
+        "Storage"
+      ],
+      "description": "An Operator for deploying and managing the Nutanix CSI Driver",
+      "channel": "stable-3.x"
+    },
+    {
+      "package": "nutanixcsioperator",
+      "name": "nutanixcsioperator",
+      "version": "3.6.0",
+      "keywords": [
+        "Nutanix",
+        "CSI",
+        "Volumes",
+        "Files",
+        "Storage"
+      ],
+      "description": "An Operator for deploying and managing the Nutanix CSI Driver",
+      "channel": "stable-3.x"
+    },
+    {
+      "package": "nutanixcsioperator",
+      "name": "nutanixcsioperator",
+      "version": "3.6.1",
+      "keywords": [
+        "Nutanix",
+        "CSI",
+        "Volumes",
+        "Files",
+        "Storage"
+      ],
+      "description": "An Operator for deploying and managing the Nutanix CSI Driver",
+      "channel": "stable-3.x"
+    },
+    {
+      "package": "nutanixcsioperator",
+      "name": "nutanixcsioperator",
+      "version": "3.7.0",
+      "keywords": [
+        "Nutanix",
+        "CSI",
+        "Volumes",
+        "Files",
+        "Storage"
+      ],
+      "description": "An Operator for deploying and managing the Nutanix CSI Driver",
+      "channel": "stable-3.x"
+    },
+    {
+      "package": "nutanixcsioperator",
+      "name": "nutanixcsioperator",
+      "version": "3.7.1",
+      "keywords": [
+        "Nutanix",
+        "CSI",
+        "Volumes",
+        "Files",
+        "Storage"
+      ],
+      "description": "An Operator for deploying and managing the Nutanix CSI Driver",
+      "channel": "stable-3.x"
+    },
+    {
+      "package": "nutanixcsioperator",
+      "name": "nutanixcsioperator",
+      "version": "3.7.2",
+      "keywords": [
+        "Nutanix",
+        "CSI",
+        "Volumes",
+        "Files",
+        "Storage"
+      ],
+      "description": "An Operator for deploying and managing the Nutanix CSI Driver",
+      "channel": "stable-3.x"
+    },
+    {
+      "package": "nutanixcsioperator",
+      "name": "nutanixcsioperator",
+      "version": "3.8.1",
+      "keywords": [
+        "Nutanix",
+        "CSI",
+        "Volumes",
+        "Files",
+        "Storage"
+      ],
+      "description": "An Operator for deploying and managing the Nutanix CSI Driver",
+      "channel": "stable-3.x"
+    },
+    {
+      "package": "nutanixcsioperator",
+      "name": "nutanixcsioperator",
+      "version": "3.9.0",
+      "keywords": [
+        "Nutanix",
+        "CSI",
+        "Volumes",
+        "Files",
+        "Storage"
+      ],
+      "description": "An Operator for deploying and managing the Nutanix CSI Driver",
+      "channel": "stable-3.x"
+    },
+    {
       "package": "nvidia-maintenance-operator",
       "name": "nvidia-maintenance-operator",
       "version": "26.10.0",
@@ -10542,7 +10800,7 @@
     {
       "package": "operator-certification-operator",
       "name": "operator-certification-operator",
-      "version": "1.6.3",
+      "version": "1.6.4",
       "keywords": [
         "certification",
         "pipeline",
@@ -10550,6 +10808,20 @@
       ],
       "description": "",
       "channel": "alpha"
+    },
+    {
+      "package": "percona-server-mongodb-operator-certified",
+      "name": "percona-server-mongodb-operator-certified",
+      "version": "1.24.0",
+      "keywords": [
+        "mongodb",
+        "percona",
+        "database",
+        "replicaset",
+        "shard"
+      ],
+      "description": "Percona Distribution for MongoDB Operator automates the creation, modification, or deletion of items in your Percona Server for MongoDB environment",
+      "channel": "stable"
     },
     {
       "package": "portworx-certified",
@@ -11468,6 +11740,21 @@
       "package": "runtime-fabric-operator",
       "name": "runtime-fabric-operator",
       "version": "3.0.44701",
+      "keywords": [
+        "operator",
+        "agent",
+        "rtf",
+        "runtime",
+        "fabric",
+        "mulesoft"
+      ],
+      "description": "Runtime Fabric Operator Application from Mulesoft",
+      "channel": "alpha"
+    },
+    {
+      "package": "runtime-fabric-operator",
+      "name": "runtime-fabric-operator",
+      "version": "3.0.44901",
       "keywords": [
         "operator",
         "agent",
@@ -12524,7 +12811,7 @@
     {
       "package": "tenant-operator",
       "name": "tenant-operator",
-      "version": "1.11.1",
+      "version": "1.11.2",
       "keywords": [
         "tenant",
         "stakater",
@@ -13471,7 +13758,7 @@
     {
       "package": "wave",
       "name": "wave",
-      "version": "3.5.0",
+      "version": "3.5.1",
       "keywords": [
         "autoscaling",
         "kubernetes",
@@ -13727,7 +14014,7 @@
       "channel": "stable"
     }
   ],
-  "count": 1227,
+  "count": 1247,
   "source": "opm",
-  "timestamp": "2026-12-19T08:32:18.582510"
+  "timestamp": "2026-12-25T08:15:12.532515"
 }

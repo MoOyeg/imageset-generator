@@ -243,6 +243,12 @@
     {
       "package": "alloydb-omni-operator-certified",
       "name": "alloydb-omni-operator-certified",
+      "version": "1.8.3",
+      "channel": "stable"
+    },
+    {
+      "package": "alloydb-omni-operator-certified",
+      "name": "alloydb-omni-operator-certified",
       "version": "1.9.0",
       "channel": "stable"
     },
@@ -442,6 +448,12 @@
       "package": "appsentinels-sslsniffer-operator",
       "name": "appsentinels-sslsniffer-operator",
       "version": "0.0.4",
+      "channel": "alpha"
+    },
+    {
+      "package": "appsentinels-sslsniffer-operator",
+      "name": "appsentinels-sslsniffer-operator",
+      "version": "0.0.5",
       "channel": "alpha"
     },
     {
@@ -922,6 +934,12 @@
       "package": "axera-operator",
       "name": "axera-operator",
       "version": "3.4.0",
+      "channel": "alpha"
+    },
+    {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.5.0",
       "channel": "alpha"
     },
     {
@@ -2737,6 +2755,12 @@
       "channel": "2.9.4"
     },
     {
+      "package": "couchbase-enterprise-certified",
+      "name": "couchbase-enterprise-certified",
+      "version": "2.9.4-3",
+      "channel": "2.9.4"
+    },
+    {
       "package": "cp-fko",
       "name": "cp-fko",
       "version": "0.0.1",
@@ -3280,6 +3304,12 @@
       "package": "datadog-operator-certified",
       "name": "datadog-operator-certified",
       "version": "1.32.0",
+      "channel": "stable"
+    },
+    {
+      "package": "datadog-operator-certified",
+      "name": "datadog-operator-certified",
+      "version": "1.33.0",
       "channel": "stable"
     },
     {
@@ -4432,6 +4462,12 @@
       "package": "gitlab-runner-operator",
       "name": "gitlab-runner-operator",
       "version": "1.54.1",
+      "channel": "stable"
+    },
+    {
+      "package": "gitlab-runner-operator",
+      "name": "gitlab-runner-operator",
+      "version": "1.54.2",
       "channel": "stable"
     },
     {
@@ -6733,6 +6769,12 @@
       "channel": "5.4.x"
     },
     {
+      "package": "k8s-triliovault",
+      "name": "k8s-triliovault",
+      "version": "5.5.0",
+      "channel": "5.5.x"
+    },
+    {
       "package": "kedify-agent-helm-operator",
       "name": "kedify-agent-helm-operator",
       "version": "0.5.7",
@@ -8127,7 +8169,7 @@
     {
       "package": "mto-dependencies-operator",
       "name": "mto-dependencies-operator",
-      "version": "0.1.16",
+      "version": "0.1.17",
       "channel": "alpha"
     },
     {
@@ -8415,7 +8457,7 @@
     {
       "package": "nexus-repository-ha-operator-certified",
       "name": "nexus-repository-ha-operator-certified",
-      "version": "3.99.0-1",
+      "version": "3.99.2-1",
       "channel": "stable"
     },
     {
@@ -8661,6 +8703,12 @@
     {
       "package": "nutanixcsioperator",
       "name": "nutanixcsioperator",
+      "version": "3.10.0",
+      "channel": "stable-3.x"
+    },
+    {
+      "package": "nutanixcsioperator",
+      "name": "nutanixcsioperator",
       "version": "3.3.4",
       "channel": "stable-3.x"
     },
@@ -8901,7 +8949,7 @@
     {
       "package": "operator-certification-operator",
       "name": "operator-certification-operator",
-      "version": "1.6.3",
+      "version": "1.6.4",
       "channel": "alpha"
     },
     {
@@ -9628,6 +9676,12 @@
       "package": "rbln-npu-operator",
       "name": "rbln-npu-operator",
       "version": "0.6.0",
+      "channel": "candidate"
+    },
+    {
+      "package": "rbln-npu-operator",
+      "name": "rbln-npu-operator",
+      "version": "0.7.0",
       "channel": "candidate"
     },
     {
@@ -10777,6 +10831,18 @@
       "channel": "stable-v1"
     },
     {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
+      "version": "1.37.0",
+      "channel": "stable-v1"
+    },
+    {
+      "package": "scaleops-operator",
+      "name": "scaleops-operator",
+      "version": "1.37.2",
+      "channel": "stable-v1"
+    },
+    {
       "package": "seawise-backup-operator",
       "name": "seawise-backup-operator",
       "version": "0.1.0",
@@ -11725,6 +11791,12 @@
       "channel": "candidate-v3"
     },
     {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
+      "version": "3.2.1-rc.2",
+      "channel": "candidate-v3"
+    },
+    {
       "package": "template-operator",
       "name": "template-operator",
       "version": "0.0.1",
@@ -11763,7 +11835,7 @@
     {
       "package": "tenant-operator",
       "name": "tenant-operator",
-      "version": "1.11.1",
+      "version": "1.11.2",
       "channel": "release-1.11"
     },
     {
@@ -12843,7 +12915,7 @@
     {
       "package": "wave",
       "name": "wave",
-      "version": "3.5.0",
+      "version": "3.5.1",
       "channel": "stable"
     },
     {
@@ -12955,7 +13027,7 @@
       "channel": "stable"
     }
   ],
-  "count": 2159,
+  "count": 2171,
   "source": "opm",
-  "timestamp": "2026-12-19T08:20:22.828831"
+  "timestamp": "2026-12-25T08:03:12.195484"
 }

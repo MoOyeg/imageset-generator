@@ -1498,6 +1498,12 @@
     "automotive.sdv.cloud.redhat.com/v1alpha1/Workspace": [
       "automotive-dev-operator"
     ],
+    "automotive.sdv.cloud.redhat.com/v1alpha1/ScheduledImageBuild": [
+      "automotive-dev-operator"
+    ],
+    "automotive.sdv.cloud.redhat.com/v1alpha1/WebhookDelivery": [
+      "automotive-dev-operator"
+    ],
     "automotive.sig.centos.org/v1/ContainerBuild": [
       "automotive-infra"
     ],
@@ -3324,6 +3330,15 @@
     "krkn.krkn-chaos.dev/v1alpha1/KrknCategory": [
       "krkn-operator"
     ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknAIRun": [
+      "krkn-operator"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknComponent": [
+      "krkn-operator"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknWorkspace": [
+      "krkn-operator"
+    ],
     "kruize.io/v1alpha1/Kruize": [
       "kruize-operator"
     ],
@@ -5010,6 +5025,9 @@
     "trident.netapp.io/v1/TridentOrchestrator": [
       "trident-operator"
     ],
+    "trident.netapp.io/v1/TridentConfigurator": [
+      "trident-operator"
+    ],
     "org.trustify/v1alpha1/Trustify": [
       "trustify-operator"
     ],
@@ -5458,5 +5476,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-12-19T08:29:36.999012"
+  "timestamp": "2026-12-25T08:12:34.102364"
 }

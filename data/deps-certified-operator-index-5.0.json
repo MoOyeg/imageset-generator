@@ -1205,7 +1205,7 @@
     "merak.example.com/v1alpha1/MerakAIAgent": [
       "merak-ai-agent"
     ],
-    "defender.microsoft.com/v1alpha1/DefenderEndpoint": [
+    "defender.microsoft.com/v1alpha1/DefenderForContainersSensor": [
       "microsoft-defender-for-containers-operator"
     ],
     "charts.quay.io/v1alpha1/Directpv": [
@@ -1421,6 +1421,9 @@
     "csi.nec.com/v1/NSPC": [
       "nspc-operator"
     ],
+    "crd.nutanix.com/v1alpha1/NutanixCsiStorage": [
+      "nutanixcsioperator"
+    ],
     "maintenance.nvidia.com/v1alpha1/MaintenanceOperatorConfig": [
       "nvidia-maintenance-operator"
     ],
@@ -1474,6 +1477,51 @@
     ],
     "certification.redhat.com/v1alpha1/OperatorPipeline": [
       "operator-certification-operator"
+    ],
+    "psmdb.percona.com/v1/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1-10-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1-11-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1-12-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1-2-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1-3-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1-4-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1-5-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1-6-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1-7-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1-8-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1-9-0/PerconaServerMongoDB": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1/PerconaServerMongoDBBackup": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1/PerconaServerMongoDBClusterSync": [
+      "percona-server-mongodb-operator-certified"
+    ],
+    "psmdb.percona.com/v1/PerconaServerMongoDBRestore": [
+      "percona-server-mongodb-operator-certified"
     ],
     "core.libopenstorage.org/v1/StorageCluster": [
       "portworx-certified"
@@ -2190,5 +2238,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-12-19T08:32:19.182769"
+  "timestamp": "2026-12-25T08:15:13.236039"
 }

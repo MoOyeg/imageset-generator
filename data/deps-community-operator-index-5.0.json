@@ -1444,6 +1444,33 @@
     "authorino.kuadrant.io/v1beta3/AuthConfig": [
       "authorino-operator"
     ],
+    "automotive.sdv.cloud.redhat.com/v1alpha1/CatalogImage": [
+      "automotive-dev-operator"
+    ],
+    "automotive.sdv.cloud.redhat.com/v1alpha1/ContainerBuild": [
+      "automotive-dev-operator"
+    ],
+    "automotive.sdv.cloud.redhat.com/v1alpha1/Image": [
+      "automotive-dev-operator"
+    ],
+    "automotive.sdv.cloud.redhat.com/v1alpha1/ImageBuild": [
+      "automotive-dev-operator"
+    ],
+    "automotive.sdv.cloud.redhat.com/v1alpha1/ImageReseal": [
+      "automotive-dev-operator"
+    ],
+    "automotive.sdv.cloud.redhat.com/v1alpha1/OperatorConfig": [
+      "automotive-dev-operator"
+    ],
+    "automotive.sdv.cloud.redhat.com/v1alpha1/ScheduledImageBuild": [
+      "automotive-dev-operator"
+    ],
+    "automotive.sdv.cloud.redhat.com/v1alpha1/WebhookDelivery": [
+      "automotive-dev-operator"
+    ],
+    "automotive.sdv.cloud.redhat.com/v1alpha1/Workspace": [
+      "automotive-dev-operator"
+    ],
     "automotive.sig.centos.org/v1/ContainerBuild": [
       "automotive-infra"
     ],
@@ -3113,6 +3140,15 @@
     "krkn.krkn-chaos.dev/v1alpha1/KrknCategory": [
       "krkn-operator"
     ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknAIRun": [
+      "krkn-operator"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknComponent": [
+      "krkn-operator"
+    ],
+    "krkn.krkn-chaos.dev/v1alpha1/KrknWorkspace": [
+      "krkn-operator"
+    ],
     "core.kubebrowser.io/v1alpha1/Browser": [
       "kubebrowser"
     ],
@@ -4370,6 +4406,9 @@
     "trident.netapp.io/v1/TridentOrchestrator": [
       "trident-operator"
     ],
+    "trident.netapp.io/v1/TridentConfigurator": [
+      "trident-operator"
+    ],
     "org.trustify/v1alpha1/Trustify": [
       "trustify-operator"
     ],
@@ -4815,5 +4854,5 @@
       "yaks"
     ]
   },
-  "timestamp": "2026-12-19T08:32:36.405372"
+  "timestamp": "2026-12-25T08:15:31.734414"
 }
