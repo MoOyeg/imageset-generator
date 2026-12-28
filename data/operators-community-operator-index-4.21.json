@@ -21436,6 +21436,21 @@
       "channel": "latest"
     },
     {
+      "package": "clickhouse",
+      "name": "clickhouse",
+      "version": "0.28.1",
+      "keywords": [
+        "clickhouse",
+        "database",
+        "oltp",
+        "timeseries",
+        "time series",
+        "altinity"
+      ],
+      "description": "The Altinity\u00ae Kubernetes Operator for ClickHouse\u00ae manages the full lifecycle of ClickHouse clusters.",
+      "channel": "latest"
+    },
+    {
       "package": "clickhouse-operator",
       "name": "clickhouse-operator",
       "version": "0.0.8",
@@ -34565,6 +34580,51 @@
       "package": "libredb-studio-operator",
       "name": "libredb-studio-operator",
       "version": "2.7.0",
+      "keywords": [
+        "sql",
+        "database",
+        "ide",
+        "sql-editor",
+        "postgresql",
+        "mysql",
+        "mongodb",
+        "redis",
+        "oracle",
+        "db2",
+        "sql-server",
+        "sqlite",
+        "couchbase",
+        "clickhouse",
+        "druid",
+        "elasticsearch",
+        "opensearch",
+        "trino",
+        "cassandra",
+        "libsql",
+        "turso",
+        "duckdb",
+        "prometheus",
+        "promql",
+        "kafka",
+        "etcd",
+        "neo4j",
+        "cypher",
+        "milvus",
+        "qdrant",
+        "influxdb",
+        "influxql",
+        "influxdb3",
+        "oxia",
+        "databend",
+        "kubernetes"
+      ],
+      "description": "Open-source web-based SQL IDE for PostgreSQL, MySQL, SQL Server, Oracle, MongoDB, Redis, ClickHouse and many more engines, with optional AI query explanation.",
+      "channel": "alpha"
+    },
+    {
+      "package": "libredb-studio-operator",
+      "name": "libredb-studio-operator",
+      "version": "2.8.0",
       "keywords": [
         "sql",
         "database",
@@ -48933,7 +48993,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 6243,
+  "count": 6245,
   "source": "opm",
-  "timestamp": "2026-12-25T08:12:32.847507"
+  "timestamp": "2026-12-28T08:14:07.029466"
 }
