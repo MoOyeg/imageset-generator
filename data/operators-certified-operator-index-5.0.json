@@ -2276,6 +2276,22 @@
       "channel": "alpha"
     },
     {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.7.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
       "package": "cfm-operator",
       "name": "cfm-operator",
       "version": "2.11.0-b57",
@@ -4690,6 +4706,30 @@
       "channel": "candidate"
     },
     {
+      "package": "cockroachdb-certified",
+      "name": "cockroachdb-certified",
+      "version": "2.18.8",
+      "keywords": [
+        "database",
+        "cockroachDB"
+      ],
+      "description": "CockroachDB Operator",
+      "channel": "stable"
+    },
+    {
+      "package": "cockroachdb-operator-v2",
+      "name": "cockroachdb-operator-v2",
+      "version": "1.3.0",
+      "keywords": [
+        "cockroachdb",
+        "database",
+        "sql",
+        "distributed"
+      ],
+      "description": "Deploys and manages CockroachDB clusters on Kubernetes.",
+      "channel": "stable"
+    },
+    {
       "package": "coherence-operator",
       "name": "coherence-operator",
       "version": "3.5.9",
@@ -5907,6 +5947,26 @@
     {
       "package": "dell-csm-operator-certified",
       "name": "dell-csm-operator-certified",
+      "version": "1.14.1",
+      "keywords": [
+        "Dell Container Storage Modules",
+        "Dell CSI Driver",
+        "Dell CSM Modules",
+        "Powerflex",
+        "Powerscale",
+        "Powerstore",
+        "Unity",
+        "Cosi",
+        "Authorization",
+        "Observability",
+        "Replication"
+      ],
+      "description": "Easily install and manage Dell\u2019s CSI Drivers and CSM",
+      "channel": "stable"
+    },
+    {
+      "package": "dell-csm-operator-certified",
+      "name": "dell-csm-operator-certified",
       "version": "1.9.0",
       "keywords": [
         "Dell Container Storage Modules",
@@ -7074,6 +7134,18 @@
         "Identity and Access"
       ],
       "description": "The IBM Application Gateway operator manages the lifecycle of IBM Application Gateway containers.",
+      "channel": "stable"
+    },
+    {
+      "package": "ibm-block-csi-operator",
+      "name": "ibm-block-csi-operator",
+      "version": "1.15.0",
+      "keywords": [
+        "IBM",
+        "BlockStorage",
+        "CSI"
+      ],
+      "description": "Run IBM block storage CSI driver on OpenShift.",
       "channel": "stable"
     },
     {
@@ -10157,7 +10229,7 @@
     {
       "package": "nexus-repository-ha-operator-certified",
       "name": "nexus-repository-ha-operator-certified",
-      "version": "3.99.2-1",
+      "version": "3.99.3-1",
       "keywords": [
         "repository",
         "sonatype"
@@ -14030,7 +14102,7 @@
       "channel": "stable"
     }
   ],
-  "count": 1248,
+  "count": 1253,
   "source": "opm",
-  "timestamp": "2026-12-28T08:17:37.441721"
+  "timestamp": "2026-12-31T08:16:38.942933"
 }

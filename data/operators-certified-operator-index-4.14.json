@@ -979,6 +979,12 @@
       "channel": "alpha"
     },
     {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.7.0",
+      "channel": "alpha"
+    },
+    {
       "package": "bookkeeper-operator",
       "name": "bookkeeper-operator",
       "version": "0.17.10",
@@ -2175,7 +2181,13 @@
     {
       "package": "cockroachdb-certified",
       "name": "cockroachdb-certified",
-      "version": "2.18.7",
+      "version": "2.18.8",
+      "channel": "stable"
+    },
+    {
+      "package": "cockroachdb-operator-v2",
+      "name": "cockroachdb-operator-v2",
+      "version": "1.3.0",
       "channel": "stable"
     },
     {
@@ -7905,7 +7917,7 @@
     {
       "package": "nexus-repository-ha-operator-certified",
       "name": "nexus-repository-ha-operator-certified",
-      "version": "3.99.2-1",
+      "version": "3.99.3-1",
       "channel": "stable"
     },
     {
@@ -10671,6 +10683,12 @@
     {
       "package": "stackgres-certified",
       "name": "stackgres-certified",
+      "version": "1.19.9",
+      "channel": "candidate"
+    },
+    {
+      "package": "stackgres-certified",
+      "name": "stackgres-certified",
       "version": "1.7.0",
       "channel": "candidate"
     },
@@ -11073,6 +11091,12 @@
     {
       "package": "tawon-operator",
       "name": "tawon-operator",
+      "version": "3.1.2-rc2",
+      "channel": "candidate-v3.1"
+    },
+    {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
       "version": "3.2.0",
       "channel": "candidate-v3"
     },
@@ -11128,6 +11152,12 @@
       "package": "tawon-operator",
       "name": "tawon-operator",
       "version": "3.2.1-rc.2",
+      "channel": "candidate-v3"
+    },
+    {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
+      "version": "3.2.1-rc.3",
       "channel": "candidate-v3"
     },
     {
@@ -12463,7 +12493,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 2077,
+  "count": 2082,
   "source": "opm",
-  "timestamp": "2026-12-28T07:55:24.125395"
+  "timestamp": "2026-12-31T07:55:24.581086"
 }

@@ -1751,6 +1751,22 @@
       "channel": "alpha"
     },
     {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.7.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
       "package": "cfm-operator",
       "name": "cfm-operator",
       "version": "2.11.0-b57",
@@ -2240,6 +2256,30 @@
       ],
       "description": "Run Apache Kafka with Cloudera Streams Messaging - Kubernetes Operator",
       "channel": "1.5.x"
+    },
+    {
+      "package": "cockroachdb-certified",
+      "name": "cockroachdb-certified",
+      "version": "2.18.8",
+      "keywords": [
+        "database",
+        "cockroachDB"
+      ],
+      "description": "CockroachDB Operator",
+      "channel": "stable"
+    },
+    {
+      "package": "cockroachdb-operator-v2",
+      "name": "cockroachdb-operator-v2",
+      "version": "1.3.0",
+      "keywords": [
+        "cockroachdb",
+        "database",
+        "sql",
+        "distributed"
+      ],
+      "description": "Deploys and manages CockroachDB clusters on Kubernetes.",
+      "channel": "stable"
     },
     {
       "package": "coherence-operator",
@@ -3790,6 +3830,18 @@
       "package": "ibm-block-csi-operator",
       "name": "ibm-block-csi-operator",
       "version": "1.14.1",
+      "keywords": [
+        "IBM",
+        "BlockStorage",
+        "CSI"
+      ],
+      "description": "Run IBM block storage CSI driver on OpenShift.",
+      "channel": "stable"
+    },
+    {
+      "package": "ibm-block-csi-operator",
+      "name": "ibm-block-csi-operator",
+      "version": "1.15.0",
       "keywords": [
         "IBM",
         "BlockStorage",
@@ -6893,7 +6945,7 @@
     {
       "package": "nexus-repository-ha-operator-certified",
       "name": "nexus-repository-ha-operator-certified",
-      "version": "3.99.2-1",
+      "version": "3.99.3-1",
       "keywords": [
         "repository",
         "sonatype"
@@ -8896,7 +8948,7 @@
       "channel": "stable"
     }
   ],
-  "count": 938,
+  "count": 942,
   "source": "opm",
-  "timestamp": "2026-12-28T08:16:39.460411"
+  "timestamp": "2026-12-31T08:15:45.671298"
 }

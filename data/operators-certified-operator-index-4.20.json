@@ -2399,6 +2399,22 @@
       "channel": "alpha"
     },
     {
+      "package": "axera-operator",
+      "name": "axera-operator",
+      "version": "3.7.0",
+      "keywords": [
+        "microsegmentation",
+        "ndr",
+        "networkpolicy",
+        "zero-trust",
+        "openshift",
+        "security",
+        "observability"
+      ],
+      "description": "Deploy and lifecycle-manage the Axera Kubernetes microsegmentation & NDR platform on OpenShift through a single Axera custom resource.",
+      "channel": "alpha"
+    },
+    {
       "package": "cass-operator",
       "name": "cass-operator",
       "version": "1.23.2",
@@ -4896,12 +4912,25 @@
     {
       "package": "cockroachdb-certified",
       "name": "cockroachdb-certified",
-      "version": "2.18.7",
+      "version": "2.18.8",
       "keywords": [
         "database",
         "cockroachDB"
       ],
       "description": "CockroachDB Operator",
+      "channel": "stable"
+    },
+    {
+      "package": "cockroachdb-operator-v2",
+      "name": "cockroachdb-operator-v2",
+      "version": "1.3.0",
+      "keywords": [
+        "cockroachdb",
+        "database",
+        "sql",
+        "distributed"
+      ],
+      "description": "Deploys and manages CockroachDB clusters on Kubernetes.",
       "channel": "stable"
     },
     {
@@ -6714,6 +6743,26 @@
       "package": "dell-csm-operator-certified",
       "name": "dell-csm-operator-certified",
       "version": "1.14.0",
+      "keywords": [
+        "Dell Container Storage Modules",
+        "Dell CSI Driver",
+        "Dell CSM Modules",
+        "Powerflex",
+        "Powerscale",
+        "Powerstore",
+        "Unity",
+        "Cosi",
+        "Authorization",
+        "Observability",
+        "Replication"
+      ],
+      "description": "Easily install and manage Dell\u2019s CSI Drivers and CSM",
+      "channel": "stable"
+    },
+    {
+      "package": "dell-csm-operator-certified",
+      "name": "dell-csm-operator-certified",
+      "version": "1.14.1",
       "keywords": [
         "Dell Container Storage Modules",
         "Dell CSI Driver",
@@ -9752,6 +9801,18 @@
       "package": "ibm-block-csi-operator",
       "name": "ibm-block-csi-operator",
       "version": "1.14.1",
+      "keywords": [
+        "IBM",
+        "BlockStorage",
+        "CSI"
+      ],
+      "description": "Run IBM block storage CSI driver on OpenShift.",
+      "channel": "stable"
+    },
+    {
+      "package": "ibm-block-csi-operator",
+      "name": "ibm-block-csi-operator",
+      "version": "1.15.0",
       "keywords": [
         "IBM",
         "BlockStorage",
@@ -14847,7 +14908,7 @@
     {
       "package": "nexus-repository-ha-operator-certified",
       "name": "nexus-repository-ha-operator-certified",
-      "version": "3.99.2-1",
+      "version": "3.99.3-1",
       "keywords": [
         "repository",
         "sonatype"
@@ -20571,6 +20632,22 @@
       "channel": "candidate"
     },
     {
+      "package": "stackgres-certified",
+      "name": "stackgres-certified",
+      "version": "1.19.9",
+      "keywords": [
+        "postgresql",
+        "postgres",
+        "database",
+        "sql",
+        "rdbms",
+        "open source",
+        "ongres"
+      ],
+      "description": "The most advanced Postgres Enterprise Platform.\\nFully Open Source.\\n",
+      "channel": "candidate"
+    },
+    {
       "package": "strategy-operator",
       "name": "strategy-operator",
       "version": "26.11.1",
@@ -20869,6 +20946,19 @@
     {
       "package": "tawon-operator",
       "name": "tawon-operator",
+      "version": "3.1.2-rc2",
+      "keywords": [
+        "monitoring",
+        "networking",
+        "metrics",
+        "ebpf"
+      ],
+      "description": "Tawon is a cloud-native observability fabric for deeply instrumenting microservice-based applications.",
+      "channel": "candidate-v3.1"
+    },
+    {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
       "version": "3.2.0",
       "keywords": [
         "monitoring",
@@ -20938,6 +21028,19 @@
       "package": "tawon-operator",
       "name": "tawon-operator",
       "version": "3.2.1-rc.2",
+      "keywords": [
+        "monitoring",
+        "networking",
+        "metrics",
+        "ebpf"
+      ],
+      "description": "Tawon is a cloud-native observability fabric for deeply instrumenting microservice-based applications.",
+      "channel": "candidate-v3"
+    },
+    {
+      "package": "tawon-operator",
+      "name": "tawon-operator",
+      "version": "3.2.1-rc.3",
       "keywords": [
         "monitoring",
         "networking",
@@ -23079,7 +23182,7 @@
       "channel": "stable"
     }
   ],
-  "count": 1971,
+  "count": 1978,
   "source": "opm",
-  "timestamp": "2026-12-28T08:12:11.842009"
+  "timestamp": "2026-12-31T08:12:11.813956"
 }

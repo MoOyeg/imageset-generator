@@ -347,6 +347,19 @@
     "kafka.strimzi.io/v1beta2/KafkaUser": [
       "cloudera-streams-messaging-kubernetes-operator"
     ],
+    "crdb.cockroachlabs.com/v1alpha1/CrdbCluster": [
+      "cockroachdb-certified",
+      "cockroachdb-operator-v2"
+    ],
+    "crdb.cockroachlabs.com/v1beta1/CrdbCluster": [
+      "cockroachdb-operator-v2"
+    ],
+    "crdb.cockroachlabs.com/v1beta1/CrdbNode": [
+      "cockroachdb-operator-v2"
+    ],
+    "crdb.cockroachlabs.com/v1beta1/CrdbTenant": [
+      "cockroachdb-operator-v2"
+    ],
     "coherence.oracle.com/v1/Coherence": [
       "coherence-operator"
     ],
@@ -1719,5 +1732,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-12-28T08:16:39.790637"
+  "timestamp": "2026-12-31T08:15:46.007256"
 }

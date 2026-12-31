@@ -524,6 +524,19 @@
     "postgresql.cnpg.io/v1/DatabaseRole": [
       "cloudnative-pg"
     ],
+    "crdb.cockroachlabs.com/v1alpha1/CrdbCluster": [
+      "cockroachdb-certified",
+      "cockroachdb-operator-v2"
+    ],
+    "crdb.cockroachlabs.com/v1beta1/CrdbCluster": [
+      "cockroachdb-operator-v2"
+    ],
+    "crdb.cockroachlabs.com/v1beta1/CrdbNode": [
+      "cockroachdb-operator-v2"
+    ],
+    "crdb.cockroachlabs.com/v1beta1/CrdbTenant": [
+      "cockroachdb-operator-v2"
+    ],
     "coherence.oracle.com/v1/Coherence": [
       "coherence-operator"
     ],
@@ -958,6 +971,15 @@
     ],
     "ibm.com/v1/IBMApplicationGateway": [
       "ibm-application-gateway-operator"
+    ],
+    "csi.ibm.com/v1/HostDefiner": [
+      "ibm-block-csi-operator"
+    ],
+    "csi.ibm.com/v1/HostDefinition": [
+      "ibm-block-csi-operator"
+    ],
+    "csi.ibm.com/v1/IBMBlockCSI": [
+      "ibm-block-csi-operator"
     ],
     "marketplace.redhat.com/v1alpha1/DataReporterConfig": [
       "ibm-data-reporter-operator"
@@ -2238,5 +2260,5 @@
       "ztouch-os-operator"
     ]
   },
-  "timestamp": "2026-12-28T08:17:38.063730"
+  "timestamp": "2026-12-31T08:16:39.598407"
 }

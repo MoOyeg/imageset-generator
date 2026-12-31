@@ -19291,6 +19291,12 @@
       "package": "attune",
       "name": "attune",
       "version": "0.1.42",
+      "channel": "stable"
+    },
+    {
+      "package": "attune",
+      "name": "attune",
+      "version": "0.1.43",
       "keywords": [
         "kubernetes",
         "autoscaling",
@@ -20644,15 +20650,6 @@
       "package": "clickhouse",
       "name": "clickhouse",
       "version": "0.28.0",
-      "keywords": [
-        "clickhouse",
-        "database",
-        "oltp",
-        "timeseries",
-        "time series",
-        "altinity"
-      ],
-      "description": "The Altinity\u00ae Kubernetes Operator for ClickHouse\u00ae manages the full lifecycle of ClickHouse clusters.",
       "channel": "latest"
     },
     {
@@ -24802,6 +24799,18 @@
       ],
       "description": "Microservice-oriented distributed benchmark framework.",
       "channel": "alpha"
+    },
+    {
+      "package": "ibm-block-csi-operator-community",
+      "name": "ibm-block-csi-operator-community",
+      "version": "1.15.0",
+      "keywords": [
+        "IBM",
+        "BlockStorage",
+        "CSI"
+      ],
+      "description": "Run IBM block storage CSI driver.",
+      "channel": "stable"
     },
     {
       "package": "ibm-security-verify-access-operator",
@@ -31144,15 +31153,6 @@
       "package": "ruptura-operator",
       "name": "ruptura-operator",
       "version": "1.4.12",
-      "keywords": [
-        "monitoring",
-        "observability",
-        "sre",
-        "failure-prediction",
-        "kubernetes",
-        "openshift"
-      ],
-      "description": "Names Kubernetes workload failures before and as they happen, with evidence and a recommended action.",
       "channel": "alpha"
     },
     {
@@ -31165,6 +31165,21 @@
       "package": "ruptura-operator",
       "name": "ruptura-operator",
       "version": "1.4.8",
+      "channel": "alpha"
+    },
+    {
+      "package": "ruptura-operator",
+      "name": "ruptura-operator",
+      "version": "1.6.2",
+      "keywords": [
+        "monitoring",
+        "observability",
+        "sre",
+        "failure-prediction",
+        "kubernetes",
+        "openshift"
+      ],
+      "description": "Names Kubernetes workload failures before and as they happen, with evidence and a recommended action.",
       "channel": "alpha"
     },
     {
@@ -34056,7 +34071,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 5173,
+  "count": 5176,
   "source": "opm",
-  "timestamp": "2026-12-28T08:18:41.748090"
+  "timestamp": "2026-12-31T08:17:42.744288"
 }

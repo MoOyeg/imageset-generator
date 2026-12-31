@@ -21999,15 +21999,6 @@
       "package": "clickhouse",
       "name": "clickhouse",
       "version": "0.28.0",
-      "keywords": [
-        "clickhouse",
-        "database",
-        "oltp",
-        "timeseries",
-        "time series",
-        "altinity"
-      ],
-      "description": "The Altinity\u00ae Kubernetes Operator for ClickHouse\u00ae manages the full lifecycle of ClickHouse clusters.",
       "channel": "latest"
     },
     {
@@ -26388,6 +26379,12 @@
       "package": "flux-operator",
       "name": "flux-operator",
       "version": "0.65.0",
+      "channel": "stable"
+    },
+    {
+      "package": "flux-operator",
+      "name": "flux-operator",
+      "version": "0.66.0",
       "keywords": [
         "flux",
         "fluxcd",
@@ -43199,15 +43196,6 @@
       "package": "ruptura-operator",
       "name": "ruptura-operator",
       "version": "1.4.12",
-      "keywords": [
-        "monitoring",
-        "observability",
-        "sre",
-        "failure-prediction",
-        "kubernetes",
-        "openshift"
-      ],
-      "description": "Names Kubernetes workload failures before and as they happen, with evidence and a recommended action.",
       "channel": "alpha"
     },
     {
@@ -43220,6 +43208,21 @@
       "package": "ruptura-operator",
       "name": "ruptura-operator",
       "version": "1.4.8",
+      "channel": "alpha"
+    },
+    {
+      "package": "ruptura-operator",
+      "name": "ruptura-operator",
+      "version": "1.6.2",
+      "keywords": [
+        "monitoring",
+        "observability",
+        "sre",
+        "failure-prediction",
+        "kubernetes",
+        "openshift"
+      ],
+      "description": "Names Kubernetes workload failures before and as they happen, with evidence and a recommended action.",
       "channel": "alpha"
     },
     {
@@ -48553,7 +48556,7 @@
       "channel": "alpha"
     }
   ],
-  "count": 6374,
+  "count": 6376,
   "source": "opm",
-  "timestamp": "2026-12-28T08:07:48.577006"
+  "timestamp": "2026-12-31T08:07:45.675135"
 }

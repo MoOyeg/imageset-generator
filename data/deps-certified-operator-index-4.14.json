@@ -823,7 +823,17 @@
       "cnfv-operator"
     ],
     "crdb.cockroachlabs.com/v1alpha1/CrdbCluster": [
-      "cockroachdb-certified"
+      "cockroachdb-certified",
+      "cockroachdb-operator-v2"
+    ],
+    "crdb.cockroachlabs.com/v1beta1/CrdbCluster": [
+      "cockroachdb-operator-v2"
+    ],
+    "crdb.cockroachlabs.com/v1beta1/CrdbNode": [
+      "cockroachdb-operator-v2"
+    ],
+    "crdb.cockroachlabs.com/v1beta1/CrdbTenant": [
+      "cockroachdb-operator-v2"
     ],
     "platform.confluent.io/v1beta1/CMFRestClass": [
       "confluent-for-kubernetes"
@@ -2923,5 +2933,5 @@
       "zk-operator"
     ]
   },
-  "timestamp": "2026-12-28T07:55:27.873385"
+  "timestamp": "2026-12-31T07:55:28.442386"
 }

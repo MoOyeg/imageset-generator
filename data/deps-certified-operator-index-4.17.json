@@ -677,7 +677,17 @@
       "cnfv-operator"
     ],
     "crdb.cockroachlabs.com/v1alpha1/CrdbCluster": [
-      "cockroachdb-certified"
+      "cockroachdb-certified",
+      "cockroachdb-operator-v2"
+    ],
+    "crdb.cockroachlabs.com/v1beta1/CrdbCluster": [
+      "cockroachdb-operator-v2"
+    ],
+    "crdb.cockroachlabs.com/v1beta1/CrdbNode": [
+      "cockroachdb-operator-v2"
+    ],
+    "crdb.cockroachlabs.com/v1beta1/CrdbTenant": [
+      "cockroachdb-operator-v2"
     ],
     "coherence.oracle.com/v1/Coherence": [
       "coherence-operator"
@@ -2993,5 +3003,5 @@
       "zk-operator"
     ]
   },
-  "timestamp": "2026-12-28T08:07:20.275375"
+  "timestamp": "2026-12-31T08:07:17.978921"
 }
