@@ -18331,6 +18331,20 @@
       "channel": "6.2.x"
     },
     {
+      "package": "tvo-operator",
+      "name": "tvo-operator",
+      "version": "6.3.0",
+      "keywords": [
+        "OpenStack",
+        "Backup",
+        "Recovery",
+        "RHOSO Backup",
+        "Disaster Recovery"
+      ],
+      "description": "Cloud-Native Data Protection for OpenStack",
+      "channel": "6.3.x"
+    },
+    {
       "package": "vast-csi-operator",
       "name": "vast-csi-operator",
       "version": "2.7.5",
@@ -19158,9 +19172,25 @@
       ],
       "description": "Deploys and manages zTouch.OS, a GPU and RAN workload orchestration platform for OpenShift.",
       "channel": "stable"
+    },
+    {
+      "package": "ztouch-os-operator",
+      "name": "ztouch-os-operator",
+      "version": "1.0.6",
+      "keywords": [
+        "ztouch",
+        "gpu",
+        "ran",
+        "o-ran",
+        "cbrs",
+        "orchestration",
+        "ansible"
+      ],
+      "description": "Deploys and manages zTouch.OS, a GPU and RAN workload orchestration platform for OpenShift.",
+      "channel": "stable"
     }
   ],
-  "count": 1626,
+  "count": 1628,
   "source": "opm",
-  "timestamp": "2026-12-31T08:14:53.729751"
+  "timestamp": "2027-01-01T08:26:01.079792"
 }
